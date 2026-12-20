@@ -1,0 +1,63 @@
+# RxJS CSE Glossary
+
+[**Glossary A–Z**](GLOSSARY.md) · [Short forms and symbols](SHORT-FORMS.md) · [Topics](TOPICS.md) · [Operators](OPERATORS.md) · [**Essential statements**](ESSENTIAL-STATEMENTS.md) · [Repositories](SOURCES.md)
+
+**Functional Programming makes functions first-class citizens, enabling function composition.**
+
+**Reactive Extensions makes event sources first-class citizens, enabling event source composition.**
+
+[CF-14](https://github.com/hansschenker/rxjs-cf/blob/d3791e70e52c2e4fb793a13f24764c124e458379/docs/CF-14.md) brings the two ideas together in a [pipeable operator](GLOSSARY.md#pipeable-operator). You can pass a predicate to `filter` and a stop source to `takeUntil`. Both choices become part of the description before you subscribe.
+
+## Find your way through the research
+
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **967 entries from 79 repositories** and **65 essential statements**. The examples use RxJS 7.8.2.
+
+| What do you remember? | Where to look |
+| --- | --- |
+| A word, such as *supersession* | [A–Z glossary](GLOSSARY.md) with short explanations, related names and source links |
+| A code, such as RIM, CF-07, ST-02, CON.Latest or T? | [Short forms and symbols](SHORT-FORMS.md) |
+| A question about state, time, sharing or verification | [Terms by topic](TOPICS.md), including the [55 strategies](TOPICS.md#strategies) |
+| An operator, such as `switchMap` | [114 public names and 110 behavior cards](OPERATORS.md), with links to strategies and OP-01 through OP-22 |
+| A sentence that helped an idea click | [Essential statements](ESSENTIAL-STATEMENTS.md), each linked to a term and its source |
+| The project where you saw it | [Terms by repository](SOURCES.md) |
+
+**Search offline.** [Download RxJS-CSE-Glossary.html](https://github.com/hansschenker/rxjs-cse-glossary/raw/refs/heads/main/RxJS-CSE-Glossary.html) and open it in a browser. Search by name or meaning, filter by topic or repository, and switch between terms, operators and statements. Only the GitHub links need a network connection.
+
+## Follow one intention through the glossary
+
+*“Wait until typing has been quiet for 300 ms. Then show results only for the latest accepted query.”*
+
+1. [TIM.Quiet](GLOSSARY.md#tim-quiet-wait-for-quietness) explains **when** a query becomes eligible. Each keystroke restarts the quiet period.
+2. [CON.Latest](GLOSSARY.md#con-latest-replace-with-latest) explains **which work stays active**. When a new query passes the quiet period, `switchMap` unsubscribes from the previous search.
+3. [Physical cancellation](GLOSSARY.md#physical-cancellation) asks **what actually stops**. The request adapter determines whether disconnection also aborts the request.
+4. [Sharing](GLOSSARY.md#sharing-shr) asks **who shares the work**. For two views to use one active search, choose how to share it and when the last disconnect should release it.
+5. [Verification obligation](GLOSSARY.md#verification-obligation) asks **what to test**. Check when each search starts and ends as well as which results reach the view.
+
+The distinction is visible while the user is still typing. A result from the previous search can arrive before the next query becomes eligible. If every keystroke must invalidate it immediately, the [supersession](GLOSSARY.md#supersession) rule changes. See the [Live Search example](https://github.com/hansschenker/rxjs-cse/blob/main/examples/live-search.md).
+
+## Similar names, different questions
+
+| Terms | How to tell them apart |
+| --- | --- |
+| [RIL](GLOSSARY.md#reactive-intention-language-ril) and [RIM](GLOSSARY.md#reactive-intention-model-rim) | RIL is the language we use to express an intention. RIM is the model we construct. |
+| [RKU](GLOSSARY.md#reactive-knowledge-unit-rku) and [RAG](GLOSSARY.md#rxjs-rag) | A knowledge unit describes a behavior. The retrieval project finds candidates and supporting evidence. |
+| [CON.Latest](GLOSSARY.md#con-latest-replace-with-latest) and [COO.Latest](GLOSSARY.md#coo-latest-latest-values) | One replaces an active subscription. The other remembers values from several inputs and combines them when triggered. |
+| [Batch](GLOSSARY.md#batch) and [Chunk](GLOSSARY.md#chunk) | A batch arrives as an array when a group closes. A chunk is a live inner Observable available when the group opens. |
+| [Behavior in FRP](GLOSSARY.md#behavior-frp) and the [behavior equation](GLOSSARY.md#behavior-equation) | A classical FRP behavior gives a value at a time. Strategy, policy and parameterization describe the decisions shaping a workflow. |
+| [Operator Periodic System](GLOSSARY.md#operator-periodic-system-ops) and [RxJS OPS](GLOSSARY.md#rxjs-ops) | The first is a proposed way to explore combinations. The second inventories public API names and roles. |
+
+## How to read the sources
+
+The glossary includes our own vocabulary, proposed teaching names and established concepts that help explain the projects. A source link points to a document or passage at the revision reviewed. It establishes usage or context. Historical priority across repositories and conversations remains open. CF-07 links to the [published synthesis](https://github.com/hansschenker/rxjs-cf/blob/d3791e70e52c2e4fb793a13f24764c124e458379/docs/CF-01-14-INSIGHTS.md) because the chapter number is reserved.
+
+The first two statements preserve our discussion wording. The other 63 are drawn from the linked texts. The [proposed operator names](TOPICS.md#proposed-operator-names) help with discovery. For example, `gateLatestAfterSilence` is a discussion label for `debounceTime`. The [operator index](OPERATORS.md) identifies the actual exports.
+
+## Maintaining the glossary
+
+Edit [terms.tsv](data/terms.tsv), [statements.tsv](data/statements.tsv) or [operators.tsv](data/operators.tsv). Keep term IDs stable so existing links continue to work. Use semicolons between lookup names and record the reviewed Git revision in [sources.json](data/sources.json). Run `node tools/build.mjs` with Node.js 22 or later to rebuild the indexes and offline file. The build uses no external packages. Update the counts on this page when the collection changes.
+
+Research direction by [Hans Schenker](https://github.com/hansschenker). Glossary compiled with [ChatGPT](https://chatgpt.com/) (OpenAI).
+
+## Related repositories
+
+[RxJS Knowledge Web](https://github.com/hansschenker/rxjs-knowledge-web) is the central repository index. [RxJS CSE Plan](https://github.com/hansschenker/rxjs-cse-plan) records the architecture decisions and milestones.

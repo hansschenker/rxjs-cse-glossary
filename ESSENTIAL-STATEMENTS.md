@@ -2,7 +2,7 @@
 
 [Home](README.md) · [A–Z](GLOSSARY.md) · [Short forms](SHORT-FORMS.md) · [Topics](TOPICS.md) · [Operators](OPERATORS.md) · [Statements](ESSENTIAL-STATEMENTS.md) · [Repositories](SOURCES.md)
 
-66 statements for revisiting the ideas behind the glossary. Each statement links to a glossary term and further reading. Entries marked “Discussion” preserve the wording of our conversations. The others come from the linked project texts, with formatting normalized.
+67 statements for revisiting the ideas behind the glossary. Each statement links to a glossary term and further reading. Entries marked “Discussion” preserve the wording of our conversations. The others come from the linked project texts, with formatting normalized.
 
 [Functions and event sources](#functions-and-event-sources) · [What moves and what stays the same](#what-moves-and-what-stays-the-same) · [Structure and behavior](#structure-and-behavior) · [Time, state and lifetime](#time-state-and-lifetime) · [From intention to construction](#from-intention-to-construction) · [What counts as evidence](#what-counts-as-evidence) · [What minimal compositions reveal](#what-minimal-compositions-reveal) · [Putting the pieces together](#putting-the-pieces-together)
 
@@ -285,3 +285,7 @@
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
 [RxJS Knowledge Web](GLOSSARY.md#rxjs-knowledge-web) · [Discussion · rxjs-knowledge-web](https://github.com/hansschenker/rxjs-knowledge-web/blob/ea82e937f48514016d4cfeb2ca3688820417dfcb/README.md#repository-index)
+
+**Knowledge can be collected quickly. Understanding grows through reflection, experimentation and discovery.**
+
+[Intuition → Specification → Verification](GLOSSARY.md#intuition-specification-verification) · [Discussion · rxjs-explained](https://github.com/hansschenker/rxjs-explained/blob/2cd2ad00fa15623d347c5dfd1d04461e5c5eefd7/README.md#approach)

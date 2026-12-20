@@ -1,0 +1,111 @@
+operator	alias	behavior	strategy	session	aliasSession
+audit		Release latest value at the active interval boundary	TIM.Audit	OP-13	
+auditTime		Release latest at a data-activated time boundary	TIM.Audit	OP-14	
+buffer		Collect until an external release signal	BND.Signal	OP-11	
+bufferCount		Collect values in count-based batches	BND.Count	OP-11	
+bufferTime		Collect values in scheduled time batches	BND.Time	OP-11	
+bufferToggle		Collect between independently signaled openings and closings	BND.Toggle	OP-11	
+bufferWhen		Collect with a regenerated closing signal	BND.Closing	OP-11	
+catchError		Replace a failed execution	ERR.Replace	OP-16	
+combineLatest		Coordinate latest values with optional result projection	COO.Latest	OP-21	
+combineLatestAll	combineAll	Collect inner inputs then combine their latest values	COO.Collect	OP-08	OP-19
+combineLatestWith		Combine latest values from all inputs	COO.Latest	OP-09	
+concat		Connect ordered inputs with optional admission scheduling	COO.Sequential	OP-21	
+concatAll		Flatten inner inputs sequentially	CON.Queue	OP-08	
+concatMap		Queue	CON.Queue		
+concatMapTo		Queue subscriptions to a fixed inner description	CON.Queue	OP-18	
+concatWith		Connect fixed inputs in sequence	COO.Sequential	OP-09	
+connect		Distribute one execution within a selector scope	SHR.Connection	OP-17	
+count		Count eligible values	VAL.Accumulate	OP-06	
+debounce		Release the latest value after its selected quiet boundary	TIM.Quiet	OP-13	
+debounceTime		Release the latest value after fixed silence	TIM.Quiet	OP-13	
+defaultIfEmpty		Supply a default on empty completion	VAL.Introduce	OP-07	
+delay		Shift every occurrence by a fixed duration or due date	TIM.Delay	OP-14	
+delayWhen		Release each occurrence on its selected Control Source	TIM.Delay	OP-14	
+dematerialize		Decode notification values into protocol signals	PRO.Decode	OP-17	
+distinct		Suppress previously seen keys	VAL.Deduplicate	OP-04	
+distinctUntilChanged		Suppress unchanged emitted keys	VAL.Deduplicate	OP-04	
+distinctUntilKeyChanged		Suppress unchanged property values	VAL.Deduplicate	OP-04	
+elementAt		Select a positional value	VAL.Select	OP-03	
+endWith		Append configured values after normal completion	VAL.Introduce	OP-07	
+every		Check whether every value satisfies a predicate	VAL.Evaluate	OP-06	
+exhaustAll	exhaust	Ignore inner inputs while busy	CON.Ignore	OP-08	OP-19
+exhaustMap		Ignore while busy	CON.Ignore		
+expand		Recursively expand emitted values	CON.Overlap	OP-10	
+filter		Select matching values	VAL.Select	OP-01	
+finalize		Observe every teardown	OBS.Connection	OP-01	
+find		Find the first matching value	VAL.Select	OP-05	
+findIndex		Find the position of the first match	VAL.Select	OP-05	
+first		Select the first eligible value	VAL.Select	OP-02	
+groupBy		Distribute values into keyed live groups	BND.Key	OP-10	
+ignoreElements		Suppress all values	VAL.Select	OP-01	
+isEmpty		Determine whether a sequence is empty	VAL.Evaluate	OP-05	
+last		Select the last eligible value	VAL.Select	OP-05	
+map		Project each value	VAL.Project	OP-01	
+mapTo		Project every occurrence to a fixed value	VAL.Project	OP-18	
+materialize		Encode protocol notifications as data	PRO.Encode	OP-17	
+max		Determine the maximum value	VAL.Accumulate	OP-06	
+merge		Connect inputs with configurable concurrent capacity	COO.Concurrent	OP-21	
+mergeAll		Flatten inner inputs with overlap	CON.Overlap	OP-08	
+mergeMap	flatMap	Allow overlap	CON.Overlap		OP-19
+mergeMapTo		Overlap subscriptions to a fixed inner description	CON.Overlap	OP-18	
+mergeScan		Accumulate state through overlapping inner computations	CON.Overlap	OP-10	
+mergeWith		Forward values from concurrently connected inputs	COO.Concurrent	OP-09	
+min		Determine the minimum value	VAL.Accumulate	OP-06	
+multicast		Distribute through a configurable connector	SHR.Live	OP-20	
+observeOn		Schedule downstream notification delivery	SCH.Notifications	OP-15	
+onErrorResumeNextWith	onErrorResumeNext	Advance through sources on termination	ERR.Resume	OP-16	OP-22
+pairwise		Pair adjacent values	VAL.Accumulate	OP-04	
+partition		Describe complementary conditional branches	VAL.Select	OP-22	
+pluck		Project a fixed nested property path	VAL.Project	OP-18	
+publish		Broadcast live with explicit activation	SHR.Live	OP-20	
+publishBehavior		Broadcast initial and current values with explicit activation	SHR.Current	OP-20	
+publishLast		Broadcast final successful value with explicit activation	SHR.Final	OP-20	
+publishReplay		Broadcast retained history with explicit activation	SHR.Replay	OP-20	
+race		Select first-notifying source with list normalization	COO.Race	OP-21	
+raceWith		Mirror the first-notifying source	COO.Race	OP-15	
+reduce		Terminal accumulation	VAL.Accumulate	OP-22	
+refCount		Reference-counted connection lifetime	SHR.Connection	OP-22	
+repeat		Reconnect to the same source after completion	LIF.Repeat	OP-16	
+repeatWhen		Repeat a completed execution on control permission	LIF.Repeat	OP-19	
+retry		Reconnect to the same source after error	ERR.Retry	OP-16	
+retryWhen		Reconnect on error under persistent control	ERR.Retry	OP-16	
+sample		Release fresh latest value on an external signal	TIM.Sample	OP-14	
+sampleTime		Release fresh latest value on periodic clock ticks	TIM.Sample	OP-14	
+scan		Incremental accumulation	VAL.Accumulate	OP-22	
+sequenceEqual		Compare ordered sequences	VAL.Compare	OP-04	
+share		Distribute live values across consumers	SHR.Live	OP-17	
+shareReplay		Distribute execution with retained history	SHR.Replay	OP-17	
+single		Require exactly one eligible value	LIF.Validate	OP-05	
+skip		Skip a prefix	LIF.Skip	OP-03	
+skipLast		Skip a suffix	LIF.Skip	OP-03	
+skipUntil		Skip until a signal	LIF.Skip	OP-03	
+skipWhile		Skip while a condition holds	LIF.Skip	OP-03	
+startWith		Prepend configured values	VAL.Introduce	OP-07	
+subscribeOn		Schedule the upstream connection	SCH.Connection	OP-15	
+switchAll		Flatten only the latest inner input	CON.Latest	OP-08	
+switchMap		Only latest	CON.Latest		
+switchMapTo		Replace the active subscription with a fixed inner description	CON.Latest	OP-18	
+switchScan		Accumulate state through the latest inner computation	CON.Latest	OP-10	
+take		Take a prefix	LIF.Take	OP-02	
+takeLast		Take a suffix	LIF.Take	OP-02	
+takeUntil		Take until a signal	LIF.Terminate	OP-02	
+takeWhile		Take while a condition holds	LIF.Take	OP-02	
+tap		Observe without replacing	OBS.Values	OP-01	
+throttle		Limit emissions with a selected suppression interval	TIM.Limit	OP-13	
+throttleTime		Limit emissions with a fixed suppression duration	TIM.Limit	OP-13	
+throwIfEmpty		Require a nonempty sequence	ERR.Generate	OP-07	
+timeInterval		Measure elapsed time between data occurrences	TIM.Measure	OP-15	
+timeout		Enforce a temporal deadline	TIM.Deadline	OP-07	
+timeoutWith		Switch to a fixed replacement on a missed deadline	TIM.Deadline	OP-19	
+timestamp		Annotate data occurrences with observation time	TIM.Measure	OP-15	
+toArray		Collect all values into one array	BND.Completion	OP-06	
+window		Expose live chunks separated by an external signal	BND.Signal	OP-12	
+windowCount		Expose live chunks by count and starting stride	BND.Count	OP-12	
+windowTime		Expose live chunks over scheduled durations	BND.Time	OP-12	
+windowToggle		Expose independently opened and closed live chunks	BND.Toggle	OP-12	
+windowWhen		Expose live chunks with regenerated closing controls	BND.Closing	OP-12	
+withLatestFrom		Sample auxiliary latest values on a primary trigger	COO.Latest	OP-09	
+zip		Pair positions with optional result projection	COO.Pair	OP-21	
+zipAll		Collect inner inputs then pair their values by position	COO.Collect	OP-10	
+zipWith		Pair input values by position	COO.Pair	OP-09	

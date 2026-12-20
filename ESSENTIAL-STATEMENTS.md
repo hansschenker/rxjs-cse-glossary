@@ -1,0 +1,283 @@
+# Essential statements
+
+[Home](README.md) · [A–Z](GLOSSARY.md) · [Short forms](SHORT-FORMS.md) · [Topics](TOPICS.md) · [Operators](OPERATORS.md) · [Statements](ESSENTIAL-STATEMENTS.md) · [Repositories](SOURCES.md)
+
+65 statements for revisiting the ideas behind the glossary. The opening pair preserves the wording of our discussion. The remaining statements come from the linked project texts, with formatting normalized. Each statement leads to a term and a source.
+
+[Functions and event sources](#functions-and-event-sources) · [What moves and what stays the same](#what-moves-and-what-stays-the-same) · [Structure and behavior](#structure-and-behavior) · [Time, state and lifetime](#time-state-and-lifetime) · [From intention to construction](#from-intention-to-construction) · [What counts as evidence](#what-counts-as-evidence) · [What minimal compositions reveal](#what-minimal-compositions-reveal) · [Putting the pieces together](#putting-the-pieces-together)
+
+## Functions and event sources
+
+**Functional Programming makes functions first-class citizens, enabling function composition.**
+
+[First-class functions](GLOSSARY.md#first-class-functions) · [Discussion · related chapter](https://github.com/hansschenker/rxjs-cf/blob/d3791e70e52c2e4fb793a13f24764c124e458379/docs/CF-14.md)
+
+**Reactive Extensions makes event sources first-class citizens, enabling event source composition.**
+
+[First-class event sources](GLOSSARY.md#first-class-event-sources) · [Discussion · related chapter](https://github.com/hansschenker/rxjs-cf/blob/d3791e70e52c2e4fb793a13f24764c124e458379/docs/CF-14.md)
+
+**A pipeable operator is a first-class function that takes one first-class event source and returns another.**
+
+[Pipeable operator](GLOSSARY.md#pipeable-operator) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/d3791e70e52c2e4fb793a13f24764c124e458379/docs/CF-14.md?plain=1#L144)
+
+**A function can be passed without being called. An Observable can be emitted without being subscribed to.**
+
+[Event source](GLOSSARY.md#event-source) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/d3791e70e52c2e4fb793a13f24764c124e458379/docs/CF-14.md?plain=1#L94)
+
+**Define the behavior first. Supply a stream later. Subscribe when that dataflow should run.**
+
+[Two levels of composition](GLOSSARY.md#two-levels-of-composition) · [rxjs-pointfree](https://github.com/hansschenker/rxjs-pointfree/blob/0b7b69a86ff7f741d95ba3656ce19e8394284a41/README.md?plain=1#L7)
+
+## What moves and what stays the same
+
+**Understand the computational problem before learning the library.**
+
+[First Principles Thinking](GLOSSARY.md#first-principles-thinking) · [rxjs-from-first-principles](https://github.com/hansschenker/rxjs-from-first-principles/blob/44d094d3b2b13bd2b752a8b3e2a7f813d6e092bc/README.md?plain=1#L3)
+
+**Learn the model, and the library begins to explain itself.**
+
+[Reactive Computation Model](GLOSSARY.md#reactive-computation-model) · [rxjs-from-first-principles](https://github.com/hansschenker/rxjs-from-first-principles/blob/44d094d3b2b13bd2b752a8b3e2a7f813d6e092bc/README.md?plain=1#L17)
+
+**The domain can change. The RxJS machine stays the same.**
+
+[Domain computation](GLOSSARY.md#domain-computation) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/d3791e70e52c2e4fb793a13f24764c124e458379/docs/CF-01-14-INSIGHTS.md?plain=1#L226)
+
+**Parametricity separates the knowledge of values from the knowledge of how to process their sequence.**
+
+[Parametricity](GLOSSARY.md#parametricity) · [rxjs-parametericity](https://github.com/hansschenker/rxjs-parametericity/blob/ac5709c354567dae5a2c4db0a7b0662d2efebca5/README.md?plain=1#L7)
+
+**Separate the semantics of the transported value from the semantics of its reactive computation.**
+
+[Reactive Parametricity Model (RPM)](GLOSSARY.md#reactive-parametricity-model-rpm) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/d3791e70e52c2e4fb793a13f24764c124e458379/docs/CF-09.md?plain=1#L8)
+
+**RxJS DNA is the set of composable reactive instructions from which an executing system produces behavior over time.**
+
+[RxJS DNA](GLOSSARY.md#rxjs-dna) · [rxjs-dna](https://github.com/hansschenker/rxjs-dna/blob/28927ec7a3afa67aacc667fc0d45acb1acc3f507/README.md?plain=1#L9)
+
+**Semantic naming reveals intention. Types reveal structure. Operators reveal behavior. Composition reveals architecture.**
+
+[Semantic naming](GLOSSARY.md#semantic-naming) · [rxjs-clean-code](https://github.com/hansschenker/rxjs-clean-code/blob/bfc389e910e43623ab3e1aaa3042ffaf6b02f1a4/README.md?plain=1#L11)
+
+**Intuition → Specification → Verification**
+
+[Intuition → Specification → Verification](GLOSSARY.md#intuition-specification-verification) · [rxjs-explained](https://github.com/hansschenker/rxjs-explained/blob/2cd2ad00fa15623d347c5dfd1d04461e5c5eefd7/README.md?plain=1#L11)
+
+## Structure and behavior
+
+**Topology gives structure. Family gives responsibility. Strategy gives behavior. Parameterization gives specialization.**
+
+[First Principles Vocabulary](GLOSSARY.md#first-principles-vocabulary) · [rxjs-vocabulary](https://github.com/hansschenker/rxjs-vocabulary/blob/05635d1a614d25b221551a5b7bfedb207074eb96/README.md?plain=1#L11)
+
+**Do not memorize isolated operator names. Learn the strategies that give rise to the operators.**
+
+[Strategy Atlas](GLOSSARY.md#strategy-atlas) · [rxjs-55-strategies](https://github.com/hansschenker/rxjs-55-strategies/blob/709f827d5cbd2c6fdd6de2176d36786d407e3246/README.md?plain=1#L9)
+
+**Count the streams supplied to the operation. Then ask what travels through them.**
+
+[Reactive arity](GLOSSARY.md#reactive-arity) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/d3791e70e52c2e4fb793a13f24764c124e458379/docs/CF-10.md?plain=1#L8)
+
+**The type signature describes the structural possibilities of an operation. The reactive behavior describes what the operation actually does over time.**
+
+[Reactive order](GLOSSARY.md#reactive-order) · [rxjs-algebra-of-operations](https://github.com/hansschenker/rxjs-algebra-of-operations/blob/468af57046c3650c731f09df1322317b8bde133a/README.md?plain=1#L29)
+
+**The same topology can support several strategies.**
+
+[Partial intention](GLOSSARY.md#partial-intention) · [rxjs-semantic-grammar](https://github.com/hansschenker/rxjs-semantic-grammar/blob/2b1787721373cf61a11d38eb7b23d2d4b38f0f2a/README.md?plain=1#L47)
+
+**Structure tells us what can connect. Strategy describes the computation. Policy decides what happens when events compete. Parameters specialize the operation. Behavior tells us what to expect and what to observe over time.**
+
+[Five Levels of Reactive Computation](GLOSSARY.md#five-levels-of-reactive-computation) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/d3791e70e52c2e4fb793a13f24764c124e458379/docs/CF-11.md?plain=1#L14)
+
+**Behavior = Strategy + Policy + Parameterization**
+
+[Behavior equation](GLOSSARY.md#behavior-equation) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/d3791e70e52c2e4fb793a13f24764c124e458379/docs/CF-01-14-INSIGHTS.md?plain=1#L174)
+
+**A reactive element specifies a behavior. A reactive compound specifies the behavior of connected elements under an explicit execution contract.**
+
+[Reactive Composition Algebra](GLOSSARY.md#reactive-composition-algebra) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/d3791e70e52c2e4fb793a13f24764c124e458379/docs/CF-02.md?plain=1#L7)
+
+**Decompose by responsibility. Connect by relationship. Construct by composition.**
+
+[Reactive Responsibility Model (RRM)](GLOSSARY.md#reactive-responsibility-model-rrm) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/d3791e70e52c2e4fb793a13f24764c124e458379/docs/CF-08.md?plain=1#L8)
+
+**Batching = Boundary Control + Value Collection + Release.**
+
+[Batch](GLOSSARY.md#batch) · [rxjs-rag](https://github.com/hansschenker/rxjs-rag/blob/6942914926b797fcd3279b7aefe4100b95f6d58a/docs/OP-12.md?plain=1#L7)
+
+**Chunking = Boundary Control + Lifetime Creation + Live Delivery.**
+
+[Chunk](GLOSSARY.md#chunk) · [rxjs-rag](https://github.com/hansschenker/rxjs-rag/blob/6942914926b797fcd3279b7aefe4100b95f6d58a/docs/OP-12.md?plain=1#L8)
+
+## Time, state and lifetime
+
+**Time tells us when a signal occurs. Causality tells us which change it depends on. Consistency tells us which combinations of observations are admissible.**
+
+[Causality and Consistency](GLOSSARY.md#causality-and-consistency) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/d3791e70e52c2e4fb793a13f24764c124e458379/docs/CF-01.md?plain=1#L7)
+
+**dt is measured. d is specified.**
+
+[Specified and elapsed duration (RSN-T)](GLOSSARY.md#specified-and-elapsed-duration-rsn-t) · [rxjs-rsn](https://github.com/hansschenker/rxjs-rsn/blob/b54167af593ecc8bf3ca3ad37c95f5f43c3ba276/README.md?plain=1#L458)
+
+**A discrete step gives us two questions. What does the workflow remember now? What, if anything, does it send onward?**
+
+[Discrete Mathematical Foundations](GLOSSARY.md#discrete-mathematical-foundations) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/d3791e70e52c2e4fb793a13f24764c124e458379/docs/CF-12.md?plain=1#L20)
+
+**Operator = State Transition + Action Policy**
+
+[Action policy](GLOSSARY.md#action-policy) · [rob-sn](https://github.com/hansschenker/rob-sn/blob/6368a16b1ef996ee5633d7e9e9c16f800be0e25c/README.md?plain=1#L35)
+
+**What is remembered together with what arrived determines what must now be remembered and what must happen next.**
+
+[Reactive Operator Behavior — Set Notation (ROB-SN)](GLOSSARY.md#reactive-operator-behavior-set-notation-rob-sn) · [rob-sn](https://github.com/hansschenker/rob-sn/blob/6368a16b1ef996ee5633d7e9e9c16f800be0e25c/README.md?plain=1#L3)
+
+**An action list is ordered, not atomic.**
+
+[Ordered action word](GLOSSARY.md#ordered-action-word) · [rob-sn](https://github.com/hansschenker/rob-sn/blob/6368a16b1ef996ee5633d7e9e9c16f800be0e25c/README.md?plain=1#L193)
+
+**The pipeline is static. Its execution structure can be dynamic.**
+
+[Runtime connection graph](GLOSSARY.md#runtime-connection-graph) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/d3791e70e52c2e4fb793a13f24764c124e458379/docs/CF-01-14-INSIGHTS.md?plain=1#L50)
+
+**Connection control operates upstream. Signals propagate downstream.**
+
+[Upstream connection control](GLOSSARY.md#upstream-connection-control) · [rxjs-visual-grammar](https://github.com/hansschenker/rxjs-visual-grammar/blob/187fba23a6dc1a1a1208b49222207ff14b5fe55b/README.md?plain=1#L75)
+
+**Local behavior belongs to a reactive element. Global behavior belongs to the connected elements, their ownership, execution relationships and environment.**
+
+[Global Workflow Semantics](GLOSSARY.md#global-workflow-semantics) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/d3791e70e52c2e4fb793a13f24764c124e458379/docs/CF-03.md?plain=1#L7)
+
+**Feedback connects an observed consequence to a future reaction. Control uses that relationship to influence the behavior of a system toward a declared objective.**
+
+[Feedback and Control Theory](GLOSSARY.md#feedback-and-control-theory) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/d3791e70e52c2e4fb793a13f24764c124e458379/docs/CF-04.md?plain=1#L7)
+
+**Activation, ownership and dependency are distinct responsibilities.**
+
+[Reactive Lifetime Model](GLOSSARY.md#reactive-lifetime-model) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/d3791e70e52c2e4fb793a13f24764c124e458379/docs/CF-01-14-INSIGHTS.md?plain=1#L19)
+
+**An Observable description can survive the termination of its execution.**
+
+[Termination](GLOSSARY.md#termination) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/d3791e70e52c2e4fb793a13f24764c124e458379/docs/CF-01-14-INSIGHTS.md?plain=1#L241)
+
+**Multiplicity counts values. Distribution counts consumers of one producer. Concurrency counts active units of work. A picture of three belts can easily make these three questions look like one.**
+
+[Fundamental Dimensions of Computation](GLOSSARY.md#fundamental-dimensions-of-computation) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/d3791e70e52c2e4fb793a13f24764c124e458379/docs/CF-13.md?plain=1#L17)
+
+**Keep computations pure. Make effects explicit. Compose both declaratively. Execute upon connection.**
+
+[Effect operator](GLOSSARY.md#effect-operator) · [rxjs-effect](https://github.com/hansschenker/rxjs-effect/blob/93364c40196631da19c8bf55b797198ec297420d/README.md?plain=1#L5)
+
+## From intention to construction
+
+**The human provides the intention. The Knowledge Graph provides the understanding. The Agent provides the reasoning. RxJS provides the execution. Verification provides the confidence.**
+
+[RxJS Construction Engine (CSE)](GLOSSARY.md#rxjs-construction-engine-cse) · [rxjs-cse](https://github.com/hansschenker/rxjs-cse/blob/1917fcfdc3d73f1b8442b2a5cc4932a5b431b620/README.md)
+
+**The Vocabulary defines what we can express. The Semantic Grammar defines how we recognize it. The Composition Grammar defines how we construct it.**
+
+[RxJS Semantic Grammar (RSG)](GLOSSARY.md#rxjs-semantic-grammar-rsg) · [rxjs-semantic-grammar](https://github.com/hansschenker/rxjs-semantic-grammar/blob/2b1787721373cf61a11d38eb7b23d2d4b38f0f2a/README.md)
+
+**BDD describes the intention. RIM captures the reactive meaning. The Knowledge Graph supplies the candidate solutions. The Agent composes the implementation.**
+
+[Reactive Intention Model (RIM)](GLOSSARY.md#reactive-intention-model-rim) · [rxjs-rim](https://github.com/hansschenker/rxjs-rim/blob/70bef22a2fbfa2f6aba8565669f21e73be13f461/README.md?plain=1#L26)
+
+**RIL is how intentions are constructed. RIM is the semantic object we want to construct.**
+
+[Reactive Intention Language (RIL)](GLOSSARY.md#reactive-intention-language-ril) · [rxjs-rim](https://github.com/hansschenker/rxjs-rim/blob/70bef22a2fbfa2f6aba8565669f21e73be13f461/LINEAR-WORKFLOW.md?plain=1#L45)
+
+**The decision answers what behavior is required. The realization answers which admissible RxJS construct implements it.**
+
+[RxJS decision](GLOSSARY.md#rxjs-decision) · [rxjs-behavioral-language](https://github.com/hansschenker/rxjs-behavioral-language/blob/55fec7a21d1e2e4b0cdd1daf18e4b5bc2611c5ba/docs/typed-dsl.md?plain=1#L209)
+
+**Vocabulary names. Grammar constructs. Semantics explains. Algebra composes. Verification validates.**
+
+[Typed reactive vocabulary](GLOSSARY.md#typed-reactive-vocabulary) · [rxjs-ril](https://github.com/hansschenker/rxjs-ril/blob/700d03b2465624f7ccb48dbf4f3c13e65b6ee0fe/README.md?plain=1#L156)
+
+**Semantic knowledge determines meaning. Structured Output constrains representation. CSE constructs behavior.**
+
+[Structured Output (SO)](GLOSSARY.md#structured-output-so) · [rxjs-so](https://github.com/hansschenker/rxjs-so/blob/e5e48730277be60cfa81a46752eed355613b6b43/README.md?plain=1#L3)
+
+**Valid structure is necessary, not sufficient, for meaning.**
+
+[Wire schema](GLOSSARY.md#wire-schema) · [rxjs-so](https://github.com/hansschenker/rxjs-so/blob/e5e48730277be60cfa81a46752eed355613b6b43/docs/SO-02.md?plain=1#L9)
+
+**Knowledge grounds the interpretation. The schema constrains its representation. Neither establishes semantic acceptance.**
+
+[Grounded interpretation](GLOSSARY.md#grounded-interpretation) · [rxjs-so](https://github.com/hansschenker/rxjs-so/blob/e5e48730277be60cfa81a46752eed355613b6b43/docs/SO-04.md?plain=1#L11)
+
+**A real evidence ID is not evidence of the correct behavior. A model inference is not an approved assumption.**
+
+[Approved assumption](GLOSSARY.md#approved-assumption) · [rxjs-so](https://github.com/hansschenker/rxjs-so/blob/e5e48730277be60cfa81a46752eed355613b6b43/docs/SO-06.md?plain=1#L11)
+
+**Describe the behavior independently of the technology that implements it.**
+
+[Reactive Knowledge Unit (RKU)](GLOSSARY.md#reactive-knowledge-unit-rku) · [rxjs-rku](https://github.com/hansschenker/rxjs-rku/blob/4494e243bbf789bbc81b0a99f9bc440654816d3f/README.md?plain=1#L3)
+
+**One knowledge model. Multiple perspectives. One canonical source.**
+
+[Reactive Semantic Matrix (RSM)](GLOSSARY.md#reactive-semantic-matrix-rsm) · [rxjs-rsm](https://github.com/hansschenker/rxjs-rsm/blob/e45f3b8256e9f5c1db34e236e4a11fb1203a6410/README.md?plain=1#L2)
+
+**One repository per knowledge responsibility. One central hub for navigation. Semantic hyperlinks connect the knowledge.**
+
+[RxJS Knowledge Web](GLOSSARY.md#rxjs-knowledge-web) · [rxjs-knowledge-web](https://github.com/hansschenker/rxjs-knowledge-web/blob/ea82e937f48514016d4cfeb2ca3688820417dfcb/README.md?plain=1#L206)
+
+## What counts as evidence
+
+**Different constructions may implement the same intention, but equivalence is always relative to what we observe and the conditions under which we observe it.**
+
+[Semantic Equivalence](GLOSSARY.md#semantic-equivalence) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/d3791e70e52c2e4fb793a13f24764c124e458379/docs/CF-05.md?plain=1#L7)
+
+**Correctness is not a property of an operator name. It is a relationship between an implementation, the intended behavior, the environment in which it executes and the observations that the requirement constrains.**
+
+[Semantic Correctness and Verification](GLOSSARY.md#semantic-correctness-and-verification) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/d3791e70e52c2e4fb793a13f24764c124e458379/docs/CF-06.md?plain=1#L7)
+
+**Given these values flowing over time, which values should flow out, and when?**
+
+[Marble Specification](GLOSSARY.md#marble-specification) · [rxjs-mdd](https://github.com/hansschenker/rxjs-mdd/blob/bb0bd3faa8b142d4b5df2fc94f55d3e2545177ab/README.md?plain=1#L19)
+
+**Mealy describes transitions. LTL describes behaviors.**
+
+[RxJS-LTL profile](GLOSSARY.md#rxjs-ltl-profile) · [rxjs-ltl](https://github.com/hansschenker/rxjs-ltl/blob/923f6e44ff07393133987565568e8af60cbb86aa/README.md?plain=1#L30)
+
+**One behaviorally distinct STT row = one minimum test obligation.**
+
+[Minimum test obligation](GLOSSARY.md#minimum-test-obligation) · [rxjs-mealy-to-testcase](https://github.com/hansschenker/rxjs-mealy-to-testcase/blob/42bfd359cf347af99f1301a7c283fa9f07b21840/README.md?plain=1#L27)
+
+**A model predicts behavior. A runtime test observes behavior.**
+
+[RxJS Formal Way](GLOSSARY.md#rxjs-formal-way) · [rxjs-formal-way](https://github.com/hansschenker/rxjs-formal-way/blob/9034dadb805bf0a6e45801e05f2d83cf7290eca3/docs/FORMAL-METHOD.md?plain=1#L15)
+
+**The converter never silently invents missing machine semantics.**
+
+[Convertible BDD](GLOSSARY.md#convertible-bdd) · [bdd-to-mealy](https://github.com/hansschenker/bdd-to-mealy/blob/30ab9df5e060be0cd3f23a0300f66866168ffdc4/README.md?plain=1#L62)
+
+**Analyze formally. Document behaviorally.**
+
+[Documentation from Mealy](GLOSSARY.md#documentation-from-mealy) · [rxjs-from-mealy-to-documentation-claude](https://github.com/hansschenker/rxjs-from-mealy-to-documentation-claude/blob/248cf6f096c6e150cf78df629d2849869b583a22/README.md?plain=1#L21)
+
+## What minimal compositions reveal
+
+**Decomposition reveals the primitives. Composition reveals their expressive power.**
+
+[Operator decomposition (H1)](GLOSSARY.md#operator-decomposition-h1) · [rxjs-minimal](https://github.com/hansschenker/rxjs-minimal/blob/5682a7529d1d0337bb3140207a61c30e2e6fdcc1/docs/MIN-01.md?plain=1#L64)
+
+**Selecting one value answers “how many?” Ending the subscription answers “until when?”**
+
+[Early normal completion](GLOSSARY.md#early-normal-completion) · [rxjs-minimal](https://github.com/hansschenker/rxjs-minimal/blob/5682a7529d1d0337bb3140207a61c30e2e6fdcc1/docs/MIN-06.md?plain=1#L14)
+
+**The last map connects first and projects last.**
+
+[The lift abstraction](GLOSSARY.md#the-lift-abstraction) · [rxjs-minimal](https://github.com/hansschenker/rxjs-minimal/blob/5682a7529d1d0337bb3140207a61c30e2e6fdcc1/docs/MIN-14.md?plain=1#L29)
+
+**Removing a name from our vocabulary and removing work from an execution are separate decisions.**
+
+[Implementation minimalism](GLOSSARY.md#implementation-minimalism) · [rxjs-minimal](https://github.com/hansschenker/rxjs-minimal/blob/5682a7529d1d0337bb3140207a61c30e2e6fdcc1/docs/MIN-16.md?plain=1#L108)
+
+**In our attempt to reduce RxJS to its minimum, we considerably expanded our understanding of RxJS.**
+
+[RxJS Minimal](GLOSSARY.md#rxjs-minimal) · [rxjs-minimal](https://github.com/hansschenker/rxjs-minimal/blob/5682a7529d1d0337bb3140207a61c30e2e6fdcc1/README.md?plain=1#L42)
+
+## Putting the pieces together
+
+**We started by asking how values move through RxJS. We discovered that understanding RxJS requires understanding what starts, what changes, what remembers, what interacts, what stops and who is responsible for it all.**
+
+[Conceptual Foundations (CF)](GLOSSARY.md#conceptual-foundations-cf) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/d3791e70e52c2e4fb793a13f24764c124e458379/docs/CF-01-14-INSIGHTS.md?plain=1#L347)

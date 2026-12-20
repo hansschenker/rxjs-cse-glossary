@@ -316,7 +316,7 @@ Follow a term into the glossary or open the project at the revision used to comp
 
 ## rxjs-minimal
 
-31 entries · [Source snapshot](https://github.com/hansschenker/rxjs-minimal/tree/428ea79fdd72d0bf590835fbc4bb12e9e94b874f) · [Current project](https://github.com/hansschenker/rxjs-minimal)
+31 entries · [Source snapshot](https://github.com/hansschenker/rxjs-minimal/tree/f18247bc705d6c10e439af94b02d5f7c9e4ced1b) · [Current project](https://github.com/hansschenker/rxjs-minimal)
 
 [Absence policy](GLOSSARY.md#absence-policy) · [Backup sensor test](GLOSSARY.md#backup-sensor-test) · [Behavioral rewrite](GLOSSARY.md#behavioral-rewrite) · [Can cardinality carry memory?](GLOSSARY.md#can-cardinality-carry-memory) · [Completion obligation](GLOSSARY.md#completion-obligation) · [Compositional minimalism](GLOSSARY.md#compositional-minimalism) · [Concurrency limit and flattening policy](GLOSSARY.md#concurrency-limit-and-flattening-policy) · [Coordination policy](GLOSSARY.md#coordination-policy)
 

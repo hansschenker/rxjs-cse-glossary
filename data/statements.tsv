@@ -67,3 +67,4 @@ Putting the pieces together	We started by asking how values move through RxJS. W
 Putting the pieces together	The Knowledge Web connects our repositories. The Glossary connects our concepts.	rxjs-knowledge-web	Discussion	rxjs-knowledge-web	README.md#repository-index
 Putting the pieces together	Knowledge can be collected quickly. Understanding grows through reflection, experimentation and discovery.	intuition-specification-verification	Discussion	rxjs-explained	README.md#approach
 Putting the pieces together	Variance tells us which types fit. A behavioral test tells us whether the replacement keeps the workflow’s promise.	behavioral-rewrite	Source	rxjs-minimal	docs/MIN-18.md#L159
+Putting the pieces together	Sometimes the complexity of a concept lies in the way it is expressed. A better expression reveals the simplicity of the underlying idea.	the-lift-abstraction	Discussion	rxjs-minimal	docs/MIN-18.md#a-functional-rewrite-without-this

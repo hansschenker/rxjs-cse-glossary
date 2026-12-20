@@ -2,7 +2,7 @@
 
 [Home](README.md) · [A–Z](GLOSSARY.md) · [Short forms](SHORT-FORMS.md) · [Topics](TOPICS.md) · [Operators](OPERATORS.md) · [Statements](ESSENTIAL-STATEMENTS.md) · [Repositories](SOURCES.md)
 
-67 statements for revisiting the ideas behind the glossary. Each statement links to a glossary term and further reading. Entries marked “Discussion” preserve the wording of our conversations. The others come from the linked project texts, with formatting normalized.
+68 statements for revisiting the ideas behind the glossary. Each statement links to a glossary term and further reading. Entries marked “Discussion” preserve the wording of our conversations. The others come from the linked project texts, with formatting normalized.
 
 [Functions and event sources](#functions-and-event-sources) · [What moves and what stays the same](#what-moves-and-what-stays-the-same) · [Structure and behavior](#structure-and-behavior) · [Time, state and lifetime](#time-state-and-lifetime) · [From intention to construction](#from-intention-to-construction) · [What counts as evidence](#what-counts-as-evidence) · [What minimal compositions reveal](#what-minimal-compositions-reveal) · [Putting the pieces together](#putting-the-pieces-together)
 
@@ -258,23 +258,23 @@
 
 **Decomposition reveals the primitives. Composition reveals their expressive power.**
 
-[Operator decomposition (H1)](GLOSSARY.md#operator-decomposition-h1) · [rxjs-minimal](https://github.com/hansschenker/rxjs-minimal/blob/5682a7529d1d0337bb3140207a61c30e2e6fdcc1/docs/MIN-01.md?plain=1#L64)
+[Operator decomposition (H1)](GLOSSARY.md#operator-decomposition-h1) · [rxjs-minimal](https://github.com/hansschenker/rxjs-minimal/blob/428ea79fdd72d0bf590835fbc4bb12e9e94b874f/docs/MIN-01.md?plain=1#L64)
 
 **Selecting one value answers “how many?” Ending the subscription answers “until when?”**
 
-[Early normal completion](GLOSSARY.md#early-normal-completion) · [rxjs-minimal](https://github.com/hansschenker/rxjs-minimal/blob/5682a7529d1d0337bb3140207a61c30e2e6fdcc1/docs/MIN-06.md?plain=1#L14)
+[Early normal completion](GLOSSARY.md#early-normal-completion) · [rxjs-minimal](https://github.com/hansschenker/rxjs-minimal/blob/428ea79fdd72d0bf590835fbc4bb12e9e94b874f/docs/MIN-06.md?plain=1#L14)
 
 **The last map connects first and projects last.**
 
-[The lift abstraction](GLOSSARY.md#the-lift-abstraction) · [rxjs-minimal](https://github.com/hansschenker/rxjs-minimal/blob/5682a7529d1d0337bb3140207a61c30e2e6fdcc1/docs/MIN-14.md?plain=1#L29)
+[The lift abstraction](GLOSSARY.md#the-lift-abstraction) · [rxjs-minimal](https://github.com/hansschenker/rxjs-minimal/blob/428ea79fdd72d0bf590835fbc4bb12e9e94b874f/docs/MIN-14.md?plain=1#L29)
 
 **Removing a name from our vocabulary and removing work from an execution are separate decisions.**
 
-[Implementation minimalism](GLOSSARY.md#implementation-minimalism) · [rxjs-minimal](https://github.com/hansschenker/rxjs-minimal/blob/5682a7529d1d0337bb3140207a61c30e2e6fdcc1/docs/MIN-16.md?plain=1#L108)
+[Implementation minimalism](GLOSSARY.md#implementation-minimalism) · [rxjs-minimal](https://github.com/hansschenker/rxjs-minimal/blob/428ea79fdd72d0bf590835fbc4bb12e9e94b874f/docs/MIN-16.md?plain=1#L108)
 
 **In our attempt to reduce RxJS to its minimum, we considerably expanded our understanding of RxJS.**
 
-[RxJS Minimal](GLOSSARY.md#rxjs-minimal) · [rxjs-minimal](https://github.com/hansschenker/rxjs-minimal/blob/5682a7529d1d0337bb3140207a61c30e2e6fdcc1/README.md?plain=1#L42)
+[RxJS Minimal](GLOSSARY.md#rxjs-minimal) · [rxjs-minimal](https://github.com/hansschenker/rxjs-minimal/blob/428ea79fdd72d0bf590835fbc4bb12e9e94b874f/README.md?plain=1#L42)
 
 ## Putting the pieces together
 
@@ -289,3 +289,7 @@
 **Knowledge can be collected quickly. Understanding grows through reflection, experimentation and discovery.**
 
 [Intuition → Specification → Verification](GLOSSARY.md#intuition-specification-verification) · [Discussion · rxjs-explained](https://github.com/hansschenker/rxjs-explained/blob/2cd2ad00fa15623d347c5dfd1d04461e5c5eefd7/README.md#approach)
+
+**Variance tells us which types fit. A behavioral test tells us whether the replacement keeps the workflow’s promise.**
+
+[Behavioral rewrite](GLOSSARY.md#behavioral-rewrite) · [rxjs-minimal](https://github.com/hansschenker/rxjs-minimal/blob/428ea79fdd72d0bf590835fbc4bb12e9e94b874f/docs/MIN-18.md?plain=1#L159)

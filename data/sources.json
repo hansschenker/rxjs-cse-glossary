@@ -37,7 +37,7 @@
   "rxjs-mdd": "bb0bd3faa8b142d4b5df2fc94f55d3e2545177ab",
   "rxjs-mealy-analysis": "8574e825a123ce3ef0ce69344327aab5715cf384",
   "rxjs-mealy-to-testcase": "42bfd359cf347af99f1301a7c283fa9f07b21840",
-  "rxjs-minimal": "5682a7529d1d0337bb3140207a61c30e2e6fdcc1",
+  "rxjs-minimal": "428ea79fdd72d0bf590835fbc4bb12e9e94b874f",
   "rxjs-ofd": "eca70ab5a2038ea3d1402a16f2be27dbfac0bbb0",
   "rxjs-operator-analyzer-claude": "77f65a731208bdea3633d2c27ec23603a3eb4371",
   "rxjs-operator-behavior-set-notation": "69d32fdff0a368989ff76505c4884aedc49bfb33",

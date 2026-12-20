@@ -1,0 +1,10 @@
+node_modules/
+docs/.vitepress/cache/
+docs/.vitepress/dist/
+docs/.vitepress/generated/
+docs/public/RxJS-CSE-Glossary.html
+docs/topics.md
+docs/repositories.md
+docs/short-forms.md
+*.log
+.DS_Store

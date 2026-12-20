@@ -1,5 +1,5 @@
 // Run with Node.js 22+ from any directory. No network requests or packages.
-import { readFileSync, writeFileSync } from 'node:fs';
+import { copyFileSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
 
 const file = name => new URL('../' + name, import.meta.url);
@@ -138,3 +138,26 @@ const template=read('tools/browser.html');
 assert.equal(template.split('__CSE_JSON__').length,2);
 write('RxJS-CSE-Glossary.html',template.replace('__CSE_JSON__',()=>JSON.stringify(data).replaceAll('<','\\u003c')));
 console.log(`${terms.length} terms · ${statements.length} statements · ${strategies.size} strategies · ${operators.length} cards · ${bindings.size} bindings · ${new Set(terms.map(r=>r.repo)).size} repositories`);
+
+// Reuse the reviewed data and Markdown indexes for the VitePress edition.
+if (process.argv.includes('--site')) {
+  mkdirSync(file('docs/.vitepress/generated/'), { recursive:true });
+  const catalog = {
+    terms,
+    statements:statements.map((r,i) => ({...r,number:i+1,id:'statement-'+(i+1)})),
+    operators:operators.map(({labels, reports, ...r}) => ({
+      ...r, id:'operator-'+r.term, labels:labels.map(({term,id})=>({term,id})),
+      reports:reports.map(name=>({name,url:sessionUrl(name)}))
+    }))
+  };
+  write('docs/.vitepress/generated/catalog.json',JSON.stringify(catalog));
+  copyFileSync(file('RxJS-CSE-Glossary.html'),file('docs/public/RxJS-CSE-Glossary.html'));
+  for (const [input,output] of [['SOURCES','repositories'],['TOPICS','topics'],['SHORT-FORMS','short-forms']]) {
+    // Use VitePress navigation and the page outline in place of the GitHub menus.
+    const body=read(input+'.md').replace(nav+'\n\n','')
+      .replace(/^\[.+\]\(#[^)]+\)( · \[.+\]\(#[^)]+\))+\n\n/m,'')
+      .replaceAll('](GLOSSARY.md#','](./index.md#')
+      .replaceAll('](OPERATORS.md)','](./operators.md)');
+    write('docs/'+output+'.md', body);
+  }
+}

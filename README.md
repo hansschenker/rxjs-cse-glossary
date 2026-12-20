@@ -1,5 +1,11 @@
 # RxJS CSE Glossary
 
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [67 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+
+**Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
+
+**Research direction and teaching goals — [Hans Schenker](https://github.com/hansschenker).**
+
 [**Glossary A–Z**](GLOSSARY.md) · [Short forms and symbols](SHORT-FORMS.md) · [Topics](TOPICS.md) · [Operators](OPERATORS.md) · [**Essential statements**](ESSENTIAL-STATEMENTS.md) · [Repositories](SOURCES.md)
 
 **Functional Programming makes functions first-class citizens, enabling function composition.**
@@ -60,7 +66,27 @@ The first two and last two statements preserve the wording of our discussions. T
 
 Edit [terms.tsv](data/terms.tsv), [statements.tsv](data/statements.tsv) or [operators.tsv](data/operators.tsv). Keep term IDs stable so existing links continue to work. Use semicolons between lookup names and record the reviewed Git revision in [sources.json](data/sources.json). Run `node tools/build.mjs` with Node.js 22 or later to rebuild the indexes and offline file. The build uses no external packages. Update the counts on this page when the collection changes.
 
-Research direction by [Hans Schenker](https://github.com/hansschenker). Glossary compiled with [ChatGPT](https://chatgpt.com/) (OpenAI).
+## Vite and VitePress
+
+Use Node.js 22 or later. The [portfolio](https://github.com/hansschenker/hansschenker.github.io) builds with Node.js 24.
+
+```bash
+npm ci
+npm run dev
+```
+
+Open the local URL printed by VitePress under `/rxjs-cse-glossary/`. The development server generates the data before starting. After changing the TSV files run `npm run generate` again. The Markdown, offline and web editions share the same entries and source references.
+
+```bash
+npm run build
+npm run preview
+```
+
+The production build renders seven pages, copies the offline file and checks internal links, term IDs, references, credits and the sitemap. Vite serves the preview from `docs/.vitepress/dist`. The generated site stays out of Git.
+
+### Publishing
+
+The [glossary workflow](.github/workflows/docs.yml) checks changes to this repository. The [portfolio workflow](https://github.com/hansschenker/hansschenker.github.io/blob/main/.github/workflows/pages.yml) builds the glossary from `main` and includes it in the GitHub Pages deployment at [netxpert.ch/rxjs-cse-glossary/](https://netxpert.ch/rxjs-cse-glossary/). Future glossary changes go live on the next portfolio deployment. The portfolio workflow also supports a manual run.
 
 ## Related repositories
 

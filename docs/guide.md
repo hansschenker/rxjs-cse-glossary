@@ -1,0 +1,43 @@
+# Reading guide
+
+**Knowledge can be collected quickly. Understanding grows through reflection, experimentation and discovery.**
+
+Pick one [essential statement](./statements.md), predict what a small workflow will do and check your prediction against an example. That is the teaching method we call [Intuition → Specification → Verification](./index.md#intuition-specification-verification).
+
+## When does an old search become obsolete?
+
+Suppose a view waits for 300 ms of quiet before starting a search. A new accepted query replaces the previous search. One view is connected throughout the experiment, with no sharing. Each search returns one result and completes.
+
+| Time | Event |
+| ---: | --- |
+| 0 ms | The user types `Rx`. |
+| 300 ms | The search for `Rx` starts. |
+| 400 ms | The user changes the query to `RxJS`. |
+| 500 ms | The result for `Rx` arrives. |
+| 700 ms | The query `RxJS` passes the quiet period. |
+
+Will the view receive the result for `Rx` at 500 ms?
+
+::: details Check your prediction
+**Yes.** In `debounceTime(300)` followed by `switchMap(search)`, the first operator waits for silence. The second can only replace a search when it receives the next accepted query. At 500 ms it still listens to the first search.
+
+If the first search were still running at 700 ms, `switchMap` would unsubscribe from it. Whether the underlying request also stops depends on the adapter’s [physical cancellation](./index.md#physical-cancellation) support.
+:::
+
+Change one requirement. Every keystroke should immediately invalidate the previous search. Which step now needs to see the raw input? Compare [TIM.Quiet](./index.md#tim-quiet-wait-for-quietness) with [CON.Latest](./index.md#con-latest-replace-with-latest) and revisit [the Live Search example](https://github.com/hansschenker/rxjs-cse/blob/main/examples/live-search.md).
+
+## Find the right starting point
+
+- Search the [glossary](./index.md) for a name, an alias or part of a definition. Select a term’s title to get a direct link.
+- Look up [short forms and symbols](./short-forms.md) when you encounter `RIM`, `ST-02` or `T?`.
+- Browse [topics](./topics.md) for a family of ideas or [repositories](./repositories.md) for the work behind them.
+- Use the [operator index](./operators.md) to connect public names to their strategies and behavior cards. The proposed labels are teaching aids.
+- <a href="./RxJS-CSE-Glossary.html" download>Download the offline glossary</a> to search locally. Save the HTML file and open it in your browser. The source links require an internet connection.
+
+## Sources and contributors
+
+Most links point to the revision reviewed for this glossary. They document usage or related material. The earliest introduction of a term can predate the linked text. Statements marked *Discussion* preserve the wording of our conversations.
+
+**[ChatGPT (OpenAI)](https://chatgpt.com/) is the main contributor to the glossary and website.** Its contributions include the definitions, the selection of essential statements, the source indexes, the interactive search and the VitePress implementation.
+
+[Hans Schenker](https://github.com/hansschenker) leads the research and sets the teaching direction for the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). Explore the [project files](https://github.com/hansschenker/rxjs-cse-glossary) or return to the [RxJS Project Portfolio](https://netxpert.ch/).

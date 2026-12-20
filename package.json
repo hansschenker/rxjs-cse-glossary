@@ -1,0 +1,25 @@
+{
+  "name": "rxjs-cse-glossary",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Searchable reference for the RxJS Construction Engine research",
+  "scripts": {
+    "generate": "node tools/build.mjs --site",
+    "dev": "npm run generate && vitepress dev docs",
+    "build": "npm run generate && vitepress build docs && npm run check",
+    "check": "node tools/check-site.mjs",
+    "preview": "vite preview --base /rxjs-cse-glossary/ --outDir docs/.vitepress/dist",
+    "docs:dev": "npm run dev",
+    "docs:build": "npm run build",
+    "docs:preview": "npm run preview"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "vite": "5.4.21",
+    "vitepress": "1.6.4",
+    "vue": "3.5.22"
+  }
+}

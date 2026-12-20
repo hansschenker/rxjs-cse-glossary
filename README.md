@@ -10,7 +10,9 @@
 
 ## Find your way through the research
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **967 entries from 79 repositories** and **65 essential statements**. The examples use RxJS 7.8.2.
+**The Knowledge Web connects our repositories. The Glossary connects our concepts.**
+
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **967 entries from 79 repositories** and **66 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -50,7 +52,7 @@ The distinction is visible while the user is still typing. A result from the pre
 
 The glossary includes our own vocabulary, proposed teaching names and established concepts that help explain the projects. A source link points to a document or passage at the revision reviewed. It establishes usage or context. Historical priority across repositories and conversations remains open. CF-07 links to the [published synthesis](https://github.com/hansschenker/rxjs-cf/blob/d3791e70e52c2e4fb793a13f24764c124e458379/docs/CF-01-14-INSIGHTS.md) because the chapter number is reserved.
 
-The first two statements preserve our discussion wording. The other 63 are drawn from the linked texts. The [proposed operator names](TOPICS.md#proposed-operator-names) help with discovery. For example, `gateLatestAfterSilence` is a discussion label for `debounceTime`. The [operator index](OPERATORS.md) identifies the actual exports.
+The opening pair and the closing statement preserve the wording of our discussions. The other 63 come from the linked texts. The [proposed operator names](TOPICS.md#proposed-operator-names) help with discovery. For example, `gateLatestAfterSilence` is a discussion label for `debounceTime`. The [operator index](OPERATORS.md) identifies the actual exports.
 
 ## Maintaining the glossary
 

@@ -64,3 +64,4 @@ What minimal compositions reveal	The last map connects first and projects last.	
 What minimal compositions reveal	Removing a name from our vocabulary and removing work from an execution are separate decisions.	implementation-minimalism	Source	rxjs-minimal	docs/MIN-16.md#L108
 What minimal compositions reveal	In our attempt to reduce RxJS to its minimum, we considerably expanded our understanding of RxJS.	rxjs-minimal	Source	rxjs-minimal	README.md#L42
 Putting the pieces together	We started by asking how values move through RxJS. We discovered that understanding RxJS requires understanding what starts, what changes, what remembers, what interacts, what stops and who is responsible for it all.	conceptual-foundations-cf	Source	rxjs-cf	docs/CF-01-14-INSIGHTS.md#L347
+Putting the pieces together	The Knowledge Web connects our repositories. The Glossary connects our concepts.	rxjs-knowledge-web	Discussion	rxjs-knowledge-web	README.md#repository-index

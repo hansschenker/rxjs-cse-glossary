@@ -123,12 +123,12 @@ opPage+=table(['RxJS name and card','Behavior','Strategy','Review','Project labe
 opPage+='## Evidence\n\n'+link('Human-readable RKU catalog',source('rxjs-rku','cards/README.md'))+' · '+link('Machine-readable records',source('rxjs-rag','knowledge/rkus.json'))+' · '+link('Session history',source('rxjs-rag','README.md'))+'\n';
 write('OPERATORS.md',opPage);
 const sections=group(statements,r=>r.topic,false);
-let quotes=page('Essential statements',`${statements.length} statements for revisiting the ideas behind the glossary. The opening pair preserves the wording of our discussion. The remaining statements come from the linked project texts, with formatting normalized. Each statement leads to a term and a source.`);
+let quotes=page('Essential statements',`${statements.length} statements for revisiting the ideas behind the glossary. Each statement links to a glossary term and further reading. Entries marked “Discussion” preserve the wording of our conversations. The others come from the linked project texts, with formatting normalized.`);
 quotes+=sections.map(([s])=>link(s,'#'+s.toLowerCase().replace(/,/g,'').replace(/ /g,'-'))).join(' · ')+'\n\n';
 for (const [s,items] of sections) {
   quotes+='## '+s+'\n\n';
   for (const r of items) {
-    const label=r.origin==='Discussion'?'Discussion · related chapter':r.repo;
+    const label=r.origin==='Discussion'?'Discussion · '+r.repo:r.repo;
     quotes+='**'+md(r.text)+'**\n\n'+term(r.termId)+' · '+link(label,r.url)+'\n\n';
   }
 }

@@ -2,7 +2,7 @@
 
 [Home](README.md) · [A–Z](GLOSSARY.md) · [Short forms](SHORT-FORMS.md) · [Topics](TOPICS.md) · [Operators](OPERATORS.md) · [Statements](ESSENTIAL-STATEMENTS.md) · [Repositories](SOURCES.md)
 
-65 statements for revisiting the ideas behind the glossary. The opening pair preserves the wording of our discussion. The remaining statements come from the linked project texts, with formatting normalized. Each statement leads to a term and a source.
+66 statements for revisiting the ideas behind the glossary. Each statement links to a glossary term and further reading. Entries marked “Discussion” preserve the wording of our conversations. The others come from the linked project texts, with formatting normalized.
 
 [Functions and event sources](#functions-and-event-sources) · [What moves and what stays the same](#what-moves-and-what-stays-the-same) · [Structure and behavior](#structure-and-behavior) · [Time, state and lifetime](#time-state-and-lifetime) · [From intention to construction](#from-intention-to-construction) · [What counts as evidence](#what-counts-as-evidence) · [What minimal compositions reveal](#what-minimal-compositions-reveal) · [Putting the pieces together](#putting-the-pieces-together)
 
@@ -10,11 +10,11 @@
 
 **Functional Programming makes functions first-class citizens, enabling function composition.**
 
-[First-class functions](GLOSSARY.md#first-class-functions) · [Discussion · related chapter](https://github.com/hansschenker/rxjs-cf/blob/d3791e70e52c2e4fb793a13f24764c124e458379/docs/CF-14.md)
+[First-class functions](GLOSSARY.md#first-class-functions) · [Discussion · rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/d3791e70e52c2e4fb793a13f24764c124e458379/docs/CF-14.md)
 
 **Reactive Extensions makes event sources first-class citizens, enabling event source composition.**
 
-[First-class event sources](GLOSSARY.md#first-class-event-sources) · [Discussion · related chapter](https://github.com/hansschenker/rxjs-cf/blob/d3791e70e52c2e4fb793a13f24764c124e458379/docs/CF-14.md)
+[First-class event sources](GLOSSARY.md#first-class-event-sources) · [Discussion · rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/d3791e70e52c2e4fb793a13f24764c124e458379/docs/CF-14.md)
 
 **A pipeable operator is a first-class function that takes one first-class event source and returns another.**
 
@@ -281,3 +281,7 @@
 **We started by asking how values move through RxJS. We discovered that understanding RxJS requires understanding what starts, what changes, what remembers, what interacts, what stops and who is responsible for it all.**
 
 [Conceptual Foundations (CF)](GLOSSARY.md#conceptual-foundations-cf) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/d3791e70e52c2e4fb793a13f24764c124e458379/docs/CF-01-14-INSIGHTS.md?plain=1#L347)
+
+**The Knowledge Web connects our repositories. The Glossary connects our concepts.**
+
+[RxJS Knowledge Web](GLOSSARY.md#rxjs-knowledge-web) · [Discussion · rxjs-knowledge-web](https://github.com/hansschenker/rxjs-knowledge-web/blob/ea82e937f48514016d4cfeb2ca3688820417dfcb/README.md#repository-index)

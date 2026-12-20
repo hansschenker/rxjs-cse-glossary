@@ -168,7 +168,7 @@ const card = row => {
   }
   const meta = element('div',undefined,'meta');
   meta.append(element('span',row.topic));
-  if (row.origin === 'Discussion') meta.append(element('span','Discussion · related chapter'));
+  if (row.origin === 'Discussion') meta.append(element('span','Discussion'));
   if (row.related) {
     const jump = element('button',row.related+' →');
     jump.addEventListener('click',() => {

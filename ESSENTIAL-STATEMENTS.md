@@ -2,27 +2,27 @@
 
 [Home](README.md) · [A–Z](GLOSSARY.md) · [Short forms](SHORT-FORMS.md) · [Topics](TOPICS.md) · [Operators](OPERATORS.md) · [Statements](ESSENTIAL-STATEMENTS.md) · [Repositories](SOURCES.md)
 
-76 statements for revisiting the ideas behind the glossary. Each statement links to a glossary term and further reading. Entries marked “Discussion” preserve the wording of our conversations. The others come from the linked project texts, with formatting normalized.
+92 statements for revisiting the ideas behind the glossary. Each statement links to a glossary term and further reading. Entries marked “Discussion” preserve the wording of our conversations. The others come from the linked project texts, with formatting normalized.
 
-[Functions and event sources](#functions-and-event-sources) · [What moves and what stays the same](#what-moves-and-what-stays-the-same) · [Structure and behavior](#structure-and-behavior) · [Time, state and lifetime](#time-state-and-lifetime) · [From intention to construction](#from-intention-to-construction) · [What counts as evidence](#what-counts-as-evidence) · [What minimal compositions reveal](#what-minimal-compositions-reveal) · [Putting the pieces together](#putting-the-pieces-together) · [Policies as explicit decisions](#policies-as-explicit-decisions) · [Pipelines and workflows](#pipelines-and-workflows) · [Abstraction and composition](#abstraction-and-composition)
+[Functions and event sources](#functions-and-event-sources) · [What moves and what stays the same](#what-moves-and-what-stays-the-same) · [Structure and behavior](#structure-and-behavior) · [Time, state and lifetime](#time-state-and-lifetime) · [From intention to construction](#from-intention-to-construction) · [What counts as evidence](#what-counts-as-evidence) · [What minimal compositions reveal](#what-minimal-compositions-reveal) · [Putting the pieces together](#putting-the-pieces-together) · [Policies as explicit decisions](#policies-as-explicit-decisions) · [Pipelines and workflows](#pipelines-and-workflows) · [Abstraction and composition](#abstraction-and-composition) · [RxJS Observable as a communication protocol](#rxjs-observable-as-a-communication-protocol) · [Time, latency and concurrency](#time-latency-and-concurrency) · [Communication and composition](#communication-and-composition)
 
 ## Functions and event sources
 
 **Functional Programming makes functions first-class citizens, enabling function composition.**
 
-[First-class functions](GLOSSARY.md#first-class-functions) · [Discussion · rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/27627f5dafe683aa89207969c778c9d95dc514ed/docs/CF-14.md)
+[First-class functions](GLOSSARY.md#first-class-functions) · [Discussion · rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-14.md)
 
 **Reactive Extensions makes event sources first-class citizens, enabling event source composition.**
 
-[First-class event sources](GLOSSARY.md#first-class-event-sources) · [Discussion · rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/27627f5dafe683aa89207969c778c9d95dc514ed/docs/CF-14.md)
+[First-class event sources](GLOSSARY.md#first-class-event-sources) · [Discussion · rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-14.md)
 
 **A pipeable operator is a first-class function that takes one first-class event source and returns another.**
 
-[Pipeable operator](GLOSSARY.md#pipeable-operator) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/27627f5dafe683aa89207969c778c9d95dc514ed/docs/CF-14.md?plain=1#L144)
+[Pipeable operator](GLOSSARY.md#pipeable-operator) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-14.md?plain=1#L144)
 
 **A function can be passed without being called. An Observable can be emitted without being subscribed to.**
 
-[Event source](GLOSSARY.md#event-source) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/27627f5dafe683aa89207969c778c9d95dc514ed/docs/CF-14.md?plain=1#L94)
+[Event source](GLOSSARY.md#event-source) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-14.md?plain=1#L94)
 
 **Define the behavior first. Supply a stream later. Subscribe when that dataflow should run.**
 
@@ -40,7 +40,7 @@
 
 **The domain can change. The RxJS machine stays the same.**
 
-[Domain computation](GLOSSARY.md#domain-computation) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/27627f5dafe683aa89207969c778c9d95dc514ed/docs/CF-01-15-INSIGHTS.md?plain=1#L227)
+[Domain computation](GLOSSARY.md#domain-computation) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-01-15-INSIGHTS.md?plain=1#L227)
 
 **Parametricity separates the knowledge of values from the knowledge of how to process their sequence.**
 
@@ -48,7 +48,7 @@
 
 **Separate the semantics of the transported value from the semantics of its reactive computation.**
 
-[Reactive Parametricity Model (RPM)](GLOSSARY.md#reactive-parametricity-model-rpm) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/27627f5dafe683aa89207969c778c9d95dc514ed/docs/CF-09.md?plain=1#L8)
+[Reactive Parametricity Model (RPM)](GLOSSARY.md#reactive-parametricity-model-rpm) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-09.md?plain=1#L8)
 
 **RxJS DNA is the set of composable reactive instructions from which an executing system produces behavior over time.**
 
@@ -74,7 +74,7 @@
 
 **Count the streams supplied to the operation. Then ask what travels through them.**
 
-[Reactive arity](GLOSSARY.md#reactive-arity) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/27627f5dafe683aa89207969c778c9d95dc514ed/docs/CF-10.md?plain=1#L8)
+[Reactive arity](GLOSSARY.md#reactive-arity) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-10.md?plain=1#L8)
 
 **The type signature describes the structural possibilities of an operation. The reactive behavior describes what the operation actually does over time.**
 
@@ -86,19 +86,19 @@
 
 **Structure tells us what can connect. Strategy describes the computation. Policy decides what happens when events compete. Parameters specialize the operation. Behavior tells us what to expect and what to observe over time.**
 
-[Five Levels of Reactive Computation](GLOSSARY.md#five-levels-of-reactive-computation) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/27627f5dafe683aa89207969c778c9d95dc514ed/docs/CF-11.md?plain=1#L14)
+[Five Levels of Reactive Computation](GLOSSARY.md#five-levels-of-reactive-computation) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-11.md?plain=1#L14)
 
 **Behavior = Strategy + Policy + Parameterization**
 
-[Behavior equation](GLOSSARY.md#behavior-equation) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/27627f5dafe683aa89207969c778c9d95dc514ed/docs/CF-01-15-INSIGHTS.md?plain=1#L175)
+[Behavior equation](GLOSSARY.md#behavior-equation) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-01-15-INSIGHTS.md?plain=1#L175)
 
 **A reactive element specifies a behavior. A reactive compound specifies the behavior of connected elements under an explicit execution contract.**
 
-[Reactive Composition Algebra](GLOSSARY.md#reactive-composition-algebra) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/27627f5dafe683aa89207969c778c9d95dc514ed/docs/CF-02.md?plain=1#L7)
+[Reactive Composition Algebra](GLOSSARY.md#reactive-composition-algebra) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-02.md?plain=1#L7)
 
 **Decompose by responsibility. Connect by relationship. Construct by composition.**
 
-[Reactive Responsibility Model (RRM)](GLOSSARY.md#reactive-responsibility-model-rrm) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/27627f5dafe683aa89207969c778c9d95dc514ed/docs/CF-08.md?plain=1#L8)
+[Reactive Responsibility Model (RRM)](GLOSSARY.md#reactive-responsibility-model-rrm) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-08.md?plain=1#L8)
 
 **Batching = Boundary Control + Value Collection + Release.**
 
@@ -112,7 +112,7 @@
 
 **Time tells us when a signal occurs. Causality tells us which change it depends on. Consistency tells us which combinations of observations are admissible.**
 
-[Causality and Consistency](GLOSSARY.md#causality-and-consistency) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/27627f5dafe683aa89207969c778c9d95dc514ed/docs/CF-01.md?plain=1#L7)
+[Causality and Consistency](GLOSSARY.md#causality-and-consistency) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-01.md?plain=1#L7)
 
 **dt is measured. d is specified.**
 
@@ -120,7 +120,7 @@
 
 **A discrete step gives us two questions. What does the workflow remember now? What, if anything, does it send onward?**
 
-[Discrete Mathematical Foundations](GLOSSARY.md#discrete-mathematical-foundations) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/27627f5dafe683aa89207969c778c9d95dc514ed/docs/CF-12.md?plain=1#L20)
+[Discrete Mathematical Foundations](GLOSSARY.md#discrete-mathematical-foundations) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-12.md?plain=1#L20)
 
 **Operator = State Transition + Action Policy**
 
@@ -136,7 +136,7 @@
 
 **The pipeline is static. Its execution structure can be dynamic.**
 
-[Runtime connection graph](GLOSSARY.md#runtime-connection-graph) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/27627f5dafe683aa89207969c778c9d95dc514ed/docs/CF-01-15-INSIGHTS.md?plain=1#L51)
+[Runtime connection graph](GLOSSARY.md#runtime-connection-graph) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-01-15-INSIGHTS.md?plain=1#L51)
 
 **Connection control operates upstream. Signals propagate downstream.**
 
@@ -144,23 +144,23 @@
 
 **Local behavior belongs to a reactive element. Global behavior belongs to the connected elements, their ownership, execution relationships and environment.**
 
-[Global Workflow Semantics](GLOSSARY.md#global-workflow-semantics) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/27627f5dafe683aa89207969c778c9d95dc514ed/docs/CF-03.md?plain=1#L7)
+[Global Workflow Semantics](GLOSSARY.md#global-workflow-semantics) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-03.md?plain=1#L7)
 
 **Feedback connects an observed consequence to a future reaction. Control uses that relationship to influence the behavior of a system toward a declared objective.**
 
-[Feedback and Control Theory](GLOSSARY.md#feedback-and-control-theory) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/27627f5dafe683aa89207969c778c9d95dc514ed/docs/CF-04.md?plain=1#L7)
+[Feedback and Control Theory](GLOSSARY.md#feedback-and-control-theory) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-04.md?plain=1#L7)
 
 **Activation, ownership and dependency are distinct responsibilities.**
 
-[Reactive Lifetime Model](GLOSSARY.md#reactive-lifetime-model) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/27627f5dafe683aa89207969c778c9d95dc514ed/docs/CF-01-15-INSIGHTS.md?plain=1#L19)
+[Reactive Lifetime Model](GLOSSARY.md#reactive-lifetime-model) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-01-15-INSIGHTS.md?plain=1#L19)
 
 **An Observable description can survive the termination of its execution.**
 
-[Termination](GLOSSARY.md#termination) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/27627f5dafe683aa89207969c778c9d95dc514ed/docs/CF-01-15-INSIGHTS.md?plain=1#L242)
+[Termination](GLOSSARY.md#termination) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-01-15-INSIGHTS.md?plain=1#L242)
 
 **Multiplicity counts values. Distribution counts consumers of one producer. Concurrency counts active units of work. A picture of three belts can easily make these three questions look like one.**
 
-[Fundamental Dimensions of Computation](GLOSSARY.md#fundamental-dimensions-of-computation) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/27627f5dafe683aa89207969c778c9d95dc514ed/docs/CF-13.md?plain=1#L17)
+[Fundamental Dimensions of Computation](GLOSSARY.md#fundamental-dimensions-of-computation) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-13.md?plain=1#L17)
 
 **Keep computations pure. Make effects explicit. Compose both declaratively. Execute upon connection.**
 
@@ -224,11 +224,11 @@
 
 **Different constructions may implement the same intention, but equivalence is always relative to what we observe and the conditions under which we observe it.**
 
-[Semantic Equivalence](GLOSSARY.md#semantic-equivalence) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/27627f5dafe683aa89207969c778c9d95dc514ed/docs/CF-05.md?plain=1#L7)
+[Semantic Equivalence](GLOSSARY.md#semantic-equivalence) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-05.md?plain=1#L7)
 
 **Correctness is not a property of an operator name. It is a relationship between an implementation, the intended behavior, the environment in which it executes and the observations that the requirement constrains.**
 
-[Semantic Correctness and Verification](GLOSSARY.md#semantic-correctness-and-verification) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/27627f5dafe683aa89207969c778c9d95dc514ed/docs/CF-06.md?plain=1#L7)
+[Semantic Correctness and Verification](GLOSSARY.md#semantic-correctness-and-verification) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-06.md?plain=1#L7)
 
 **Given these values flowing over time, which values should flow out, and when?**
 
@@ -280,7 +280,7 @@
 
 **We started by asking how values move through RxJS. We discovered that understanding RxJS requires understanding what starts, what changes, what remembers, what interacts, what stops and who is responsible for it all.**
 
-[Conceptual Foundations (CF)](GLOSSARY.md#conceptual-foundations-cf) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/27627f5dafe683aa89207969c778c9d95dc514ed/docs/CF-01-15-INSIGHTS.md?plain=1#L381)
+[Conceptual Foundations (CF)](GLOSSARY.md#conceptual-foundations-cf) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-01-15-INSIGHTS.md?plain=1#L381)
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
@@ -308,17 +308,17 @@
 
 **The ability to explain reactive computation does not guarantee the ability to construct a correct reactive workflow. Correctness requires independent verification against the original intention.**
 
-[Independent verification](GLOSSARY.md#independent-verification) · [Discussion · rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/27627f5dafe683aa89207969c778c9d95dc514ed/docs/CF-06.md?plain=1#L127)
+[Independent verification](GLOSSARY.md#independent-verification) · [Discussion · rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-06.md?plain=1#L127)
 
 ## Policies as explicit decisions
 
 **A termination policy must define what may still start, what may still finish, what must be cancelled and what the observer shall receive.**
 
-[Termination](GLOSSARY.md#termination) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/27627f5dafe683aa89207969c778c9d95dc514ed/docs/CF-15.md?plain=1#L279)
+[Termination](GLOSSARY.md#termination) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-15.md?plain=1#L279)
 
 **Composition determines where a policy applies. Execution reveals its consequences. Independent verification establishes whether those consequences satisfy the original intention.**
 
-[Independent verification](GLOSSARY.md#independent-verification) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/27627f5dafe683aa89207969c778c9d95dc514ed/docs/CF-15.md?plain=1#L347)
+[Independent verification](GLOSSARY.md#independent-verification) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-15.md?plain=1#L347)
 
 ## Pipelines and workflows
 
@@ -331,3 +331,73 @@
 **Abstraction reduces the diversity of what we need to understand while increasing the diversity of what we can construct.**
 
 [Abstraction](GLOSSARY.md#abstraction) · [Discussion · rxjs-inspired](https://github.com/hansschenker/rxjs-inspired/blob/c8540b1081bdfab62758896d33735fe12fac5f6e/README.md#1-the-quest-to-find-commonality)
+
+## RxJS Observable as a communication protocol
+
+**Reactive computation begins with a communication protocol between a producer and a consumer.**
+
+[RxJS Observable as a Communication Protocol](GLOSSARY.md#observable-communication-protocol) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-16.md?plain=1#L13)
+
+**An application can react to an external event, make an internal request and publish the result. Each exchange has its own initiator.**
+
+[Interactive computation](GLOSSARY.md#interactive-computation) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-16.md?plain=1#L24)
+
+**In interactive computation, the consumer requests the next value. In reactive computation, the producer delivers the next value when it is available.**
+
+[Reactive computation](GLOSSARY.md#reactive-computation) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-16.md?plain=1#L30)
+
+**Push determines who initiates communication. Scheduling determines when scheduled communication takes place.**
+
+[Fundamental Dimensions of Computation](GLOSSARY.md#fundamental-dimensions-of-computation) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-16.md?plain=1#L72)
+
+**An interface defines which communications are possible. A protocol defines which sequences of communications are permissible.**
+
+[Notification protocol (RSN)](GLOSSARY.md#notification-protocol-rsn) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-16.md?plain=1#L82)
+
+**Abstraction allows us to discover relationships between concepts that appear unrelated at the application level.**
+
+[Abstraction](GLOSSARY.md#abstraction) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-16.md?plain=1#L117)
+
+**The direction of value communication is reversed by duality. The consumer's ability to withdraw from communication is preserved.**
+
+[Duality](GLOSSARY.md#duality) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-16.md?plain=1#L121)
+
+## Time, latency and concurrency
+
+**The Observable protocol is independent of a clock. Every Observable execution unfolds over time.**
+
+[Temporal Semantics](GLOSSARY.md#temporal-semantics) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-16.md?plain=1#L146)
+
+**A scheduler determines when scheduled work can run. A concurrency policy determines which computations may be active together.**
+
+[Scheduling and clocks (sched)](GLOSSARY.md#scheduling-and-clocks-sched) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-16.md?plain=1#L181)
+
+**Latency measures how long one request takes to receive a response. Concurrency describes how many requests are in flight at the same time.**
+
+[Request latency](GLOSSARY.md#request-latency) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-16.md?plain=1#L189)
+
+**Latency creates an opportunity for overlap. The arrival of competing work and the admission policy determine whether that opportunity becomes concurrency.**
+
+[Overlapping lifetimes](GLOSSARY.md#overlapping-lifetimes) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-16.md?plain=1#L205)
+
+## Communication and composition
+
+**RxJS operators compose because they share a communication protocol. They differ because they implement different communication policies.**
+
+[Pipeable operator](GLOSSARY.md#pipeable-operator) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-16.md?plain=1#L219)
+
+**Operator composition determines which participant receives which communication and therefore which behavior is activated.**
+
+[Composition](GLOSSARY.md#composition) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-16.md?plain=1#L274)
+
+**An RxJS Observable is a composable description of a push-based communication relationship between a producer and a consumer, governed by a protocol of value notifications, termination notifications and subscription lifetime.**
+
+[RxJS Observable as a Communication Protocol](GLOSSARY.md#observable-communication-protocol) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-16.md?plain=1#L314)
+
+**An Observable execution manifests itself as a temporally ordered sequence of notifications governed by the Observable communication protocol.**
+
+[Execution](GLOSSARY.md#execution) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-16.md?plain=1#L316)
+
+**The communication protocol establishes what is permissible. The operator policies determine what is intended. Composition expresses how these intentions cooperate. Execution reveals what actually happens over time.**
+
+[Conceptual Foundations (CF)](GLOSSARY.md#conceptual-foundations-cf) · [rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-16.md?plain=1#L320)

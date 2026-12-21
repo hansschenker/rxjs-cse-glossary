@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [76 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [92 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -12,13 +12,13 @@
 
 **Reactive Extensions makes event sources first-class citizens, enabling event source composition.**
 
-[CF-14](https://github.com/hansschenker/rxjs-cf/blob/27627f5dafe683aa89207969c778c9d95dc514ed/docs/CF-14.md) brings the two ideas together in a [pipeable operator](GLOSSARY.md#pipeable-operator). You can pass a predicate to `filter` and a stop source to `takeUntil`. Both choices become part of the description before you subscribe.
+[CF-14](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-14.md) brings the two ideas together in a [pipeable operator](GLOSSARY.md#pipeable-operator). You can pass a predicate to `filter` and a stop source to `takeUntil`. Both choices become part of the description before you subscribe.
 
 ## Find your way through the research
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **968 entries from 79 repositories** and **76 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **972 entries from 79 repositories** and **92 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -43,14 +43,24 @@ This glossary follows the work that led to the [RxJS Construction Engine](https:
 
 The distinction is visible while the user is still typing. A result from the previous search can arrive before the next query becomes eligible. If every keystroke must invalidate it immediately, the [supersession](GLOSSARY.md#supersession) rule changes. See the [Live Search example](https://github.com/hansschenker/rxjs-cse/blob/main/examples/live-search.md).
 
-What if the user confirms the query or closes the view during the quiet period? [Statements 73 and 74](ESSENTIAL-STATEMENTS.md#policies-as-explicit-decisions) connect that decision to the [CF-15 Live Search experiment](https://github.com/hansschenker/rxjs-cf/blob/27627f5dafe683aa89207969c778c9d95dc514ed/docs/CF-15.md#5-policies-as-explicit-decisions).
+What if the user confirms the query or closes the view during the quiet period? [Statements 73 and 74](ESSENTIAL-STATEMENTS.md#policies-as-explicit-decisions) connect that decision to the [CF-15 Live Search experiment](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-15.md#5-policies-as-explicit-decisions).
 
 **Knowledge can be collected quickly. Understanding grows through reflection, experimentation and discovery.**
+
+## Who initiates the next exchange?
+
+[CF-16](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-16.md) follows an app that reacts to an external keystroke, requests the next match from its own index and pushes the result to a display. Three groups of Essential Statements follow that example.
+
+- [77–83 · RxJS Observable as a communication protocol](ESSENTIAL-STATEMENTS.md#rxjs-observable-as-a-communication-protocol) ask who delivers the next value and who can stop the exchange.
+- [84–87 · Time, latency and concurrency](ESSENTIAL-STATEMENTS.md#time-latency-and-concurrency) explain how two requests can take the same time to respond yet overlap in only one workflow.
+- [88–92 · Communication and composition](ESSENTIAL-STATEMENTS.md#communication-and-composition) explain why closing a search can release a pending query or discard it.
 
 ## Similar names, different questions
 
 | Terms | How to tell them apart |
 | --- | --- |
+| [Interactive computation](GLOSSARY.md#interactive-computation) and [reactive computation](GLOSSARY.md#reactive-computation) | The consumer requests the next value in a pull sequence. The producer initiates delivery in a push sequence. Both can occur inside one application. |
+| [Request latency](GLOSSARY.md#request-latency) and [overlapping lifetimes](GLOSSARY.md#overlapping-lifetimes) | Measure the time from one request to its response. Then count how many requests are in flight together. |
 | [Five Levels (CF-11)](GLOSSARY.md#five-levels-of-reactive-computation) and [Five Dimensions (CF-15)](GLOSSARY.md#five-dimensions-of-reactive-computation) | The levels explain why we choose a policy such as queuing. The dimensions help us follow the work as one display finishes counting and another stays connected. |
 | [RIL](GLOSSARY.md#reactive-intention-language-ril) and [RIM](GLOSSARY.md#reactive-intention-model-rim) | RIL is the language we use to express an intention. RIM is the model we construct. |
 | [RKU](GLOSSARY.md#reactive-knowledge-unit-rku) and [RAG](GLOSSARY.md#rxjs-rag) | A knowledge unit describes a behavior. The retrieval project finds candidates and supporting evidence. |
@@ -61,9 +71,9 @@ What if the user confirms the query or closes the view during the quiet period? 
 
 ## How to read the sources
 
-The glossary includes our own vocabulary, proposed teaching names and established concepts that help explain the projects. A source link points to a document or passage at the revision reviewed. It establishes usage or context. Historical priority across repositories and conversations remains open. CF-07 links to the [CF-01 to CF-15 synthesis](https://github.com/hansschenker/rxjs-cf/blob/27627f5dafe683aa89207969c778c9d95dc514ed/docs/CF-01-15-INSIGHTS.md) because the chapter number is reserved.
+The glossary includes our own vocabulary, proposed teaching names and established concepts that help explain the projects. A source link points to a document or passage at the revision reviewed. It establishes usage or context. Historical priority across repositories and conversations remains open. The [CF-01 to CF-16 synthesis](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-01-16-INSIGHTS.md) connects the chapters. [CF-07](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-07.md) covers subscription lifetimes.
 
-Ten statements marked *Discussion* preserve the wording of our conversations. The other 66 come from the linked texts. The [proposed operator names](TOPICS.md#proposed-operator-names) help with discovery. For example, `gateLatestAfterSilence` is a discussion label for `debounceTime`. The [operator index](OPERATORS.md) identifies the actual exports.
+Ten statements marked *Discussion* preserve the wording of our conversations. The other 82 come from the linked texts. The [proposed operator names](TOPICS.md#proposed-operator-names) help with discovery. For example, `gateLatestAfterSilence` is a discussion label for `debounceTime`. The [operator index](OPERATORS.md) identifies the actual exports.
 
 ## Maintaining the glossary
 

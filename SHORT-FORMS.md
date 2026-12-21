@@ -62,6 +62,7 @@ Some labels have more than one meaning. Follow the linked term for its definitio
 | CF-13 | [Fundamental Dimensions of Computation](GLOSSARY.md#fundamental-dimensions-of-computation) |
 | CF-14 | [First-class event sources](GLOSSARY.md#first-class-event-sources)<br>[First-class functions](GLOSSARY.md#first-class-functions) |
 | CF-15 | [Five Dimensions of Reactive Computation](GLOSSARY.md#five-dimensions-of-reactive-computation) |
+| CF-16 | [RxJS Observable as a Communication Protocol](GLOSSARY.md#observable-communication-protocol) |
 | CON | [Concurrency (CON)](GLOSSARY.md#concurrency-con) |
 | CON.Ignore | [CON.Ignore — Ignore while busy](GLOSSARY.md#con-ignore-ignore-while-busy) |
 | CON.Latest | [CON.Latest — Replace with latest](GLOSSARY.md#con-latest-replace-with-latest) |

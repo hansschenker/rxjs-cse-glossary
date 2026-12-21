@@ -16,7 +16,7 @@ Choose the part of the work you are exploring. Each link opens the corresponding
 
 ## Conceptual Foundations
 
-77 entries
+78 entries
 
 [Admission](GLOSSARY.md#admission) · [Assume–guarantee contract](GLOSSARY.md#assume-guarantee-contract) · [Behavior equation](GLOSSARY.md#behavior-equation) · [Causal identity](GLOSSARY.md#causal-identity) · [Causality and Consistency](GLOSSARY.md#causality-and-consistency) · [Closed-loop regulation](GLOSSARY.md#closed-loop-regulation) · [Composition guard](GLOSSARY.md#composition-guard) · [Connection management](GLOSSARY.md#connection-management)
 
@@ -32,11 +32,11 @@ Choose the part of the work you are exploring. Each link opens the corresponding
 
 [Publication rule](GLOSSARY.md#publication-rule) · [Reactive arity](GLOSSARY.md#reactive-arity) · [Reactive Composition Algebra](GLOSSARY.md#reactive-composition-algebra) · [Reactive Lifetime Model](GLOSSARY.md#reactive-lifetime-model) · [Reactive Operation Model (ROM)](GLOSSARY.md#reactive-operation-model-rom) · [Reactive Parametricity Model (RPM)](GLOSSARY.md#reactive-parametricity-model-rpm) · [Reactive Responsibility Model (RRM)](GLOSSARY.md#reactive-responsibility-model-rrm) · [Reentrancy](GLOSSARY.md#reentrancy)
 
-[Runtime connection graph](GLOSSARY.md#runtime-connection-graph) · [Safety](GLOSSARY.md#safety) · [Same-revision coherence](GLOSSARY.md#same-revision-coherence) · [selectUntil](GLOSSARY.md#selectuntil) · [Semantic Correctness and Verification](GLOSSARY.md#semantic-correctness-and-verification) · [Semantic Equivalence](GLOSSARY.md#semantic-equivalence) · [Sequence manipulation](GLOSSARY.md#sequence-manipulation) · [Shared generation](GLOSSARY.md#shared-generation)
+[Runtime connection graph](GLOSSARY.md#runtime-connection-graph) · [RxJS Observable as a Communication Protocol](GLOSSARY.md#observable-communication-protocol) · [Safety](GLOSSARY.md#safety) · [Same-revision coherence](GLOSSARY.md#same-revision-coherence) · [selectUntil](GLOSSARY.md#selectuntil) · [Semantic Correctness and Verification](GLOSSARY.md#semantic-correctness-and-verification) · [Semantic Equivalence](GLOSSARY.md#semantic-equivalence) · [Sequence manipulation](GLOSSARY.md#sequence-manipulation)
 
-[Source Coordination](GLOSSARY.md#source-coordination) · [Source Creation](GLOSSARY.md#source-creation) · [Specified behavior](GLOSSARY.md#specified-behavior) · [State recurrence](GLOSSARY.md#state-recurrence) · [Subscription feedback](GLOSSARY.md#subscription-feedback) · [Subscription-local state](GLOSSARY.md#subscription-local-state) · [Synchrony](GLOSSARY.md#synchrony) · [Time–value pair](GLOSSARY.md#time-value-pair)
+[Shared generation](GLOSSARY.md#shared-generation) · [Source Coordination](GLOSSARY.md#source-coordination) · [Source Creation](GLOSSARY.md#source-creation) · [Specified behavior](GLOSSARY.md#specified-behavior) · [State recurrence](GLOSSARY.md#state-recurrence) · [Subscription feedback](GLOSSARY.md#subscription-feedback) · [Subscription-local state](GLOSSARY.md#subscription-local-state) · [Synchrony](GLOSSARY.md#synchrony)
 
-[Trace agreement](GLOSSARY.md#trace-agreement) · [Trace refinement](GLOSSARY.md#trace-refinement) · [Trace-set equivalence](GLOSSARY.md#trace-set-equivalence) · [Type preservation](GLOSSARY.md#type-preservation) · [Value expansion](GLOSSARY.md#value-expansion)
+[Time–value pair](GLOSSARY.md#time-value-pair) · [Trace agreement](GLOSSARY.md#trace-agreement) · [Trace refinement](GLOSSARY.md#trace-refinement) · [Trace-set equivalence](GLOSSARY.md#trace-set-equivalence) · [Type preservation](GLOSSARY.md#type-preservation) · [Value expansion](GLOSSARY.md#value-expansion)
 
 ## Construction Engine
 
@@ -84,19 +84,19 @@ Choose the part of the work you are exploring. Each link opens the corresponding
 
 ## First principles
 
-45 entries
+48 entries
 
 [Abstraction](GLOSSARY.md#abstraction) · [Binary operation](GLOSSARY.md#binary-operation) · [Cancellation](GLOSSARY.md#cancellation) · [Commonality](GLOSSARY.md#commonality) · [Composition](GLOSSARY.md#composition) · [Compositional Mealy machines](GLOSSARY.md#compositional-mealy-machines) · [Declared topology](GLOSSARY.md#declared-topology) · [Duality](GLOSSARY.md#duality)
 
-[Enumerable / Iterator](GLOSSARY.md#enumerable-iterator) · [Execution Policies](GLOSSARY.md#execution-policies) · [First Principles Thinking](GLOSSARY.md#first-principles-thinking) · [Flattening policy](GLOSSARY.md#flattening-policy) · [Free theorem](GLOSSARY.md#free-theorem) · [Function composition](GLOSSARY.md#function-composition) · [Functional Programming](GLOSSARY.md#functional-programming) · [Knowledge reuse](GLOSSARY.md#knowledge-reuse)
+[Enumerable / Iterator](GLOSSARY.md#enumerable-iterator) · [Execution Policies](GLOSSARY.md#execution-policies) · [First Principles Thinking](GLOSSARY.md#first-principles-thinking) · [Flattening policy](GLOSSARY.md#flattening-policy) · [Free theorem](GLOSSARY.md#free-theorem) · [Function composition](GLOSSARY.md#function-composition) · [Functional Programming](GLOSSARY.md#functional-programming) · [Interactive computation](GLOSSARY.md#interactive-computation)
 
-[Language Integrated Query](GLOSSARY.md#language-integrated-query) · [Map fusion](GLOSSARY.md#map-fusion) · [Mealy model as oracle](GLOSSARY.md#mealy-model-as-oracle) · [Mountain View](GLOSSARY.md#mountain-view) · [N-ary operation](GLOSSARY.md#n-ary-operation) · [Nullary operation](GLOSSARY.md#nullary-operation) · [Observable / Observer](GLOSSARY.md#observable-observer) · [Overlapping lifetimes](GLOSSARY.md#overlapping-lifetimes)
+[Knowledge reuse](GLOSSARY.md#knowledge-reuse) · [Language Integrated Query](GLOSSARY.md#language-integrated-query) · [Map fusion](GLOSSARY.md#map-fusion) · [Mealy model as oracle](GLOSSARY.md#mealy-model-as-oracle) · [Mountain View](GLOSSARY.md#mountain-view) · [N-ary operation](GLOSSARY.md#n-ary-operation) · [Nullary operation](GLOSSARY.md#nullary-operation) · [Observable / Observer](GLOSSARY.md#observable-observer)
 
-[Parallel Extensions](GLOSSARY.md#parallel-extensions) · [Parametricity](GLOSSARY.md#parametricity) · [Pipeline](GLOSSARY.md#pipeline) · [Policy Algebra](GLOSSARY.md#policy-algebra) · [Project and flatten](GLOSSARY.md#project-and-flatten) · [Reactive Computation Model](GLOSSARY.md#reactive-computation-model) · [Reactive order](GLOSSARY.md#reactive-order) · [Reactive Programming](GLOSSARY.md#reactive-programming)
+[Overlapping lifetimes](GLOSSARY.md#overlapping-lifetimes) · [Parallel Extensions](GLOSSARY.md#parallel-extensions) · [Parametricity](GLOSSARY.md#parametricity) · [Pipeline](GLOSSARY.md#pipeline) · [Policy Algebra](GLOSSARY.md#policy-algebra) · [Project and flatten](GLOSSARY.md#project-and-flatten) · [Reactive computation](GLOSSARY.md#reactive-computation) · [Reactive Computation Model](GLOSSARY.md#reactive-computation-model)
 
-[RxJS as a DSL](GLOSSARY.md#rxjs-as-a-dsl) · [RxJS Knowledge](GLOSSARY.md#rxjs-knowledge) · [Sequence operator](GLOSSARY.md#sequence-operator) · [Signal](GLOSSARY.md#signal) · [State-update function](GLOSSARY.md#state-update-function) · [Structure](GLOSSARY.md#structure) · [Subject](GLOSSARY.md#subject) · [Temporal Semantics](GLOSSARY.md#temporal-semantics)
+[Reactive order](GLOSSARY.md#reactive-order) · [Reactive Programming](GLOSSARY.md#reactive-programming) · [Request latency](GLOSSARY.md#request-latency) · [RxJS as a DSL](GLOSSARY.md#rxjs-as-a-dsl) · [RxJS Knowledge](GLOSSARY.md#rxjs-knowledge) · [Sequence operator](GLOSSARY.md#sequence-operator) · [Signal](GLOSSARY.md#signal) · [State-update function](GLOSSARY.md#state-update-function)
 
-[Three-Step Workflow](GLOSSARY.md#three-step-workflow) · [Type Algebra](GLOSSARY.md#type-algebra) · [Unary operation](GLOSSARY.md#unary-operation) · [Unifying Async Model](GLOSSARY.md#unifying-async-model) · [Value Algebra](GLOSSARY.md#value-algebra)
+[Structure](GLOSSARY.md#structure) · [Subject](GLOSSARY.md#subject) · [Temporal Semantics](GLOSSARY.md#temporal-semantics) · [Three-Step Workflow](GLOSSARY.md#three-step-workflow) · [Type Algebra](GLOSSARY.md#type-algebra) · [Unary operation](GLOSSARY.md#unary-operation) · [Unifying Async Model](GLOSSARY.md#unifying-async-model) · [Value Algebra](GLOSSARY.md#value-algebra)
 
 ## Functional implementation
 

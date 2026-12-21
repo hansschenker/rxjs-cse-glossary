@@ -2,7 +2,7 @@
 
 [Home](README.md) · [A–Z](GLOSSARY.md) · [Short forms](SHORT-FORMS.md) · [Topics](TOPICS.md) · [Operators](OPERATORS.md) · [Statements](ESSENTIAL-STATEMENTS.md) · [Repositories](SOURCES.md)
 
-71 statements for revisiting the ideas behind the glossary. Each statement links to a glossary term and further reading. Entries marked “Discussion” preserve the wording of our conversations. The others come from the linked project texts, with formatting normalized.
+72 statements for revisiting the ideas behind the glossary. Each statement links to a glossary term and further reading. Entries marked “Discussion” preserve the wording of our conversations. The others come from the linked project texts, with formatting normalized.
 
 [Functions and event sources](#functions-and-event-sources) · [What moves and what stays the same](#what-moves-and-what-stays-the-same) · [Structure and behavior](#structure-and-behavior) · [Time, state and lifetime](#time-state-and-lifetime) · [From intention to construction](#from-intention-to-construction) · [What counts as evidence](#what-counts-as-evidence) · [What minimal compositions reveal](#what-minimal-compositions-reveal) · [Putting the pieces together](#putting-the-pieces-together)
 
@@ -305,3 +305,7 @@
 **In teaching humans how to understand RxJS, we are simultaneously developing the knowledge required for an AI agent to reason about RxJS and construct reactive workflows autonomously.**
 
 [Human–LLM Collaborative Knowledge Engineering](GLOSSARY.md#human-llm-collaborative-knowledge-engineering) · [Discussion · rxjs-cse](https://github.com/hansschenker/rxjs-cse/blob/1917fcfdc3d73f1b8442b2a5cc4932a5b431b620/README.md#why-this-project-exists)
+
+**The ability to explain reactive computation does not guarantee the ability to construct a correct reactive workflow. Correctness requires independent verification against the original intention.**
+
+[Independent verification](GLOSSARY.md#independent-verification) · [Discussion · rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/d3791e70e52c2e4fb793a13f24764c124e458379/docs/CF-06.md?plain=1#L127)

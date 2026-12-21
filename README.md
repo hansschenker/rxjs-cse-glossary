@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [92 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [93 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **972 entries from 79 repositories** and **92 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **973 entries from 80 repositories** and **93 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -69,11 +69,15 @@ What if the user confirms the query or closes the view during the quiet period? 
 | [Behavior in FRP](GLOSSARY.md#behavior-frp) and the [behavior equation](GLOSSARY.md#behavior-equation) | A classical FRP behavior gives a value at a time. Strategy, policy and parameterization describe the decisions shaping a workflow. |
 | [Operator Periodic System](GLOSSARY.md#operator-periodic-system-ops) and [RxJS OPS](GLOSSARY.md#rxjs-ops) | The first is a proposed way to explore combinations. The second inventories public API names and roles. |
 
+## Teaching an operator
+
+[Essential Statement 93](ESSENTIAL-STATEMENTS.md#teaching-an-operator) connects [conceptual operator documentation](GLOSSARY.md#conceptual-operator-documentation) with the [seven fundamental questions](https://github.com/hansschenker/rxjs-docs/blob/3f237b6b29241153d6bcb022c2e79910e7428616/templates/operator.md#seven-fundamental-questions). In the [withLatestFrom example](https://github.com/hansschenker/rxjs-docs/blob/3f237b6b29241153d6bcb022c2e79910e7428616/operators/withLatestFrom.md), why does a key change update the stored value while only a click produces output?
+
 ## How to read the sources
 
 The glossary includes our own vocabulary, proposed teaching names and established concepts that help explain the projects. A source link points to a document or passage at the revision reviewed. It establishes usage or context. Historical priority across repositories and conversations remains open. The [CF-01 to CF-16 synthesis](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-01-16-INSIGHTS.md) connects the chapters. [CF-07](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-07.md) covers subscription lifetimes.
 
-Ten statements marked *Discussion* preserve the wording of our conversations. The other 82 come from the linked texts. The [proposed operator names](TOPICS.md#proposed-operator-names) help with discovery. For example, `gateLatestAfterSilence` is a discussion label for `debounceTime`. The [operator index](OPERATORS.md) identifies the actual exports.
+Ten statements marked *Discussion* preserve the wording of our conversations. The other 83 come from the linked texts. The [proposed operator names](TOPICS.md#proposed-operator-names) help with discovery. For example, `gateLatestAfterSilence` is a discussion label for `debounceTime`. The [operator index](OPERATORS.md) identifies the actual exports.
 
 ## Maintaining the glossary
 

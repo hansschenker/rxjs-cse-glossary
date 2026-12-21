@@ -348,17 +348,17 @@ Choose the part of the work you are exploring. Each link opens the corresponding
 
 ## Teaching and naming
 
-36 entries
+37 entries
 
 […All](GLOSSARY.md#suffix-all) · […By](GLOSSARY.md#suffix-by) · […Count](GLOSSARY.md#suffix-count) · […Map](GLOSSARY.md#suffix-map) · […On](GLOSSARY.md#suffix-on) · […OnComplete](GLOSSARY.md#suffix-oncomplete) · […Scan](GLOSSARY.md#suffix-scan) · […Time](GLOSSARY.md#suffix-time)
 
 […Toggle](GLOSSARY.md#suffix-toggle) · […Until](GLOSSARY.md#suffix-until) · […When](GLOSSARY.md#suffix-when) · […While](GLOSSARY.md#suffix-while) · […With](GLOSSARY.md#suffix-with) · [Bare root + number](GLOSSARY.md#bare-root-number) · [Boundary combinator](GLOSSARY.md#boundary-combinator) · [choose(condition&#36;)(yes&#36;, no&#36;)](GLOSSARY.md#choose-condition-yes-no)
 
-[Curried root](GLOSSARY.md#curried-root) · [Eight-policy operator story](GLOSSARY.md#eight-policy-operator-story) · [Keep the Root, Fix the Suffix](GLOSSARY.md#keep-the-root-fix-the-suffix) · [Named partial application](GLOSSARY.md#named-partial-application) · [Operator Behavior Families](GLOSSARY.md#operator-behavior-families) · [partitionWhen(condition&#36;)(event&#36;)](GLOSSARY.md#partitionwhen-condition-event) · [Reactive control flow (rxjs-when)](GLOSSARY.md#reactive-control-flow-rxjs-when) · [Reactive Taxonomy](GLOSSARY.md#reactive-taxonomy)
+[Conceptual operator documentation](GLOSSARY.md#conceptual-operator-documentation) · [Curried root](GLOSSARY.md#curried-root) · [Eight-policy operator story](GLOSSARY.md#eight-policy-operator-story) · [Keep the Root, Fix the Suffix](GLOSSARY.md#keep-the-root-fix-the-suffix) · [Named partial application](GLOSSARY.md#named-partial-application) · [Operator Behavior Families](GLOSSARY.md#operator-behavior-families) · [partitionWhen(condition&#36;)(event&#36;)](GLOSSARY.md#partitionwhen-condition-event) · [Reactive control flow (rxjs-when)](GLOSSARY.md#reactive-control-flow-rxjs-when)
 
-[Route Modulators](GLOSSARY.md#route-modulators) · [RxJS 80/20](GLOSSARY.md#rxjs-80-20) · [rxjs-80](GLOSSARY.md#rxjs-80) · [Semantic Family (SF)](GLOSSARY.md#semantic-family-sf) · [shareLatest()](GLOSSARY.md#sharelatest) · [Suffix grammar](GLOSSARY.md#suffix-grammar) · [Time Modulators](GLOSSARY.md#time-modulators) · [unless(condition&#36;)](GLOSSARY.md#unless-condition)
+[Reactive Taxonomy](GLOSSARY.md#reactive-taxonomy) · [Route Modulators](GLOSSARY.md#route-modulators) · [RxJS 80/20](GLOSSARY.md#rxjs-80-20) · [rxjs-80](GLOSSARY.md#rxjs-80) · [Semantic Family (SF)](GLOSSARY.md#semantic-family-sf) · [shareLatest()](GLOSSARY.md#sharelatest) · [Suffix grammar](GLOSSARY.md#suffix-grammar) · [Time Modulators](GLOSSARY.md#time-modulators)
 
-[Value Modulators](GLOSSARY.md#value-modulators) · [when(condition&#36;)](GLOSSARY.md#when-condition) · [whenAllReady](GLOSSARY.md#whenallready) · [with… controls](GLOSSARY.md#withsuffix-controls)
+[unless(condition&#36;)](GLOSSARY.md#unless-condition) · [Value Modulators](GLOSSARY.md#value-modulators) · [when(condition&#36;)](GLOSSARY.md#when-condition) · [whenAllReady](GLOSSARY.md#whenallready) · [with… controls](GLOSSARY.md#withsuffix-controls)
 
 ## Topologies
 

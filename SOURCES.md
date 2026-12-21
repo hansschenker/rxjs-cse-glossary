@@ -104,7 +104,7 @@ Follow a term into the glossary or open the project at the revision used to comp
 
 ## rxjs-cf
 
-82 entries · [Source snapshot](https://github.com/hansschenker/rxjs-cf/tree/699f0fa38e6223023575294d951332842441fa84) · [Current project](https://github.com/hansschenker/rxjs-cf)
+82 entries · [Source snapshot](https://github.com/hansschenker/rxjs-cf/tree/27627f5dafe683aa89207969c778c9d95dc514ed) · [Current project](https://github.com/hansschenker/rxjs-cf)
 
 [Admission](GLOSSARY.md#admission) · [Assume–guarantee contract](GLOSSARY.md#assume-guarantee-contract) · [Behavior equation](GLOSSARY.md#behavior-equation) · [Causal identity](GLOSSARY.md#causal-identity) · [Causality and Consistency](GLOSSARY.md#causality-and-consistency) · [Closed-loop regulation](GLOSSARY.md#closed-loop-regulation) · [Composition guard](GLOSSARY.md#composition-guard) · [Connection management](GLOSSARY.md#connection-management)
 

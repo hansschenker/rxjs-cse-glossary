@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [72 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [74 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -12,13 +12,13 @@
 
 **Reactive Extensions makes event sources first-class citizens, enabling event source composition.**
 
-[CF-14](https://github.com/hansschenker/rxjs-cf/blob/699f0fa38e6223023575294d951332842441fa84/docs/CF-14.md) brings the two ideas together in a [pipeable operator](GLOSSARY.md#pipeable-operator). You can pass a predicate to `filter` and a stop source to `takeUntil`. Both choices become part of the description before you subscribe.
+[CF-14](https://github.com/hansschenker/rxjs-cf/blob/27627f5dafe683aa89207969c778c9d95dc514ed/docs/CF-14.md) brings the two ideas together in a [pipeable operator](GLOSSARY.md#pipeable-operator). You can pass a predicate to `filter` and a stop source to `takeUntil`. Both choices become part of the description before you subscribe.
 
 ## Find your way through the research
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **968 entries from 79 repositories** and **72 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **968 entries from 79 repositories** and **74 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -43,6 +43,8 @@ This glossary follows the work that led to the [RxJS Construction Engine](https:
 
 The distinction is visible while the user is still typing. A result from the previous search can arrive before the next query becomes eligible. If every keystroke must invalidate it immediately, the [supersession](GLOSSARY.md#supersession) rule changes. See the [Live Search example](https://github.com/hansschenker/rxjs-cse/blob/main/examples/live-search.md).
 
+What if the user confirms the query or closes the view during the quiet period? [Statements 73 and 74](ESSENTIAL-STATEMENTS.md#policies-as-explicit-decisions) connect that decision to the [CF-15 Live Search experiment](https://github.com/hansschenker/rxjs-cf/blob/27627f5dafe683aa89207969c778c9d95dc514ed/docs/CF-15.md#5-policies-as-explicit-decisions).
+
 **Knowledge can be collected quickly. Understanding grows through reflection, experimentation and discovery.**
 
 ## Similar names, different questions
@@ -59,9 +61,9 @@ The distinction is visible while the user is still typing. A result from the pre
 
 ## How to read the sources
 
-The glossary includes our own vocabulary, proposed teaching names and established concepts that help explain the projects. A source link points to a document or passage at the revision reviewed. It establishes usage or context. Historical priority across repositories and conversations remains open. CF-07 links to the [CF-01 to CF-15 synthesis](https://github.com/hansschenker/rxjs-cf/blob/699f0fa38e6223023575294d951332842441fa84/docs/CF-01-15-INSIGHTS.md) because the chapter number is reserved.
+The glossary includes our own vocabulary, proposed teaching names and established concepts that help explain the projects. A source link points to a document or passage at the revision reviewed. It establishes usage or context. Historical priority across repositories and conversations remains open. CF-07 links to the [CF-01 to CF-15 synthesis](https://github.com/hansschenker/rxjs-cf/blob/27627f5dafe683aa89207969c778c9d95dc514ed/docs/CF-01-15-INSIGHTS.md) because the chapter number is reserved.
 
-Eight statements marked *Discussion* preserve the wording of our conversations. The other 64 come from the linked texts. The [proposed operator names](TOPICS.md#proposed-operator-names) help with discovery. For example, `gateLatestAfterSilence` is a discussion label for `debounceTime`. The [operator index](OPERATORS.md) identifies the actual exports.
+Eight statements marked *Discussion* preserve the wording of our conversations. The other 66 come from the linked texts. The [proposed operator names](TOPICS.md#proposed-operator-names) help with discovery. For example, `gateLatestAfterSilence` is a discussion label for `debounceTime`. The [operator index](OPERATORS.md) identifies the actual exports.
 
 ## Maintaining the glossary
 

@@ -2,9 +2,9 @@
 
 [Home](README.md) · [A–Z](GLOSSARY.md) · [Short forms](SHORT-FORMS.md) · [Topics](TOPICS.md) · [Operators](OPERATORS.md) · [Statements](ESSENTIAL-STATEMENTS.md) · [Repositories](SOURCES.md)
 
-93 statements for revisiting the ideas behind the glossary. Each statement links to a glossary term and further reading. Entries marked “Discussion” preserve the wording of our conversations. The others come from the linked project texts, with formatting normalized.
+94 statements for revisiting the ideas behind the glossary. Each statement links to a glossary term and further reading. Entries marked “Discussion” preserve the wording of our conversations. The others come from the linked project texts, with formatting normalized.
 
-[Functions and event sources](#functions-and-event-sources) · [What moves and what stays the same](#what-moves-and-what-stays-the-same) · [Structure and behavior](#structure-and-behavior) · [Time, state and lifetime](#time-state-and-lifetime) · [From intention to construction](#from-intention-to-construction) · [What counts as evidence](#what-counts-as-evidence) · [What minimal compositions reveal](#what-minimal-compositions-reveal) · [Putting the pieces together](#putting-the-pieces-together) · [Policies as explicit decisions](#policies-as-explicit-decisions) · [Pipelines and workflows](#pipelines-and-workflows) · [Abstraction and composition](#abstraction-and-composition) · [RxJS Observable as a communication protocol](#rxjs-observable-as-a-communication-protocol) · [Time, latency and concurrency](#time-latency-and-concurrency) · [Communication and composition](#communication-and-composition) · [Teaching an operator](#teaching-an-operator)
+[Functions and event sources](#functions-and-event-sources) · [What moves and what stays the same](#what-moves-and-what-stays-the-same) · [Structure and behavior](#structure-and-behavior) · [Time, state and lifetime](#time-state-and-lifetime) · [From intention to construction](#from-intention-to-construction) · [What counts as evidence](#what-counts-as-evidence) · [What minimal compositions reveal](#what-minimal-compositions-reveal) · [Putting the pieces together](#putting-the-pieces-together) · [Policies as explicit decisions](#policies-as-explicit-decisions) · [Pipelines and workflows](#pipelines-and-workflows) · [Abstraction and composition](#abstraction-and-composition) · [RxJS Observable as a communication protocol](#rxjs-observable-as-a-communication-protocol) · [Time, latency and concurrency](#time-latency-and-concurrency) · [Communication and composition](#communication-and-composition) · [Teaching an operator](#teaching-an-operator) · [The LINQ heritage of RxJS](#the-linq-heritage-of-rxjs)
 
 ## Functions and event sources
 
@@ -52,7 +52,7 @@
 
 **RxJS DNA is the set of composable reactive instructions from which an executing system produces behavior over time.**
 
-[RxJS DNA](GLOSSARY.md#rxjs-dna) · [rxjs-dna](https://github.com/hansschenker/rxjs-dna/blob/28927ec7a3afa67aacc667fc0d45acb1acc3f507/README.md?plain=1#L9)
+[RxJS DNA](GLOSSARY.md#rxjs-dna) · [rxjs-dna](https://github.com/hansschenker/rxjs-dna/blob/c9681bc7e329bd8e1a50725ac983ce90f25d4354/README.md?plain=1#L9)
 
 **Semantic naming reveals intention. Types reveal structure. Operators reveal behavior. Composition reveals architecture.**
 
@@ -300,7 +300,7 @@
 
 **Choose mental models from nature whose inherent relationships reveal the structure and behavior of the abstract concept.**
 
-[RxJS DNA](GLOSSARY.md#rxjs-dna) · [Discussion · rxjs-dna](https://github.com/hansschenker/rxjs-dna/blob/28927ec7a3afa67aacc667fc0d45acb1acc3f507/README.md#1-instructions-and-expression)
+[RxJS DNA](GLOSSARY.md#rxjs-dna) · [Discussion · rxjs-dna](https://github.com/hansschenker/rxjs-dna/blob/c9681bc7e329bd8e1a50725ac983ce90f25d4354/README.md#1-instructions-and-expression)
 
 **In teaching humans how to understand RxJS, we are simultaneously developing the knowledge required for an AI agent to reason about RxJS and construct reactive workflows autonomously.**
 
@@ -407,3 +407,9 @@
 **API documentation teaches us how to use an operator. Conceptual documentation teaches us why the operator exists and how we could have discovered it ourselves.**
 
 [Conceptual operator documentation](GLOSSARY.md#conceptual-operator-documentation) · [rxjs-docs](https://github.com/hansschenker/rxjs-docs/blob/3f237b6b29241153d6bcb022c2e79910e7428616/README.md?plain=1#L7)
+
+## The LINQ heritage of RxJS
+
+**LINQ provided the computational vocabulary. Rx extended that vocabulary to reactive sequences. RxJS brought this computational model into the JavaScript world.**
+
+[Language Integrated Query](GLOSSARY.md#language-integrated-query) · [rxjs-dna](https://github.com/hansschenker/rxjs-dna/blob/c9681bc7e329bd8e1a50725ac983ce90f25d4354/README.md?plain=1#L212)

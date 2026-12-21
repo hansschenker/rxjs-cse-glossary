@@ -2,7 +2,7 @@
 
 [Home](README.md) · [A–Z](GLOSSARY.md) · [Short forms](SHORT-FORMS.md) · [Topics](TOPICS.md) · [Operators](OPERATORS.md) · [Statements](ESSENTIAL-STATEMENTS.md) · [Repositories](SOURCES.md)
 
-69 statements for revisiting the ideas behind the glossary. Each statement links to a glossary term and further reading. Entries marked “Discussion” preserve the wording of our conversations. The others come from the linked project texts, with formatting normalized.
+70 statements for revisiting the ideas behind the glossary. Each statement links to a glossary term and further reading. Entries marked “Discussion” preserve the wording of our conversations. The others come from the linked project texts, with formatting normalized.
 
 [Functions and event sources](#functions-and-event-sources) · [What moves and what stays the same](#what-moves-and-what-stays-the-same) · [Structure and behavior](#structure-and-behavior) · [Time, state and lifetime](#time-state-and-lifetime) · [From intention to construction](#from-intention-to-construction) · [What counts as evidence](#what-counts-as-evidence) · [What minimal compositions reveal](#what-minimal-compositions-reveal) · [Putting the pieces together](#putting-the-pieces-together)
 
@@ -297,3 +297,7 @@
 **Sometimes the complexity of a concept lies in the way it is expressed. A better expression reveals the simplicity of the underlying idea.**
 
 [The lift abstraction](GLOSSARY.md#the-lift-abstraction) · [Discussion · rxjs-minimal](https://github.com/hansschenker/rxjs-minimal/blob/f18247bc705d6c10e439af94b02d5f7c9e4ced1b/docs/MIN-18.md#a-functional-rewrite-without-this)
+
+**Choose mental models from nature whose inherent relationships reveal the structure and behavior of the abstract concept.**
+
+[RxJS DNA](GLOSSARY.md#rxjs-dna) · [Discussion · rxjs-dna](https://github.com/hansschenker/rxjs-dna/blob/28927ec7a3afa67aacc667fc0d45acb1acc3f507/README.md#1-instructions-and-expression)

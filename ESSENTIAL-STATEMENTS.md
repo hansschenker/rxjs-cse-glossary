@@ -2,7 +2,7 @@
 
 [Home](README.md) · [A–Z](GLOSSARY.md) · [Short forms](SHORT-FORMS.md) · [Topics](TOPICS.md) · [Operators](OPERATORS.md) · [Statements](ESSENTIAL-STATEMENTS.md) · [Repositories](SOURCES.md)
 
-96 statements for revisiting the ideas behind the glossary. Each statement links to a glossary term and further reading. Entries marked “Discussion” preserve the wording of our conversations. The others come from the linked project texts, with formatting normalized.
+98 statements for revisiting the ideas behind the glossary. Each statement links to a glossary term and further reading. Entries marked “Discussion” preserve the wording of our conversations. The others come from the linked project texts, with formatting normalized.
 
 [Functions and event sources](#functions-and-event-sources) · [What moves and what stays the same](#what-moves-and-what-stays-the-same) · [Structure and behavior](#structure-and-behavior) · [Time, state and lifetime](#time-state-and-lifetime) · [From intention to construction](#from-intention-to-construction) · [What counts as evidence](#what-counts-as-evidence) · [What minimal compositions reveal](#what-minimal-compositions-reveal) · [Putting the pieces together](#putting-the-pieces-together) · [Policies as explicit decisions](#policies-as-explicit-decisions) · [Pipelines and workflows](#pipelines-and-workflows) · [Abstraction and composition](#abstraction-and-composition) · [RxJS Observable as a communication protocol](#rxjs-observable-as-a-communication-protocol) · [Time, latency and concurrency](#time-latency-and-concurrency) · [Communication and composition](#communication-and-composition) · [Teaching an operator](#teaching-an-operator) · [The LINQ heritage of RxJS](#the-linq-heritage-of-rxjs) · [Messaging in the Large and in the Small](#messaging-in-the-large-and-in-the-small)
 
@@ -423,3 +423,11 @@
 **RxJS brings the architectural principles of message-driven distributed systems into the composition of a single application.**
 
 [Architectural composition](GLOSSARY.md#architectural-composition) · [Discussion · rxjs-cse-plan](https://github.com/hansschenker/rxjs-cse-plan/blob/cb05b12ec0bde54d07598e6b0626df620ac2f510/README.md#three-levels-of-composition)
+
+**RxJS is a language for composing communication relationships between computational responsibilities.**
+
+[Reactive Computation Model](GLOSSARY.md#reactive-computation-model) · [Discussion · rxjs-from-first-principles](https://github.com/hansschenker/rxjs-from-first-principles/blob/44d094d3b2b13bd2b752a8b3e2a7f813d6e092bc/README.md#rxjs-as-a-reactive-computation-model)
+
+**The architectural principles of message-driven computation are largely independent of the physical distance between the communicating participants.**
+
+[Abstraction](GLOSSARY.md#abstraction) · [Discussion · rxjs-inspired](https://github.com/hansschenker/rxjs-inspired/blob/c8540b1081bdfab62758896d33735fe12fac5f6e/README.md?plain=1#L180)

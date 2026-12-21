@@ -6,7 +6,7 @@ Functions and event sources	A function can be passed without being called. An Ob
 Functions and event sources	Define the behavior first. Supply a stream later. Subscribe when that dataflow should run.	two-levels-of-composition	Source	rxjs-pointfree	README.md#L7
 What moves and what stays the same	Understand the computational problem before learning the library.	first-principles-thinking	Source	rxjs-from-first-principles	README.md#L3
 What moves and what stays the same	Learn the model, and the library begins to explain itself.	reactive-computation-model	Source	rxjs-from-first-principles	README.md#L17
-What moves and what stays the same	The domain can change. The RxJS machine stays the same.	domain-computation	Source	rxjs-cf	docs/CF-01-14-INSIGHTS.md#L226
+What moves and what stays the same	The domain can change. The RxJS machine stays the same.	domain-computation	Source	rxjs-cf	docs/CF-01-15-INSIGHTS.md#L227
 What moves and what stays the same	Parametricity separates the knowledge of values from the knowledge of how to process their sequence.	parametricity	Source	rxjs-parametericity	README.md#L7
 What moves and what stays the same	Separate the semantics of the transported value from the semantics of its reactive computation.	reactive-parametricity-model-rpm	Source	rxjs-cf	docs/CF-09.md#L8
 What moves and what stays the same	RxJS DNA is the set of composable reactive instructions from which an executing system produces behavior over time.	rxjs-dna	Source	rxjs-dna	README.md#L9
@@ -18,7 +18,7 @@ Structure and behavior	Count the streams supplied to the operation. Then ask wha
 Structure and behavior	The type signature describes the structural possibilities of an operation. The reactive behavior describes what the operation actually does over time.	reactive-order	Source	rxjs-algebra-of-operations	README.md#L29
 Structure and behavior	The same topology can support several strategies.	partial-intention	Source	rxjs-semantic-grammar	README.md#L47
 Structure and behavior	Structure tells us what can connect. Strategy describes the computation. Policy decides what happens when events compete. Parameters specialize the operation. Behavior tells us what to expect and what to observe over time.	five-levels-of-reactive-computation	Source	rxjs-cf	docs/CF-11.md#L14
-Structure and behavior	Behavior = Strategy + Policy + Parameterization	behavior-equation	Source	rxjs-cf	docs/CF-01-14-INSIGHTS.md#L174
+Structure and behavior	Behavior = Strategy + Policy + Parameterization	behavior-equation	Source	rxjs-cf	docs/CF-01-15-INSIGHTS.md#L175
 Structure and behavior	A reactive element specifies a behavior. A reactive compound specifies the behavior of connected elements under an explicit execution contract.	reactive-composition-algebra	Source	rxjs-cf	docs/CF-02.md#L7
 Structure and behavior	Decompose by responsibility. Connect by relationship. Construct by composition.	reactive-responsibility-model-rrm	Source	rxjs-cf	docs/CF-08.md#L8
 Structure and behavior	Batching = Boundary Control + Value Collection + Release.	batch	Source	rxjs-rag	docs/OP-12.md#L7
@@ -29,12 +29,12 @@ Time, state and lifetime	A discrete step gives us two questions. What does the w
 Time, state and lifetime	Operator = State Transition + Action Policy	action-policy	Source	rob-sn	README.md#L35
 Time, state and lifetime	What is remembered together with what arrived determines what must now be remembered and what must happen next.	reactive-operator-behavior-set-notation-rob-sn	Source	rob-sn	README.md#L3
 Time, state and lifetime	An action list is ordered, not atomic.	ordered-action-word	Source	rob-sn	README.md#L193
-Time, state and lifetime	The pipeline is static. Its execution structure can be dynamic.	runtime-connection-graph	Source	rxjs-cf	docs/CF-01-14-INSIGHTS.md#L50
+Time, state and lifetime	The pipeline is static. Its execution structure can be dynamic.	runtime-connection-graph	Source	rxjs-cf	docs/CF-01-15-INSIGHTS.md#L51
 Time, state and lifetime	Connection control operates upstream. Signals propagate downstream.	upstream-connection-control	Source	rxjs-visual-grammar	README.md#L75
 Time, state and lifetime	Local behavior belongs to a reactive element. Global behavior belongs to the connected elements, their ownership, execution relationships and environment.	global-workflow-semantics	Source	rxjs-cf	docs/CF-03.md#L7
 Time, state and lifetime	Feedback connects an observed consequence to a future reaction. Control uses that relationship to influence the behavior of a system toward a declared objective.	feedback-and-control-theory	Source	rxjs-cf	docs/CF-04.md#L7
-Time, state and lifetime	Activation, ownership and dependency are distinct responsibilities.	reactive-lifetime-model	Source	rxjs-cf	docs/CF-01-14-INSIGHTS.md#L19
-Time, state and lifetime	An Observable description can survive the termination of its execution.	termination	Source	rxjs-cf	docs/CF-01-14-INSIGHTS.md#L241
+Time, state and lifetime	Activation, ownership and dependency are distinct responsibilities.	reactive-lifetime-model	Source	rxjs-cf	docs/CF-01-15-INSIGHTS.md#L19
+Time, state and lifetime	An Observable description can survive the termination of its execution.	termination	Source	rxjs-cf	docs/CF-01-15-INSIGHTS.md#L242
 Time, state and lifetime	Multiplicity counts values. Distribution counts consumers of one producer. Concurrency counts active units of work. A picture of three belts can easily make these three questions look like one.	fundamental-dimensions-of-computation	Source	rxjs-cf	docs/CF-13.md#L17
 Time, state and lifetime	Keep computations pure. Make effects explicit. Compose both declaratively. Execute upon connection.	effect-operator	Source	rxjs-effect	README.md#L5
 From intention to construction	The human provides the intention. The Knowledge Graph provides the understanding. The Agent provides the reasoning. RxJS provides the execution. Verification provides the confidence.	rxjs-construction-engine-cse	Source	rxjs-cse	README.md
@@ -63,7 +63,7 @@ What minimal compositions reveal	Selecting one value answers “how many?” End
 What minimal compositions reveal	The last map connects first and projects last.	the-lift-abstraction	Source	rxjs-minimal	docs/MIN-14.md#L29
 What minimal compositions reveal	Removing a name from our vocabulary and removing work from an execution are separate decisions.	implementation-minimalism	Source	rxjs-minimal	docs/MIN-16.md#L108
 What minimal compositions reveal	In our attempt to reduce RxJS to its minimum, we considerably expanded our understanding of RxJS.	rxjs-minimal	Source	rxjs-minimal	README.md#L42
-Putting the pieces together	We started by asking how values move through RxJS. We discovered that understanding RxJS requires understanding what starts, what changes, what remembers, what interacts, what stops and who is responsible for it all.	conceptual-foundations-cf	Source	rxjs-cf	docs/CF-01-14-INSIGHTS.md#L347
+Putting the pieces together	We started by asking how values move through RxJS. We discovered that understanding RxJS requires understanding what starts, what changes, what remembers, what interacts, what stops and who is responsible for it all.	conceptual-foundations-cf	Source	rxjs-cf	docs/CF-01-15-INSIGHTS.md#L381
 Putting the pieces together	The Knowledge Web connects our repositories. The Glossary connects our concepts.	rxjs-knowledge-web	Discussion	rxjs-knowledge-web	README.md#repository-index
 Putting the pieces together	Knowledge can be collected quickly. Understanding grows through reflection, experimentation and discovery.	intuition-specification-verification	Discussion	rxjs-explained	README.md#approach
 Putting the pieces together	Variance tells us which types fit. A behavioral test tells us whether the replacement keeps the workflow’s promise.	behavioral-rewrite	Source	rxjs-minimal	docs/MIN-18.md#L159

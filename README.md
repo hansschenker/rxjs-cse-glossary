@@ -12,13 +12,13 @@
 
 **Reactive Extensions makes event sources first-class citizens, enabling event source composition.**
 
-[CF-14](https://github.com/hansschenker/rxjs-cf/blob/d3791e70e52c2e4fb793a13f24764c124e458379/docs/CF-14.md) brings the two ideas together in a [pipeable operator](GLOSSARY.md#pipeable-operator). You can pass a predicate to `filter` and a stop source to `takeUntil`. Both choices become part of the description before you subscribe.
+[CF-14](https://github.com/hansschenker/rxjs-cf/blob/699f0fa38e6223023575294d951332842441fa84/docs/CF-14.md) brings the two ideas together in a [pipeable operator](GLOSSARY.md#pipeable-operator). You can pass a predicate to `filter` and a stop source to `takeUntil`. Both choices become part of the description before you subscribe.
 
 ## Find your way through the research
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **967 entries from 79 repositories** and **72 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **968 entries from 79 repositories** and **72 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -49,6 +49,7 @@ The distinction is visible while the user is still typing. A result from the pre
 
 | Terms | How to tell them apart |
 | --- | --- |
+| [Five Levels (CF-11)](GLOSSARY.md#five-levels-of-reactive-computation) and [Five Dimensions (CF-15)](GLOSSARY.md#five-dimensions-of-reactive-computation) | The levels explain why we choose a policy such as queuing. The dimensions help us follow the work as one display finishes counting and another stays connected. |
 | [RIL](GLOSSARY.md#reactive-intention-language-ril) and [RIM](GLOSSARY.md#reactive-intention-model-rim) | RIL is the language we use to express an intention. RIM is the model we construct. |
 | [RKU](GLOSSARY.md#reactive-knowledge-unit-rku) and [RAG](GLOSSARY.md#rxjs-rag) | A knowledge unit describes a behavior. The retrieval project finds candidates and supporting evidence. |
 | [CON.Latest](GLOSSARY.md#con-latest-replace-with-latest) and [COO.Latest](GLOSSARY.md#coo-latest-latest-values) | One replaces an active subscription. The other remembers values from several inputs and combines them when triggered. |
@@ -58,7 +59,7 @@ The distinction is visible while the user is still typing. A result from the pre
 
 ## How to read the sources
 
-The glossary includes our own vocabulary, proposed teaching names and established concepts that help explain the projects. A source link points to a document or passage at the revision reviewed. It establishes usage or context. Historical priority across repositories and conversations remains open. CF-07 links to the [published synthesis](https://github.com/hansschenker/rxjs-cf/blob/d3791e70e52c2e4fb793a13f24764c124e458379/docs/CF-01-14-INSIGHTS.md) because the chapter number is reserved.
+The glossary includes our own vocabulary, proposed teaching names and established concepts that help explain the projects. A source link points to a document or passage at the revision reviewed. It establishes usage or context. Historical priority across repositories and conversations remains open. CF-07 links to the [CF-01 to CF-15 synthesis](https://github.com/hansschenker/rxjs-cf/blob/699f0fa38e6223023575294d951332842441fa84/docs/CF-01-15-INSIGHTS.md) because the chapter number is reserved.
 
 Eight statements marked *Discussion* preserve the wording of our conversations. The other 64 come from the linked texts. The [proposed operator names](TOPICS.md#proposed-operator-names) help with discovery. For example, `gateLatestAfterSilence` is a discussion label for `debounceTime`. The [operator index](OPERATORS.md) identifies the actual exports.
 

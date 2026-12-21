@@ -2,7 +2,7 @@
 
 [Home](README.md) · [A–Z](GLOSSARY.md) · [Short forms](SHORT-FORMS.md) · [Topics](TOPICS.md) · [Operators](OPERATORS.md) · [Statements](ESSENTIAL-STATEMENTS.md) · [Repositories](SOURCES.md)
 
-70 statements for revisiting the ideas behind the glossary. Each statement links to a glossary term and further reading. Entries marked “Discussion” preserve the wording of our conversations. The others come from the linked project texts, with formatting normalized.
+71 statements for revisiting the ideas behind the glossary. Each statement links to a glossary term and further reading. Entries marked “Discussion” preserve the wording of our conversations. The others come from the linked project texts, with formatting normalized.
 
 [Functions and event sources](#functions-and-event-sources) · [What moves and what stays the same](#what-moves-and-what-stays-the-same) · [Structure and behavior](#structure-and-behavior) · [Time, state and lifetime](#time-state-and-lifetime) · [From intention to construction](#from-intention-to-construction) · [What counts as evidence](#what-counts-as-evidence) · [What minimal compositions reveal](#what-minimal-compositions-reveal) · [Putting the pieces together](#putting-the-pieces-together)
 
@@ -301,3 +301,7 @@
 **Choose mental models from nature whose inherent relationships reveal the structure and behavior of the abstract concept.**
 
 [RxJS DNA](GLOSSARY.md#rxjs-dna) · [Discussion · rxjs-dna](https://github.com/hansschenker/rxjs-dna/blob/28927ec7a3afa67aacc667fc0d45acb1acc3f507/README.md#1-instructions-and-expression)
+
+**In teaching humans how to understand RxJS, we are simultaneously developing the knowledge required for an AI agent to reason about RxJS and construct reactive workflows autonomously.**
+
+[Human–LLM Collaborative Knowledge Engineering](GLOSSARY.md#human-llm-collaborative-knowledge-engineering) · [Discussion · rxjs-cse](https://github.com/hansschenker/rxjs-cse/blob/1917fcfdc3d73f1b8442b2a5cc4932a5b431b620/README.md#why-this-project-exists)

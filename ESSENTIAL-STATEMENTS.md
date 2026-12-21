@@ -2,9 +2,9 @@
 
 [Home](README.md) · [A–Z](GLOSSARY.md) · [Short forms](SHORT-FORMS.md) · [Topics](TOPICS.md) · [Operators](OPERATORS.md) · [Statements](ESSENTIAL-STATEMENTS.md) · [Repositories](SOURCES.md)
 
-75 statements for revisiting the ideas behind the glossary. Each statement links to a glossary term and further reading. Entries marked “Discussion” preserve the wording of our conversations. The others come from the linked project texts, with formatting normalized.
+76 statements for revisiting the ideas behind the glossary. Each statement links to a glossary term and further reading. Entries marked “Discussion” preserve the wording of our conversations. The others come from the linked project texts, with formatting normalized.
 
-[Functions and event sources](#functions-and-event-sources) · [What moves and what stays the same](#what-moves-and-what-stays-the-same) · [Structure and behavior](#structure-and-behavior) · [Time, state and lifetime](#time-state-and-lifetime) · [From intention to construction](#from-intention-to-construction) · [What counts as evidence](#what-counts-as-evidence) · [What minimal compositions reveal](#what-minimal-compositions-reveal) · [Putting the pieces together](#putting-the-pieces-together) · [Policies as explicit decisions](#policies-as-explicit-decisions) · [Pipelines and workflows](#pipelines-and-workflows)
+[Functions and event sources](#functions-and-event-sources) · [What moves and what stays the same](#what-moves-and-what-stays-the-same) · [Structure and behavior](#structure-and-behavior) · [Time, state and lifetime](#time-state-and-lifetime) · [From intention to construction](#from-intention-to-construction) · [What counts as evidence](#what-counts-as-evidence) · [What minimal compositions reveal](#what-minimal-compositions-reveal) · [Putting the pieces together](#putting-the-pieces-together) · [Policies as explicit decisions](#policies-as-explicit-decisions) · [Pipelines and workflows](#pipelines-and-workflows) · [Abstraction and composition](#abstraction-and-composition)
 
 ## Functions and event sources
 
@@ -325,3 +325,9 @@
 **A pipeline organizes processing steps. A workflow coordinates tasks to fulfill a user intention.**
 
 [Workflow](GLOSSARY.md#workflow) · [Discussion · rxjs-cse](https://github.com/hansschenker/rxjs-cse/blob/1917fcfdc3d73f1b8442b2a5cc4932a5b431b620/README.md#the-ultimate-idea)
+
+## Abstraction and composition
+
+**Abstraction reduces the diversity of what we need to understand while increasing the diversity of what we can construct.**
+
+[Abstraction](GLOSSARY.md#abstraction) · [Discussion · rxjs-inspired](https://github.com/hansschenker/rxjs-inspired/blob/c8540b1081bdfab62758896d33735fe12fac5f6e/README.md#1-the-quest-to-find-commonality)

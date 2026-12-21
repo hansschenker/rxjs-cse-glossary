@@ -2,9 +2,9 @@
 
 [Home](README.md) · [A–Z](GLOSSARY.md) · [Short forms](SHORT-FORMS.md) · [Topics](TOPICS.md) · [Operators](OPERATORS.md) · [Statements](ESSENTIAL-STATEMENTS.md) · [Repositories](SOURCES.md)
 
-94 statements for revisiting the ideas behind the glossary. Each statement links to a glossary term and further reading. Entries marked “Discussion” preserve the wording of our conversations. The others come from the linked project texts, with formatting normalized.
+96 statements for revisiting the ideas behind the glossary. Each statement links to a glossary term and further reading. Entries marked “Discussion” preserve the wording of our conversations. The others come from the linked project texts, with formatting normalized.
 
-[Functions and event sources](#functions-and-event-sources) · [What moves and what stays the same](#what-moves-and-what-stays-the-same) · [Structure and behavior](#structure-and-behavior) · [Time, state and lifetime](#time-state-and-lifetime) · [From intention to construction](#from-intention-to-construction) · [What counts as evidence](#what-counts-as-evidence) · [What minimal compositions reveal](#what-minimal-compositions-reveal) · [Putting the pieces together](#putting-the-pieces-together) · [Policies as explicit decisions](#policies-as-explicit-decisions) · [Pipelines and workflows](#pipelines-and-workflows) · [Abstraction and composition](#abstraction-and-composition) · [RxJS Observable as a communication protocol](#rxjs-observable-as-a-communication-protocol) · [Time, latency and concurrency](#time-latency-and-concurrency) · [Communication and composition](#communication-and-composition) · [Teaching an operator](#teaching-an-operator) · [The LINQ heritage of RxJS](#the-linq-heritage-of-rxjs)
+[Functions and event sources](#functions-and-event-sources) · [What moves and what stays the same](#what-moves-and-what-stays-the-same) · [Structure and behavior](#structure-and-behavior) · [Time, state and lifetime](#time-state-and-lifetime) · [From intention to construction](#from-intention-to-construction) · [What counts as evidence](#what-counts-as-evidence) · [What minimal compositions reveal](#what-minimal-compositions-reveal) · [Putting the pieces together](#putting-the-pieces-together) · [Policies as explicit decisions](#policies-as-explicit-decisions) · [Pipelines and workflows](#pipelines-and-workflows) · [Abstraction and composition](#abstraction-and-composition) · [RxJS Observable as a communication protocol](#rxjs-observable-as-a-communication-protocol) · [Time, latency and concurrency](#time-latency-and-concurrency) · [Communication and composition](#communication-and-composition) · [Teaching an operator](#teaching-an-operator) · [The LINQ heritage of RxJS](#the-linq-heritage-of-rxjs) · [Messaging in the Large and in the Small](#messaging-in-the-large-and-in-the-small)
 
 ## Functions and event sources
 
@@ -413,3 +413,13 @@
 **LINQ provided the computational vocabulary. Rx extended that vocabulary to reactive sequences. RxJS brought this computational model into the JavaScript world.**
 
 [Language Integrated Query](GLOSSARY.md#language-integrated-query) · [rxjs-dna](https://github.com/hansschenker/rxjs-dna/blob/c9681bc7e329bd8e1a50725ac983ce90f25d4354/README.md?plain=1#L212)
+
+## Messaging in the Large and in the Small
+
+**Messaging in the Large connects distributed systems. Messaging in the Small connects computational responsibilities within a system.**
+
+[RxJS Observable as a Communication Protocol](GLOSSARY.md#observable-communication-protocol) · [Discussion · rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/53950eb1a787090e961a5827466c0e0bcdb3b7b3/docs/CF-16.md#interactive-and-reactive-computation)
+
+**RxJS brings the architectural principles of message-driven distributed systems into the composition of a single application.**
+
+[Architectural composition](GLOSSARY.md#architectural-composition) · [Discussion · rxjs-cse-plan](https://github.com/hansschenker/rxjs-cse-plan/blob/cb05b12ec0bde54d07598e6b0626df620ac2f510/README.md#three-levels-of-composition)

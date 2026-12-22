@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [110 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [112 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **974 entries from 80 repositories** and **110 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **974 entries from 80 repositories** and **112 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -87,11 +87,15 @@ The baker ordered twelve rolls. By the time the story reaches the last listener,
 
 [Essential Statements 99–110](ESSENTIAL-STATEMENTS.md#the-whispering-game) follow a [Whisperer](GLOSSARY.md#whispering-game) as both Receiver and Sender. In [the CF-16 experiment](https://github.com/hansschenker/rxjs-cf/blob/ebd39db1b34ae4b4b0137d8d3961917778e874fa/docs/CF-16.md#the-whispering-game), compare repeating a story word for word with quietly letting it go. What can the next listener tell from the silence?
 
+## Three levels of uniformity in RxJS
+
+[Essential Statements 111 and 112](ESSENTIAL-STATEMENTS.md#three-levels-of-uniformity-in-rxjs) connect the [Observable protocol](GLOSSARY.md#observable-communication-protocol), the [operator vocabulary shared with LINQ](GLOSSARY.md#language-integrated-query) and the [scheduler](GLOSSARY.md#scheduler-parameter-rsn-t). A search box waits for 300 ms of silence before sending a query. When a test replaces keystrokes with scripted input and the clock with virtual time, which parts of the workflow stay the same?
+
 ## How to read the sources
 
 The glossary includes our own vocabulary, proposed teaching names and established concepts that help explain the projects. A source link points to a document or passage at the revision reviewed. It establishes usage or context. Historical priority across repositories and conversations remains open. The [CF-01 to CF-16 synthesis](https://github.com/hansschenker/rxjs-cf/blob/ebd39db1b34ae4b4b0137d8d3961917778e874fa/docs/CF-01-16-INSIGHTS.md) connects the chapters. [CF-07](https://github.com/hansschenker/rxjs-cf/blob/ebd39db1b34ae4b4b0137d8d3961917778e874fa/docs/CF-07.md) covers subscription lifetimes.
 
-Twenty-one statements marked *Discussion* preserve the wording of our conversations. The other 89 come from the linked texts. The [proposed operator names](TOPICS.md#proposed-operator-names) help with discovery. For example, `gateLatestAfterSilence` is a discussion label for `debounceTime`. The [operator index](OPERATORS.md) identifies the actual exports.
+Twenty-three statements marked *Discussion* preserve the wording of our conversations. The other 89 come from the linked texts. The [proposed operator names](TOPICS.md#proposed-operator-names) help with discovery. For example, `gateLatestAfterSilence` is a discussion label for `debounceTime`. The [operator index](OPERATORS.md) identifies the actual exports.
 
 ## Maintaining the glossary
 

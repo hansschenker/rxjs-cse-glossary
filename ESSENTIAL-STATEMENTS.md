@@ -2,9 +2,9 @@
 
 [Home](README.md) · [A–Z](GLOSSARY.md) · [Short forms](SHORT-FORMS.md) · [Topics](TOPICS.md) · [Operators](OPERATORS.md) · [Statements](ESSENTIAL-STATEMENTS.md) · [Repositories](SOURCES.md)
 
-110 statements for revisiting the ideas behind the glossary. Each statement links to a glossary term and further reading. Entries marked “Discussion” preserve the wording of our conversations. The others come from the linked project texts, with formatting normalized.
+112 statements for revisiting the ideas behind the glossary. Each statement links to a glossary term and further reading. Entries marked “Discussion” preserve the wording of our conversations. The others come from the linked project texts, with formatting normalized.
 
-[Functions and event sources](#functions-and-event-sources) · [What moves and what stays the same](#what-moves-and-what-stays-the-same) · [Structure and behavior](#structure-and-behavior) · [Time, state and lifetime](#time-state-and-lifetime) · [From intention to construction](#from-intention-to-construction) · [What counts as evidence](#what-counts-as-evidence) · [What minimal compositions reveal](#what-minimal-compositions-reveal) · [Putting the pieces together](#putting-the-pieces-together) · [Policies as explicit decisions](#policies-as-explicit-decisions) · [Pipelines and workflows](#pipelines-and-workflows) · [Abstraction and composition](#abstraction-and-composition) · [RxJS Observable as a communication protocol](#rxjs-observable-as-a-communication-protocol) · [Time, latency and concurrency](#time-latency-and-concurrency) · [Communication and composition](#communication-and-composition) · [Teaching an operator](#teaching-an-operator) · [The LINQ heritage of RxJS](#the-linq-heritage-of-rxjs) · [Messaging in the Large and in the Small](#messaging-in-the-large-and-in-the-small) · [The Whispering Game](#the-whispering-game)
+[Functions and event sources](#functions-and-event-sources) · [What moves and what stays the same](#what-moves-and-what-stays-the-same) · [Structure and behavior](#structure-and-behavior) · [Time, state and lifetime](#time-state-and-lifetime) · [From intention to construction](#from-intention-to-construction) · [What counts as evidence](#what-counts-as-evidence) · [What minimal compositions reveal](#what-minimal-compositions-reveal) · [Putting the pieces together](#putting-the-pieces-together) · [Policies as explicit decisions](#policies-as-explicit-decisions) · [Pipelines and workflows](#pipelines-and-workflows) · [Abstraction and composition](#abstraction-and-composition) · [RxJS Observable as a communication protocol](#rxjs-observable-as-a-communication-protocol) · [Time, latency and concurrency](#time-latency-and-concurrency) · [Communication and composition](#communication-and-composition) · [Teaching an operator](#teaching-an-operator) · [The LINQ heritage of RxJS](#the-linq-heritage-of-rxjs) · [Messaging in the Large and in the Small](#messaging-in-the-large-and-in-the-small) · [The Whispering Game](#the-whispering-game) · [Three levels of uniformity in RxJS](#three-levels-of-uniformity-in-rxjs)
 
 ## Functions and event sources
 
@@ -481,3 +481,13 @@
 **One indication of deepening understanding is the spontaneous recognition of familiar abstract structures in seemingly unrelated situations.**
 
 [Intuition → Specification → Verification](GLOSSARY.md#intuition-specification-verification) · [Discussion · rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/ebd39db1b34ae4b4b0137d8d3961917778e874fa/docs/CF-16.md#7-provenance-and-limits)
+
+## Three levels of uniformity in RxJS
+
+**RxJS achieves its expressive power by introducing uniformity at three fundamental levels of reactive computation — communication, computation and execution.**
+
+[Reactive Computation Model](GLOSSARY.md#reactive-computation-model) · [Discussion · rxjs-from-first-principles](https://github.com/hansschenker/rxjs-from-first-principles/blob/44d094d3b2b13bd2b752a8b3e2a7f813d6e092bc/README.md#rxjs-as-a-reactive-computation-model)
+
+**Uniformity of abstractions enables diversity of implementations and multiplicity of compositions.**
+
+[Abstraction](GLOSSARY.md#abstraction) · [Discussion · rxjs-inspired](https://github.com/hansschenker/rxjs-inspired/blob/c8540b1081bdfab62758896d33735fe12fac5f6e/README.md#1-the-quest-to-find-commonality)

@@ -104,7 +104,7 @@ Follow a term into the glossary or open the project at the revision used to comp
 
 ## rxjs-cf
 
-86 entries · [Source snapshot](https://github.com/hansschenker/rxjs-cf/tree/53950eb1a787090e961a5827466c0e0bcdb3b7b3) · [Current project](https://github.com/hansschenker/rxjs-cf)
+87 entries · [Source snapshot](https://github.com/hansschenker/rxjs-cf/tree/ebd39db1b34ae4b4b0137d8d3961917778e874fa) · [Current project](https://github.com/hansschenker/rxjs-cf)
 
 [Admission](GLOSSARY.md#admission) · [Assume–guarantee contract](GLOSSARY.md#assume-guarantee-contract) · [Behavior equation](GLOSSARY.md#behavior-equation) · [Causal identity](GLOSSARY.md#causal-identity) · [Causality and Consistency](GLOSSARY.md#causality-and-consistency) · [Closed-loop regulation](GLOSSARY.md#closed-loop-regulation) · [Composition guard](GLOSSARY.md#composition-guard) · [Connection management](GLOSSARY.md#connection-management)
 
@@ -126,7 +126,7 @@ Follow a term into the glossary or open the project at the revision used to comp
 
 [Shared generation](GLOSSARY.md#shared-generation) · [Source Coordination](GLOSSARY.md#source-coordination) · [Source Creation](GLOSSARY.md#source-creation) · [Specified behavior](GLOSSARY.md#specified-behavior) · [State recurrence](GLOSSARY.md#state-recurrence) · [Subscription feedback](GLOSSARY.md#subscription-feedback) · [Subscription-local state](GLOSSARY.md#subscription-local-state) · [Synchrony](GLOSSARY.md#synchrony)
 
-[Time–value pair](GLOSSARY.md#time-value-pair) · [Trace agreement](GLOSSARY.md#trace-agreement) · [Trace refinement](GLOSSARY.md#trace-refinement) · [Trace-set equivalence](GLOSSARY.md#trace-set-equivalence) · [Type preservation](GLOSSARY.md#type-preservation) · [Value expansion](GLOSSARY.md#value-expansion)
+[Time–value pair](GLOSSARY.md#time-value-pair) · [Trace agreement](GLOSSARY.md#trace-agreement) · [Trace refinement](GLOSSARY.md#trace-refinement) · [Trace-set equivalence](GLOSSARY.md#trace-set-equivalence) · [Type preservation](GLOSSARY.md#type-preservation) · [Value expansion](GLOSSARY.md#value-expansion) · [Whispering Game](GLOSSARY.md#whispering-game)
 
 ## rxjs-clean-code
 

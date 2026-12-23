@@ -2,9 +2,9 @@
 
 [Home](README.md) · [A–Z](GLOSSARY.md) · [Short forms](SHORT-FORMS.md) · [Topics](TOPICS.md) · [Operators](OPERATORS.md) · [Statements](ESSENTIAL-STATEMENTS.md) · [Repositories](SOURCES.md)
 
-118 statements for revisiting the ideas behind the glossary. Each statement links to a glossary term and further reading. Entries marked “Discussion” preserve the wording of our conversations. The others come from the linked project texts, with formatting normalized.
+120 statements for revisiting the ideas behind the glossary. Each statement links to a glossary term and further reading. Entries marked “Discussion” preserve the wording of our conversations. The others come from the linked project texts, with formatting normalized.
 
-[Functions and event sources](#functions-and-event-sources) · [What moves and what stays the same](#what-moves-and-what-stays-the-same) · [Structure and behavior](#structure-and-behavior) · [Time, state and lifetime](#time-state-and-lifetime) · [From intention to construction](#from-intention-to-construction) · [What counts as evidence](#what-counts-as-evidence) · [What minimal compositions reveal](#what-minimal-compositions-reveal) · [Putting the pieces together](#putting-the-pieces-together) · [Policies as explicit decisions](#policies-as-explicit-decisions) · [Pipelines and workflows](#pipelines-and-workflows) · [Abstraction and composition](#abstraction-and-composition) · [RxJS Observable as a communication protocol](#rxjs-observable-as-a-communication-protocol) · [Time, latency and concurrency](#time-latency-and-concurrency) · [Communication and composition](#communication-and-composition) · [Teaching an operator](#teaching-an-operator) · [The LINQ heritage of RxJS](#the-linq-heritage-of-rxjs) · [Messaging in the Large and in the Small](#messaging-in-the-large-and-in-the-small) · [The Whispering Game](#the-whispering-game) · [Three levels of uniformity in RxJS](#three-levels-of-uniformity-in-rxjs) · [Messages and Signals in Reactive Computation](#messages-and-signals-in-reactive-computation) · [The Three Responsibilities of Reactive Communication](#the-three-responsibilities-of-reactive-communication) · [Origins of Control Signals](#origins-of-control-signals) · [RxJS Operator Responsibilities](#rxjs-operator-responsibilities)
+[Functions and event sources](#functions-and-event-sources) · [What moves and what stays the same](#what-moves-and-what-stays-the-same) · [Structure and behavior](#structure-and-behavior) · [Time, state and lifetime](#time-state-and-lifetime) · [From intention to construction](#from-intention-to-construction) · [What counts as evidence](#what-counts-as-evidence) · [What minimal compositions reveal](#what-minimal-compositions-reveal) · [Putting the pieces together](#putting-the-pieces-together) · [Policies as explicit decisions](#policies-as-explicit-decisions) · [Pipelines and workflows](#pipelines-and-workflows) · [Abstraction and composition](#abstraction-and-composition) · [RxJS Observable as a communication protocol](#rxjs-observable-as-a-communication-protocol) · [Time, latency and concurrency](#time-latency-and-concurrency) · [Communication and composition](#communication-and-composition) · [Teaching an operator](#teaching-an-operator) · [The LINQ heritage of RxJS](#the-linq-heritage-of-rxjs) · [Messaging in the Large and in the Small](#messaging-in-the-large-and-in-the-small) · [The Whispering Game](#the-whispering-game) · [Three levels of uniformity in RxJS](#three-levels-of-uniformity-in-rxjs) · [Messages and Signals in Reactive Computation](#messages-and-signals-in-reactive-computation) · [The Three Responsibilities of Reactive Communication](#the-three-responsibilities-of-reactive-communication) · [Origins of Control Signals](#origins-of-control-signals) · [RxJS Operator Responsibilities](#rxjs-operator-responsibilities) · [Knowledge for humans and LLMs](#knowledge-for-humans-and-llms)
 
 ## Functions and event sources
 
@@ -66,7 +66,7 @@
 
 **Topology gives structure. Family gives responsibility. Strategy gives behavior. Parameterization gives specialization.**
 
-[First Principles Vocabulary](GLOSSARY.md#first-principles-vocabulary) · [rxjs-vocabulary](https://github.com/hansschenker/rxjs-vocabulary/blob/05635d1a614d25b221551a5b7bfedb207074eb96/README.md?plain=1#L11)
+[First Principles Vocabulary](GLOSSARY.md#first-principles-vocabulary) · [rxjs-vocabulary](https://github.com/hansschenker/rxjs-vocabulary/blob/b32cb148a7f4f19d14043057c40de082d0714f66/README.md?plain=1#L11)
 
 **Do not memorize isolated operator names. Learn the strategies that give rise to the operators.**
 
@@ -523,3 +523,13 @@
 **Classify an operator by the decision it makes. Classify an event by what its receiver does with it.**
 
 [Semantic role](GLOSSARY.md#semantic-role) · [Discussion · rxjs-cf](https://github.com/hansschenker/rxjs-cf/blob/1bc5aaa9421250679914e4f4f09b9e6be81c36d8/docs/CF-20.md?plain=1#L242)
+
+## Knowledge for humans and LLMs
+
+**What serves the human as a knowledge overview serves the LLM as knowledge compression.**
+
+[First Principles Vocabulary](GLOSSARY.md#first-principles-vocabulary) · [Discussion · rxjs-vocabulary](https://github.com/hansschenker/rxjs-vocabulary/blob/b32cb148a7f4f19d14043057c40de082d0714f66/family-strategy-parameter/README.md?plain=1#L76)
+
+**Humans and LLMs can share the same knowledge representation while making different use of it.**
+
+[Human–LLM Collaborative Knowledge Engineering](GLOSSARY.md#human-llm-collaborative-knowledge-engineering) · [Discussion · rxjs-vocabulary](https://github.com/hansschenker/rxjs-vocabulary/blob/b32cb148a7f4f19d14043057c40de082d0714f66/family-strategy-parameter/README.md?plain=1#L78)

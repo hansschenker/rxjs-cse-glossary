@@ -634,7 +634,7 @@ Follow a term into the glossary or open the project at the revision used to comp
 
 ## rxjs-vocabulary
 
-46 entries · [Source snapshot](https://github.com/hansschenker/rxjs-vocabulary/tree/05635d1a614d25b221551a5b7bfedb207074eb96) · [Current project](https://github.com/hansschenker/rxjs-vocabulary)
+46 entries · [Source snapshot](https://github.com/hansschenker/rxjs-vocabulary/tree/b32cb148a7f4f19d14043057c40de082d0714f66) · [Current project](https://github.com/hansschenker/rxjs-vocabulary)
 
 [Behavioral modes (mode)](GLOSSARY.md#behavioral-modes-mode) · [Boundary (BND)](GLOSSARY.md#boundary-bnd) · [Buffering](GLOSSARY.md#buffering) · [Combination](GLOSSARY.md#combination) · [Comparators (cmp)](GLOSSARY.md#comparators-cmp) · [Concurrency (CON)](GLOSSARY.md#concurrency-con) · [Concurrency limits (max)](GLOSSARY.md#concurrency-limits-max) · [Connection and lifecycle (conn)](GLOSSARY.md#connection-and-lifecycle-conn)
 

@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [117 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [118 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -12,13 +12,13 @@
 
 **Reactive Extensions makes event sources first-class citizens, enabling event source composition.**
 
-[CF-14](https://github.com/hansschenker/rxjs-cf/blob/74a18fbc2edf865762158be54cf61dea926df86a/docs/CF-14.md) brings the two ideas together in a [pipeable operator](GLOSSARY.md#pipeable-operator). You can pass a predicate to `filter` and a stop source to `takeUntil`. Both choices become part of the description before you subscribe.
+[CF-14](https://github.com/hansschenker/rxjs-cf/blob/1bc5aaa9421250679914e4f4f09b9e6be81c36d8/docs/CF-14.md) brings the two ideas together in a [pipeable operator](GLOSSARY.md#pipeable-operator). You can pass a predicate to `filter` and a stop source to `takeUntil`. Both choices become part of the description before you subscribe.
 
 ## Find your way through the research
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **974 entries from 80 repositories** and **117 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **974 entries from 80 repositories** and **118 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -43,13 +43,13 @@ This glossary follows the work that led to the [RxJS Construction Engine](https:
 
 The distinction is visible while the user is still typing. A result from the previous search can arrive before the next query becomes eligible. If every keystroke must invalidate it immediately, the [supersession](GLOSSARY.md#supersession) rule changes. See the [Live Search example](https://github.com/hansschenker/rxjs-cse/blob/main/examples/live-search.md).
 
-What if the user confirms the query or closes the view during the quiet period? [Statements 73 and 74](ESSENTIAL-STATEMENTS.md#policies-as-explicit-decisions) connect that decision to the [CF-15 Live Search experiment](https://github.com/hansschenker/rxjs-cf/blob/74a18fbc2edf865762158be54cf61dea926df86a/docs/CF-15.md#5-policies-as-explicit-decisions).
+What if the user confirms the query or closes the view during the quiet period? [Statements 73 and 74](ESSENTIAL-STATEMENTS.md#policies-as-explicit-decisions) connect that decision to the [CF-15 Live Search experiment](https://github.com/hansschenker/rxjs-cf/blob/1bc5aaa9421250679914e4f4f09b9e6be81c36d8/docs/CF-15.md#5-policies-as-explicit-decisions).
 
 **Knowledge can be collected quickly. Understanding grows through reflection, experimentation and discovery.**
 
 ## Who initiates the next exchange?
 
-[CF-16](https://github.com/hansschenker/rxjs-cf/blob/74a18fbc2edf865762158be54cf61dea926df86a/docs/CF-16.md) follows an app that reacts to an external keystroke, requests the next match from its own index and pushes the result to a display. Three groups of Essential Statements follow that example.
+[CF-16](https://github.com/hansschenker/rxjs-cf/blob/1bc5aaa9421250679914e4f4f09b9e6be81c36d8/docs/CF-16.md) follows an app that reacts to an external keystroke, requests the next match from its own index and pushes the result to a display. Three groups of Essential Statements follow that example.
 
 - [77–83 · RxJS Observable as a communication protocol](ESSENTIAL-STATEMENTS.md#rxjs-observable-as-a-communication-protocol) ask who delivers the next value and who can stop the exchange.
 - [84–87 · Time, latency and concurrency](ESSENTIAL-STATEMENTS.md#time-latency-and-concurrency) explain how two requests can take the same time to respond yet overlap in only one workflow.
@@ -85,7 +85,7 @@ What if the user confirms the query or closes the view during the quiet period? 
 
 The baker ordered twelve rolls. By the time the story reaches the last listener, twelve unemployed trolls are looking for work. Which Whisperer tried to **correct** the story?
 
-[Essential Statements 99–110](ESSENTIAL-STATEMENTS.md#the-whispering-game) follow a [Whisperer](GLOSSARY.md#whispering-game) as both Receiver and Sender. In [the CF-16 experiment](https://github.com/hansschenker/rxjs-cf/blob/74a18fbc2edf865762158be54cf61dea926df86a/docs/CF-16.md#the-whispering-game), compare repeating a story word for word with quietly letting it go. What can the next listener tell from the silence?
+[Essential Statements 99–110](ESSENTIAL-STATEMENTS.md#the-whispering-game) follow a [Whisperer](GLOSSARY.md#whispering-game) as both Receiver and Sender. In [the CF-16 experiment](https://github.com/hansschenker/rxjs-cf/blob/1bc5aaa9421250679914e4f4f09b9e6be81c36d8/docs/CF-16.md#the-whispering-game), compare repeating a story word for word with quietly letting it go. What can the next listener tell from the silence?
 
 ## Three levels of uniformity in RxJS
 
@@ -93,23 +93,27 @@ The baker ordered twelve rolls. By the time the story reaches the last listener,
 
 ## Messages and Signals in Reactive Computation
 
-[Essential Statements 113–115](ESSENTIAL-STATEMENTS.md#messages-and-signals-in-reactive-computation) follow [one click through two receivers](https://github.com/hansschenker/rxjs-cf/blob/74a18fbc2edf865762158be54cf61dea926df86a/docs/CF-19.md#one-click-two-receivers). The technician reads a coordinate. The apple counter closes the batch. Which result changes if the clerk presses a little farther to the right? What if the clerk presses a little later?
+[Essential Statements 113–115](ESSENTIAL-STATEMENTS.md#messages-and-signals-in-reactive-computation) follow [one click through two receivers](https://github.com/hansschenker/rxjs-cf/blob/1bc5aaa9421250679914e4f4f09b9e6be81c36d8/docs/CF-19.md#one-click-two-receivers). The technician reads a coordinate. The apple counter closes the batch. Which result changes if the clerk presses a little farther to the right? What if the clerk presses a little later?
 
-In the [four runs at 25 ms](https://github.com/hansschenker/rxjs-cf/blob/74a18fbc2edf865762158be54cf61dea926df86a/docs/CF-19.md#four-actions-at-25-ms), the control sends `false`, completes or fails, or the display disconnects. Predict which run ends with 5 apples and which reaches 12.
+In the [four runs at 25 ms](https://github.com/hansschenker/rxjs-cf/blob/1bc5aaa9421250679914e4f4f09b9e6be81c36d8/docs/CF-19.md#four-actions-at-25-ms), the control sends `false`, completes or fails, or the display disconnects. Predict which run ends with 5 apples and which reaches 12.
 
 ## The Three Responsibilities of Reactive Communication
 
-[Essential Statement 116](ESSENTIAL-STATEMENTS.md#the-three-responsibilities-of-reactive-communication) connects Data Messages, Control Signals and Lifecycle Signals. In [two inspections with `concatMap`](https://github.com/hansschenker/rxjs-cf/blob/74a18fbc2edf865762158be54cf61dea926df86a/docs/CF-19.md#one-completion-two-responsibilities), A reports its count at 10 ms and completes at 20 ms. Which event lets B start? Compare the [13 control decisions](https://github.com/hansschenker/rxjs-cf/blob/74a18fbc2edf865762158be54cf61dea926df86a/docs/CF-19.md#what-can-act-as-a-control-signal) and the glossary entry for [completion action](GLOSSARY.md#completion-action).
+[Essential Statement 116](ESSENTIAL-STATEMENTS.md#the-three-responsibilities-of-reactive-communication) connects Data Messages, Control Signals and Lifecycle Signals. In [two inspections with `concatMap`](https://github.com/hansschenker/rxjs-cf/blob/1bc5aaa9421250679914e4f4f09b9e6be81c36d8/docs/CF-19.md#one-completion-two-responsibilities), A reports its count at 10 ms and completes at 20 ms. Which event lets B start? Compare the [13 control decisions](https://github.com/hansschenker/rxjs-cf/blob/1bc5aaa9421250679914e4f4f09b9e6be81c36d8/docs/CF-19.md#what-can-act-as-a-control-signal) and the glossary entry for [completion action](GLOSSARY.md#completion-action).
 
 ## Origins of Control Signals
 
-[Essential Statement 117](ESSENTIAL-STATEMENTS.md#origins-of-control-signals) connects [parameterization](GLOSSARY.md#parameterization) with the [six origins of Control Signals](https://github.com/hansschenker/rxjs-cf/blob/74a18fbc2edf865762158be54cf61dea926df86a/docs/CF-19.md#origins-of-control-signals). In the [quiet period experiment](https://github.com/hansschenker/rxjs-cf/blob/74a18fbc2edf865762158be54cf61dea926df86a/docs/CF-19.md#the-rule-and-the-event), readings arrive at 0 and 5 ms. Why does `debounceTime(7)` release the second reading at 12 ms?
+[Essential Statement 117](ESSENTIAL-STATEMENTS.md#origins-of-control-signals) connects [parameterization](GLOSSARY.md#parameterization) with the [six origins of Control Signals](https://github.com/hansschenker/rxjs-cf/blob/1bc5aaa9421250679914e4f4f09b9e6be81c36d8/docs/CF-19.md#origins-of-control-signals). In the [quiet period experiment](https://github.com/hansschenker/rxjs-cf/blob/1bc5aaa9421250679914e4f4f09b9e6be81c36d8/docs/CF-19.md#the-rule-and-the-event), readings arrive at 0 and 5 ms. Why does `debounceTime(7)` release the second reading at 12 ms?
+
+## RxJS Operator Responsibilities
+
+[Essential Statement 118](ESSENTIAL-STATEMENTS.md#rxjs-operator-responsibilities) connects an operator’s [semantic role](GLOSSARY.md#semantic-role) to the [eight questions in CF-20](https://github.com/hansschenker/rxjs-cf/blob/1bc5aaa9421250679914e4f4f09b9e6be81c36d8/docs/CF-20.md#eight-questions-for-choosing-an-operator). Two counters each add 2 and 3. Both displays close at 25 ms. Why does only one show 5? [Move `takeUntil` across `reduce`](https://github.com/hansschenker/rxjs-cf/blob/1bc5aaa9421250679914e4f4f09b9e6be81c36d8/docs/CF-20.md#which-receiver-gets-completion) and follow the completion signal to its receiver.
 
 ## How to read the sources
 
-The glossary includes our own vocabulary, proposed teaching names and established concepts that help explain the projects. A source link points to a document or passage at the revision reviewed. It establishes usage or context. Historical priority across repositories and conversations remains open. The [CF-01 to CF-19 synthesis](https://github.com/hansschenker/rxjs-cf/blob/74a18fbc2edf865762158be54cf61dea926df86a/docs/CF-01-19-INSIGHTS.md) connects the chapters. [CF-07](https://github.com/hansschenker/rxjs-cf/blob/74a18fbc2edf865762158be54cf61dea926df86a/docs/CF-07.md) covers subscription lifetimes.
+The glossary includes our own vocabulary, proposed teaching names and established concepts that help explain the projects. A source link points to a document or passage at the revision reviewed. It establishes usage or context. Historical priority across repositories and conversations remains open. The [CF-01 to CF-20 synthesis](https://github.com/hansschenker/rxjs-cf/blob/1bc5aaa9421250679914e4f4f09b9e6be81c36d8/docs/CF-01-20-INSIGHTS.md) connects the chapters. [CF-07](https://github.com/hansschenker/rxjs-cf/blob/1bc5aaa9421250679914e4f4f09b9e6be81c36d8/docs/CF-07.md) covers subscription lifetimes.
 
-Twenty-eight statements marked *Discussion* preserve the wording of our conversations. The other 89 come from the linked texts. The [proposed operator names](TOPICS.md#proposed-operator-names) help with discovery. For example, `gateLatestAfterSilence` is a discussion label for `debounceTime`. The [operator index](OPERATORS.md) identifies the actual exports.
+Twenty-nine statements marked *Discussion* preserve the wording of our conversations. The other 89 come from the linked texts. The [proposed operator names](TOPICS.md#proposed-operator-names) help with discovery. For example, `gateLatestAfterSilence` is a discussion label for `debounceTime`. The [operator index](OPERATORS.md) identifies the actual exports.
 
 ## Maintaining the glossary
 

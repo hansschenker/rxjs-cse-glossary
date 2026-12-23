@@ -116,3 +116,4 @@ Messages and Signals in Reactive Computation	An Observable can transport both Me
 Messages and Signals in Reactive Computation	Reactive Programming is the functional composition of information processing and communication coordination over time.	reactive-computation-model	Discussion	rxjs-cf	docs/CF-19.md#L267
 The Three Responsibilities of Reactive Communication	Data Messages convey information. Control Signals coordinate computation. Lifecycle Signals govern participation in computation.	observable-communication-protocol	Discussion	rxjs-cf	docs/CF-19.md#L269
 Origins of Control Signals	A parameter specifies a rule. An event activates it.	parameterization	Discussion	rxjs-cf	docs/CF-19.md#L271
+RxJS Operator Responsibilities	Classify an operator by the decision it makes. Classify an event by what its receiver does with it.	semantic-role	Discussion	rxjs-cf	docs/CF-20.md#L242

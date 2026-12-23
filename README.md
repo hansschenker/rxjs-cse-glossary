@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [121 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [122 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **974 entries from 80 repositories** and **121 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **974 entries from 80 repositories** and **122 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -117,11 +117,15 @@ In the [four runs at 25 ms](https://github.com/hansschenker/rxjs-cf/blob/1bc5aaa
 
 [Essential Statement 121](ESSENTIAL-STATEMENTS.md#changing-perspective-without-losing-context) connects [intention-driven navigation](GLOSSARY.md#intention-driven-navigation) with the [Family → Strategy → Parameter table](https://github.com/hansschenker/rxjs-vocabulary/blob/b32cb148a7f4f19d14043057c40de082d0714f66/family-strategy-parameter/README.md#one-table-two-uses). Expand `BND.Signal`, then filter by `sig$` to find other strategies that use a control signal. The family names stay visible. What does the same signal close in `BND.Signal` and in `LIF.Terminate`?
 
+## Understanding parameters through observation
+
+[Essential Statement 122](ESSENTIAL-STATEMENTS.md#understanding-parameters-through-observation) illustrates [parameterization](GLOSSARY.md#parameterization) with one small change. Send the values 1 through 6 and then complete. Keep the batch size at five and change the start interval from five to two. How many batches contain the value 5 with `bufferCount(5, 5)` and with `bufferCount(5, 2)`? [Check your prediction in the vocabulary guide](https://github.com/hansschenker/rxjs-vocabulary/blob/b32cb148a7f4f19d14043057c40de082d0714f66/family-strategy-parameter/README.md#for-humans-an-overview).
+
 ## How to read the sources
 
 The glossary includes our own vocabulary, proposed teaching names and established concepts that help explain the projects. A source link points to a document or passage at the revision reviewed. It establishes usage or context. Historical priority across repositories and conversations remains open. The [CF-01 to CF-20 synthesis](https://github.com/hansschenker/rxjs-cf/blob/1bc5aaa9421250679914e4f4f09b9e6be81c36d8/docs/CF-01-20-INSIGHTS.md) connects the chapters. [CF-07](https://github.com/hansschenker/rxjs-cf/blob/1bc5aaa9421250679914e4f4f09b9e6be81c36d8/docs/CF-07.md) covers subscription lifetimes.
 
-Thirty-two statements marked *Discussion* preserve the wording of our conversations. The other 89 come from the linked texts. The [proposed operator names](TOPICS.md#proposed-operator-names) help with discovery. For example, `gateLatestAfterSilence` is a discussion label for `debounceTime`. The [operator index](OPERATORS.md) identifies the actual exports.
+Thirty-three statements marked *Discussion* preserve the wording of our conversations. The other 89 come from the linked texts. The [proposed operator names](TOPICS.md#proposed-operator-names) help with discovery. For example, `gateLatestAfterSilence` is a discussion label for `debounceTime`. The [operator index](OPERATORS.md) identifies the actual exports.
 
 ## Maintaining the glossary
 

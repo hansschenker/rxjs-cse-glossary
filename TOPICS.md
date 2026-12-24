@@ -122,13 +122,13 @@ Choose the part of the work you are exploring. Each link opens the corresponding
 
 ## Functional Reactive Programming
 
-21 entries
+22 entries
 
 [Behavior (FRP)](GLOSSARY.md#behavior-frp) · [BIND (FRP)](GLOSSARY.md#bind-frp) · [CHANGES (FRP)](GLOSSARY.md#changes-frp) · [COLLECT (FRP)](GLOSSARY.md#collect-frp) · [CONSTANT (FRP)](GLOSSARY.md#constant-frp) · [DELAY (FRP)](GLOSSARY.md#delay-frp) · [Event (FRP)](GLOSSARY.md#event-frp) · [FILTER (FRP)](GLOSSARY.md#filter-frp)
 
-[FILTER-REPEATS (FRP)](GLOSSARY.md#filter-repeats-frp) · [Functional Reactive Programming](GLOSSARY.md#functional-reactive-programming) · [HOLD (FRP)](GLOSSARY.md#hold-frp) · [LIFT (FRP)](GLOSSARY.md#lift-frp) · [MAP (FRP)](GLOSSARY.md#map-frp) · [MERGE (FRP)](GLOSSARY.md#merge-frp) · [NOT (FRP)](GLOSSARY.md#not-frp) · [SEND (FRP)](GLOSSARY.md#send-frp)
+[FILTER-REPEATS (FRP)](GLOSSARY.md#filter-repeats-frp) · [Functional Reactive Programming](GLOSSARY.md#functional-reactive-programming) · [HOLD (FRP)](GLOSSARY.md#hold-frp) · [INTEGRAL (FRP)](GLOSSARY.md#integral-frp) · [LIFT (FRP)](GLOSSARY.md#lift-frp) · [MAP (FRP)](GLOSSARY.md#map-frp) · [MERGE (FRP)](GLOSSARY.md#merge-frp) · [NOT (FRP)](GLOSSARY.md#not-frp)
 
-[SEND ONCE (FRP)](GLOSSARY.md#send-once-frp) · [SKIP-FIRST (FRP)](GLOSSARY.md#skip-first-frp) · [SNAPSHOT (FRP)](GLOSSARY.md#snapshot-frp) · [SWITCH (FRP)](GLOSSARY.md#switch-frp) · [WHEN (FRP)](GLOSSARY.md#when-frp)
+[SEND (FRP)](GLOSSARY.md#send-frp) · [SEND ONCE (FRP)](GLOSSARY.md#send-once-frp) · [SKIP-FIRST (FRP)](GLOSSARY.md#skip-first-frp) · [SNAPSHOT (FRP)](GLOSSARY.md#snapshot-frp) · [SWITCH (FRP)](GLOSSARY.md#switch-frp) · [WHEN (FRP)](GLOSSARY.md#when-frp)
 
 ## Intention and interpretation
 

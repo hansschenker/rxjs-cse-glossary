@@ -137,6 +137,7 @@ Some labels have more than one meaning. Follow the linked term for its definitio
 | OSD | [Operator Signature Diagram (OSD)](GLOSSARY.md#operator-signature-diagram-osd) |
 | OST | [Operator Semantic Template (OST)](GLOSSARY.md#operator-semantic-template-ost) |
 | PBE | [Programming by Example (PBE)](GLOSSARY.md#programming-by-example-pbe) |
+| PBT | [Property-based testing](GLOSSARY.md#property-based-testing) |
 | PFX | [Parallel Extensions](GLOSSARY.md#parallel-extensions) |
 | PRO | [Protocol (PRO)](GLOSSARY.md#protocol-pro) |
 | PRO.Decode | [PRO.Decode — Decode signals](GLOSSARY.md#pro-decode-decode-signals) |

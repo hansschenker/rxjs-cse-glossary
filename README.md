@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [137 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [139 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **977 entries from 80 repositories** and **137 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **977 entries from 80 repositories** and **139 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -188,3 +188,7 @@ The [glossary workflow](.github/workflows/docs.yml) checks changes to this repos
 ## Related repositories
 
 [RxJS Knowledge Web](https://github.com/hansschenker/rxjs-knowledge-web) is the central repository index. [RxJS CSE Plan](https://github.com/hansschenker/rxjs-cse-plan) records the architecture decisions and milestones.
+
+## Fallback operator family
+
+[Essential Statements 138–139](ESSENTIAL-STATEMENTS.md#fallback-operator-family) connect explicit fallback policies with operator family design. Compare the four policies and all three notification kinds in the [Fallback operator family](https://github.com/hansschenker/rxjs-operator-toolbox/blob/cfc8fbdf5ccad35aa717185b98cbf3151e4ce71f/fallback/README.md).

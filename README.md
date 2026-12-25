@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [156 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [160 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **977 entries from 80 repositories** and **156 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **977 entries from 80 repositories** and **160 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -208,3 +208,7 @@ The [glossary workflow](.github/workflows/docs.yml) checks changes to this repos
 ## Responsibility areas
 
 [Essential Statement 156](ESSENTIAL-STATEMENTS.md#responsibility-areas) turns [operator discovery](GLOSSARY.md#intention-driven-navigation) into five questions. A packing station needs overlapping Batches of readings. Start with Segmentation, choose the Buffer [family](GLOSSARY.md#family) and select the Count [policy](GLOSSARY.md#policy). In `bufferD('count', 5, 2)`, which number limits the size and which one determines where Batches start? Every Batch holds at most five readings, and a new one starts every two readings. [See what happens when someone presses Stop in RD-07](https://github.com/hansschenker/rxjs-operator-redesign/blob/21613cda918739ede434607e87ac693b02756690/research/RD-07-RESPONSIBILITY-AREAS.md#what-does-stop-mean).
+
+## Operator composition
+
+In Snake, which turn can affect the next tick? In dynamic server-side pagination, can a late response for page 7 replace the first page of new filter results? [Essential Statements 157–160](ESSENTIAL-STATEMENTS.md#operator-composition) connect both questions to the order of operators. [Compare the workflows in RD-08](https://github.com/hansschenker/rxjs-operator-redesign/blob/24e6efe3065e297fd402531843c2773d50e80f63/research/RD-08-OPERATOR-COMPOSITION.md), then revisit [What moves and what stays the same](ESSENTIAL-STATEMENTS.md#what-moves-and-what-stays-the-same).

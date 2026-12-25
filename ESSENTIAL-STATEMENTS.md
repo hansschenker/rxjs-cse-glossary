@@ -2,9 +2,9 @@
 
 [Home](README.md) · [A–Z](GLOSSARY.md) · [Short forms](SHORT-FORMS.md) · [Topics](TOPICS.md) · [Operators](OPERATORS.md) · [Statements](ESSENTIAL-STATEMENTS.md) · [Repositories](SOURCES.md)
 
-156 statements for revisiting the ideas behind the glossary. Each statement links to a glossary term and further reading. Entries marked “Discussion” preserve the wording of our conversations. The others come from the linked project texts, with formatting normalized.
+160 statements for revisiting the ideas behind the glossary. Each statement links to a glossary term and further reading. Entries marked “Discussion” preserve the wording of our conversations. The others come from the linked project texts, with formatting normalized.
 
-[Functions and event sources](#functions-and-event-sources) · [What moves and what stays the same](#what-moves-and-what-stays-the-same) · [Structure and behavior](#structure-and-behavior) · [Time, state and lifetime](#time-state-and-lifetime) · [From intention to construction](#from-intention-to-construction) · [What counts as evidence](#what-counts-as-evidence) · [What minimal compositions reveal](#what-minimal-compositions-reveal) · [Putting the pieces together](#putting-the-pieces-together) · [Policies as explicit decisions](#policies-as-explicit-decisions) · [Pipelines and workflows](#pipelines-and-workflows) · [Abstraction and composition](#abstraction-and-composition) · [RxJS Observable as a communication protocol](#rxjs-observable-as-a-communication-protocol) · [Time, latency and concurrency](#time-latency-and-concurrency) · [Communication and composition](#communication-and-composition) · [Teaching an operator](#teaching-an-operator) · [The LINQ heritage of RxJS](#the-linq-heritage-of-rxjs) · [Messaging in the Large and in the Small](#messaging-in-the-large-and-in-the-small) · [The Whispering Game](#the-whispering-game) · [Three levels of uniformity in RxJS](#three-levels-of-uniformity-in-rxjs) · [Messages and Signals in Reactive Computation](#messages-and-signals-in-reactive-computation) · [The Three Responsibilities of Reactive Communication](#the-three-responsibilities-of-reactive-communication) · [Origins of Control Signals](#origins-of-control-signals) · [RxJS Operator Responsibilities](#rxjs-operator-responsibilities) · [Knowledge for humans and LLMs](#knowledge-for-humans-and-llms) · [Changing perspective without losing context](#changing-perspective-without-losing-context) · [Understanding parameters through observation](#understanding-parameters-through-observation) · [Functional Reactive Programming](#functional-reactive-programming) · [Snapshot and hold](#snapshot-and-hold) · [Hold and integral](#hold-and-integral) · [Reactive values and transformations](#reactive-values-and-transformations) · [Order and structure](#order-and-structure) · [Continuous time, Behaviors and Event Streams](#continuous-time-behaviors-and-event-streams) · [Property-based testing and invariants](#property-based-testing-and-invariants) · [Learning from first principles](#learning-from-first-principles) · [Fallback operator family](#fallback-operator-family) · [Operator consolidation](#operator-consolidation) · [Behavioral extension](#behavioral-extension) · [Stable Core, Open Behavior](#stable-core-open-behavior) · [Clean abstraction](#clean-abstraction) · [Discovery, design and verification](#discovery-design-and-verification) · [Family, strategy, parameter and invariants](#family-strategy-parameter-and-invariants) · [Policy types](#policy-types) · [Responsibility areas](#responsibility-areas)
+[Functions and event sources](#functions-and-event-sources) · [What moves and what stays the same](#what-moves-and-what-stays-the-same) · [Structure and behavior](#structure-and-behavior) · [Time, state and lifetime](#time-state-and-lifetime) · [From intention to construction](#from-intention-to-construction) · [What counts as evidence](#what-counts-as-evidence) · [What minimal compositions reveal](#what-minimal-compositions-reveal) · [Putting the pieces together](#putting-the-pieces-together) · [Policies as explicit decisions](#policies-as-explicit-decisions) · [Pipelines and workflows](#pipelines-and-workflows) · [Abstraction and composition](#abstraction-and-composition) · [RxJS Observable as a communication protocol](#rxjs-observable-as-a-communication-protocol) · [Time, latency and concurrency](#time-latency-and-concurrency) · [Communication and composition](#communication-and-composition) · [Teaching an operator](#teaching-an-operator) · [The LINQ heritage of RxJS](#the-linq-heritage-of-rxjs) · [Messaging in the Large and in the Small](#messaging-in-the-large-and-in-the-small) · [The Whispering Game](#the-whispering-game) · [Three levels of uniformity in RxJS](#three-levels-of-uniformity-in-rxjs) · [Messages and Signals in Reactive Computation](#messages-and-signals-in-reactive-computation) · [The Three Responsibilities of Reactive Communication](#the-three-responsibilities-of-reactive-communication) · [Origins of Control Signals](#origins-of-control-signals) · [RxJS Operator Responsibilities](#rxjs-operator-responsibilities) · [Knowledge for humans and LLMs](#knowledge-for-humans-and-llms) · [Changing perspective without losing context](#changing-perspective-without-losing-context) · [Understanding parameters through observation](#understanding-parameters-through-observation) · [Functional Reactive Programming](#functional-reactive-programming) · [Snapshot and hold](#snapshot-and-hold) · [Hold and integral](#hold-and-integral) · [Reactive values and transformations](#reactive-values-and-transformations) · [Order and structure](#order-and-structure) · [Continuous time, Behaviors and Event Streams](#continuous-time-behaviors-and-event-streams) · [Property-based testing and invariants](#property-based-testing-and-invariants) · [Learning from first principles](#learning-from-first-principles) · [Fallback operator family](#fallback-operator-family) · [Operator consolidation](#operator-consolidation) · [Behavioral extension](#behavioral-extension) · [Stable Core, Open Behavior](#stable-core-open-behavior) · [Clean abstraction](#clean-abstraction) · [Discovery, design and verification](#discovery-design-and-verification) · [Family, strategy, parameter and invariants](#family-strategy-parameter-and-invariants) · [Policy types](#policy-types) · [Responsibility areas](#responsibility-areas) · [Operator composition](#operator-composition)
 
 ## Functions and event sources
 
@@ -636,82 +636,100 @@
 
 **A new behavioral variation does not necessarily require a new abstraction. It may require only a new parameterization.**
 
-[Parameterization](GLOSSARY.md#parameterization) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/21613cda918739ede434607e87ac693b02756690/docs/DESIGN-PHILOSOPHY.md#operator-consolidation)
+[Parameterization](GLOSSARY.md#parameterization) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/24e6efe3065e297fd402531843c2773d50e80f63/docs/DESIGN-PHILOSOPHY.md#operator-consolidation)
 
 **Reducing the vocabulary of a system does not require reducing its expressive power.**
 
-[Abstraction](GLOSSARY.md#abstraction) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/21613cda918739ede434607e87ac693b02756690/docs/DESIGN-PHILOSOPHY.md#operator-consolidation)
+[Abstraction](GLOSSARY.md#abstraction) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/24e6efe3065e297fd402531843c2773d50e80f63/docs/DESIGN-PHILOSOPHY.md#operator-consolidation)
 
 ## Behavioral extension
 
 **An operator family should define the boundaries of a behavior, not the limits of its possible variations.**
 
-[Operator Family Diagram (OFD)](GLOSSARY.md#operator-family-diagram-ofd) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/21613cda918739ede434607e87ac693b02756690/docs/DESIGN-PHILOSOPHY.md#behavioral-extension)
+[Operator Family Diagram (OFD)](GLOSSARY.md#operator-family-diagram-ofd) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/24e6efe3065e297fd402531843c2773d50e80f63/docs/DESIGN-PHILOSOPHY.md#behavioral-extension)
 
 **A well-designed behavioral abstraction allows users to extend its capabilities without extending its vocabulary.**
 
-[Abstraction](GLOSSARY.md#abstraction) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/21613cda918739ede434607e87ac693b02756690/docs/DESIGN-PHILOSOPHY.md#behavioral-extension)
+[Abstraction](GLOSSARY.md#abstraction) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/24e6efe3065e297fd402531843c2773d50e80f63/docs/DESIGN-PHILOSOPHY.md#behavioral-extension)
 
 **Parameterization turns a predefined behavior into a reusable abstraction; extensibility turns it into a platform for new behaviors.**
 
-[Parameterization](GLOSSARY.md#parameterization) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/21613cda918739ede434607e87ac693b02756690/docs/DESIGN-PHILOSOPHY.md#behavioral-extension)
+[Parameterization](GLOSSARY.md#parameterization) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/24e6efe3065e297fd402531843c2773d50e80f63/docs/DESIGN-PHILOSOPHY.md#behavioral-extension)
 
 ## Stable Core, Open Behavior
 
 **The number of core operators remains constant, while the number of supported behaviors remains extensible.**
 
-[Behavior equation](GLOSSARY.md#behavior-equation) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/21613cda918739ede434607e87ac693b02756690/docs/DESIGN-PHILOSOPHY.md#stable-core-open-behavior)
+[Behavior equation](GLOSSARY.md#behavior-equation) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/24e6efe3065e297fd402531843c2773d50e80f63/docs/DESIGN-PHILOSOPHY.md#stable-core-open-behavior)
 
 **The core defines what is fundamental. Extensions define what is possible.**
 
-[Abstraction](GLOSSARY.md#abstraction) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/21613cda918739ede434607e87ac693b02756690/docs/DESIGN-PHILOSOPHY.md#stable-core-open-behavior)
+[Abstraction](GLOSSARY.md#abstraction) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/24e6efe3065e297fd402531843c2773d50e80f63/docs/DESIGN-PHILOSOPHY.md#stable-core-open-behavior)
 
 **A mature abstraction grows in capabilities without growing in vocabulary.**
 
-[Abstraction](GLOSSARY.md#abstraction) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/21613cda918739ede434607e87ac693b02756690/docs/DESIGN-PHILOSOPHY.md#stable-core-open-behavior)
+[Abstraction](GLOSSARY.md#abstraction) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/24e6efe3065e297fd402531843c2773d50e80f63/docs/DESIGN-PHILOSOPHY.md#stable-core-open-behavior)
 
 **Keep the algebra stable and the behavioral space open.**
 
-[Policy Algebra](GLOSSARY.md#policy-algebra) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/21613cda918739ede434607e87ac693b02756690/docs/DESIGN-PHILOSOPHY.md#stable-core-open-behavior)
+[Policy Algebra](GLOSSARY.md#policy-algebra) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/24e6efe3065e297fd402531843c2773d50e80f63/docs/DESIGN-PHILOSOPHY.md#stable-core-open-behavior)
 
 ## Clean abstraction
 
 **Clean Code reduces the complexity of an implementation. Clean Abstraction reduces the complexity of using that implementation.**
 
-[Abstraction](GLOSSARY.md#abstraction) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/21613cda918739ede434607e87ac693b02756690/docs/DESIGN-PHILOSOPHY.md#clean-abstraction)
+[Abstraction](GLOSSARY.md#abstraction) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/24e6efe3065e297fd402531843c2773d50e80f63/docs/DESIGN-PHILOSOPHY.md#clean-abstraction)
 
 **The Open–Closed Principle applied to a reactive operator algebra means keeping its fundamental operations stable while allowing their behaviors to evolve.**
 
-[Policy Algebra](GLOSSARY.md#policy-algebra) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/21613cda918739ede434607e87ac693b02756690/docs/DESIGN-PHILOSOPHY.md#clean-abstraction)
+[Policy Algebra](GLOSSARY.md#policy-algebra) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/24e6efe3065e297fd402531843c2773d50e80f63/docs/DESIGN-PHILOSOPHY.md#clean-abstraction)
 
 ## Discovery, design and verification
 
 **An abstraction is discovered by recognizing what remains invariant when everything else varies.**
 
-[Invariant](GLOSSARY.md#invariant) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/21613cda918739ede434607e87ac693b02756690/docs/DESIGN-PHILOSOPHY.md#discovery-design-and-verification)
+[Invariant](GLOSSARY.md#invariant) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/24e6efe3065e297fd402531843c2773d50e80f63/docs/DESIGN-PHILOSOPHY.md#discovery-design-and-verification)
 
 **Do not decide in advance how many abstractions a system needs. Discover them through the analysis of its behaviors.**
 
-[First Principles Thinking](GLOSSARY.md#first-principles-thinking) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/21613cda918739ede434607e87ac693b02756690/docs/DESIGN-PHILOSOPHY.md#discovery-design-and-verification)
+[First Principles Thinking](GLOSSARY.md#first-principles-thinking) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/24e6efe3065e297fd402531843c2773d50e80f63/docs/DESIGN-PHILOSOPHY.md#discovery-design-and-verification)
 
 **The structure is discovered. Its representation is designed. Its correctness is verified.**
 
-[Intuition → Specification → Verification](GLOSSARY.md#intuition-specification-verification) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/21613cda918739ede434607e87ac693b02756690/docs/DESIGN-PHILOSOPHY.md#discovery-design-and-verification)
+[Intuition → Specification → Verification](GLOSSARY.md#intuition-specification-verification) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/24e6efe3065e297fd402531843c2773d50e80f63/docs/DESIGN-PHILOSOPHY.md#discovery-design-and-verification)
 
 ## Family, strategy, parameter and invariants
 
 **A family names the decision. A strategy says how to make it. A parameter supplies the rule or limit. An invariant tells us what must remain true when the inputs change.**
 
-[Invariant](GLOSSARY.md#invariant) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/21613cda918739ede434607e87ac693b02756690/research/RD-06-FAMILY-STRATEGY-PARAMETER-AND-INVARIANTS.md#essential-statement)
+[Invariant](GLOSSARY.md#invariant) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/24e6efe3065e297fd402531843c2773d50e80f63/research/RD-06-FAMILY-STRATEGY-PARAMETER-AND-INVARIANTS.md#essential-statement)
 
 ## Policy types
 
 **A Policy Type makes the behavioral choices of an operator visible before we read its implementation.**
 
-[Policy](GLOSSARY.md#policy) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/21613cda918739ede434607e87ac693b02756690/research/RD-06-FAMILY-STRATEGY-PARAMETER-AND-INVARIANTS.md#read-the-policy-type-as-a-question)
+[Policy](GLOSSARY.md#policy) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/24e6efe3065e297fd402531843c2773d50e80f63/research/RD-06-FAMILY-STRATEGY-PARAMETER-AND-INVARIANTS.md#read-the-policy-type-as-a-question)
 
 ## Responsibility areas
 
 **A Responsibility Area tells us where to look. A Family tells us what to do. A Policy tells us how to do it. A Parameter tells us under which conditions. An Invariant tells us what must always hold.**
 
-[Intention-driven navigation](GLOSSARY.md#intention-driven-navigation) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/21613cda918739ede434607e87ac693b02756690/research/RD-07-RESPONSIBILITY-AREAS.md#essential-statement)
+[Intention-driven navigation](GLOSSARY.md#intention-driven-navigation) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/24e6efe3065e297fd402531843c2773d50e80f63/research/RD-07-RESPONSIBILITY-AREAS.md#essential-statement)
+
+## Operator composition
+
+**An operator defines local behavior. Its position in a workflow determines which events it can observe and which behavior it can influence.**
+
+[Pipeline](GLOSSARY.md#pipeline) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/24e6efe3065e297fd402531843c2773d50e80f63/research/RD-08-OPERATOR-COMPOSITION.md#essential-statements)
+
+**Understanding the components of a system is the beginning. Understanding their relationships is what allows us to predict the behavior of the system.**
+
+[Topology](GLOSSARY.md#topology) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/24e6efe3065e297fd402531843c2773d50e80f63/research/RD-08-OPERATOR-COMPOSITION.md#essential-statements)
+
+**A reactive workflow is the composition of individual operator responsibilities to fulfill a common intention.**
+
+[Reactive workflow composition](GLOSSARY.md#reactive-workflow-composition) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/24e6efe3065e297fd402531843c2773d50e80f63/research/RD-08-OPERATOR-COMPOSITION.md#essential-statements)
+
+**Different application domains expose different reactive problems, but the underlying reactive computation model remains the same.**
+
+[Reactive Computation Model](GLOSSARY.md#reactive-computation-model) · [Discussion · rxjs-operator-redesign](https://github.com/hansschenker/rxjs-operator-redesign/blob/24e6efe3065e297fd402531843c2773d50e80f63/research/RD-08-OPERATOR-COMPOSITION.md#essential-statements)

@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [172 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [175 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **977 entries from 80 repositories** and **172 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **977 entries from 80 repositories** and **175 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -157,7 +157,7 @@ In the [four runs at 25 ms](https://github.com/hansschenker/rxjs-cf/blob/4795b13
 
 The glossary includes our own vocabulary, proposed teaching names and established concepts that help explain the projects. A source link points to a document or passage at the revision reviewed. It establishes usage or context. Historical priority across repositories and conversations remains open. The [CF-01 to CF-21 synthesis](https://github.com/hansschenker/rxjs-cf/blob/4795b1346152e3deb49566bbb2aad4324fa59181/docs/CF-01-21-INSIGHTS.md) connects the chapters. [CF-07](https://github.com/hansschenker/rxjs-cf/blob/4795b1346152e3deb49566bbb2aad4324fa59181/docs/CF-07.md) covers subscription lifetimes.
 
-66 statements marked *Discussion* preserve the wording of our conversations. The other 89 come from the linked texts. The [proposed operator names](TOPICS.md#proposed-operator-names) help with discovery. For example, `gateLatestAfterSilence` is a discussion label for `debounceTime`. The [operator index](OPERATORS.md) identifies the actual exports.
+86 statements marked *Discussion* preserve the wording of our conversations. The other 89 come from the linked texts. The [proposed operator names](TOPICS.md#proposed-operator-names) help with discovery. For example, `gateLatestAfterSilence` is a discussion label for `debounceTime`. The [operator index](OPERATORS.md) identifies the actual exports.
 
 ## Maintaining the glossary
 
@@ -232,3 +232,7 @@ In Snake, which turn can affect the next tick? In dynamic server-side pagination
 ## Computational movement and topology
 
 [Essential Statement 172](ESSENTIAL-STATEMENTS.md#computational-movement-and-topology) brings the [two-level teaching model](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/6991f16191988ca409c34f686b61d63f1409ab2d/chapters/04-first-principles.md#a-two-level-teaching-model) into the station finder. The list and the badge agree on five matches. Did they make [three requests or six](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/6991f16191988ca409c34f686b61d63f1409ab2d/chapters/04-first-principles.md#three-requests-or-six)? Follow the page links, then count the connections.
+
+## What the RxJS examples teach
+
+[Essential Statements 173–175](ESSENTIAL-STATEMENTS.md#what-the-rxjs-examples-teach) follow one question through [25 RxJS examples](https://github.com/hansschenker/rxjs-examples/blob/7f03671b43c2fe8985481342d33f9c407060ee6d/README.md#sample-index). Which events reach the next operator? In [Autocomplete](https://github.com/hansschenker/rxjs-examples/blob/7f03671b43c2fe8985481342d33f9c407060ee6d/README.md#which-edit-cancels-a-search), clearing the input can cancel a lookup only if the empty query reaches the switching decision. In [the four-policy experiment](https://github.com/hansschenker/rxjs-examples/blob/7f03671b43c2fe8985481342d33f9c407060ee6d/README.md#three-levels-of-reactive-learning), the same two requests produce four different outcomes. Compare the branch lifetimes, then try the same reasoning with pointer gestures and stock alerts.

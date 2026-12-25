@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [155 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [156 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **977 entries from 80 repositories** and **155 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **977 entries from 80 repositories** and **156 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -204,3 +204,7 @@ The [glossary workflow](.github/workflows/docs.yml) checks changes to this repos
 ## Policy types
 
 [Essential Statement 155](ESSENTIAL-STATEMENTS.md#policy-types) invites you to [read the policy type as a question](https://github.com/hansschenker/rxjs-operator-redesign/blob/6d5845a9e0ec333bc825e4e88365681e7b9ad7dd/research/RD-06-FAMILY-STRATEGY-PARAMETER-AND-INVARIANTS.md#read-the-policy-type-as-a-question). In `TakePolicy<T>`, a number sets a limit, a predicate tests each arrival and a signal lets another source decide when to stop. Which [policy](GLOSSARY.md#policy) can end the sequence when a stop button is pressed between arrivals?
+
+## Responsibility areas
+
+[Essential Statement 156](ESSENTIAL-STATEMENTS.md#responsibility-areas) turns [operator discovery](GLOSSARY.md#intention-driven-navigation) into five questions. A packing station needs overlapping Batches of readings. Start with Segmentation, choose the Buffer [family](GLOSSARY.md#family) and select the Count [policy](GLOSSARY.md#policy). In `bufferD('count', 5, 2)`, which number limits the size and which one determines where Batches start? Every Batch holds at most five readings, and a new one starts every two readings. [See what happens when someone presses Stop in RD-07](https://github.com/hansschenker/rxjs-operator-redesign/blob/21613cda918739ede434607e87ac693b02756690/research/RD-07-RESPONSIBILITY-AREAS.md#what-does-stop-mean).

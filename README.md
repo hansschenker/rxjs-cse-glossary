@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [160 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [161 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **977 entries from 80 repositories** and **160 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **977 entries from 80 repositories** and **161 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -212,3 +212,7 @@ The [glossary workflow](.github/workflows/docs.yml) checks changes to this repos
 ## Operator composition
 
 In Snake, which turn can affect the next tick? In dynamic server-side pagination, can a late response for page 7 replace the first page of new filter results? [Essential Statements 157–160](ESSENTIAL-STATEMENTS.md#operator-composition) connect both questions to the order of operators. [Compare the workflows in RD-08](https://github.com/hansschenker/rxjs-operator-redesign/blob/24e6efe3065e297fd402531843c2773d50e80f63/research/RD-08-OPERATOR-COMPOSITION.md), then revisit [What moves and what stays the same](ESSENTIAL-STATEMENTS.md#what-moves-and-what-stays-the-same).
+
+## Reactive Computation
+
+[Essential Statement 161](ESSENTIAL-STATEMENTS.md#reactive-computation) connects [Reactive computation](GLOSSARY.md#reactive-computation) with [the LINQ and Rx.NET heritage](https://github.com/hansschenker/rxjs-cf/blob/292af76bf08e21471bc0eb8f1a150fe3e466f84e/docs/CF-23.md#the-linq-and-rxnet-heritage). You type `Rx` and delete the `x` after 100 ms. Can a search for `Rx` still start at 300 ms? [Move the filter across the timer in CF-23](https://github.com/hansschenker/rxjs-cf/blob/292af76bf08e21471bc0eb8f1a150fe3e466f84e/docs/CF-23.md#which-edits-count-as-activity) and predict which edits each timer sees.

@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [154 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [155 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **977 entries from 80 repositories** and **154 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **977 entries from 80 repositories** and **155 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -157,7 +157,7 @@ In the [four runs at 25 ms](https://github.com/hansschenker/rxjs-cf/blob/4795b13
 
 The glossary includes our own vocabulary, proposed teaching names and established concepts that help explain the projects. A source link points to a document or passage at the revision reviewed. It establishes usage or context. Historical priority across repositories and conversations remains open. The [CF-01 to CF-21 synthesis](https://github.com/hansschenker/rxjs-cf/blob/4795b1346152e3deb49566bbb2aad4324fa59181/docs/CF-01-21-INSIGHTS.md) connects the chapters. [CF-07](https://github.com/hansschenker/rxjs-cf/blob/4795b1346152e3deb49566bbb2aad4324fa59181/docs/CF-07.md) covers subscription lifetimes.
 
-65 statements marked *Discussion* preserve the wording of our conversations. The other 89 come from the linked texts. The [proposed operator names](TOPICS.md#proposed-operator-names) help with discovery. For example, `gateLatestAfterSilence` is a discussion label for `debounceTime`. The [operator index](OPERATORS.md) identifies the actual exports.
+66 statements marked *Discussion* preserve the wording of our conversations. The other 89 come from the linked texts. The [proposed operator names](TOPICS.md#proposed-operator-names) help with discovery. For example, `gateLatestAfterSilence` is a discussion label for `debounceTime`. The [operator index](OPERATORS.md) identifies the actual exports.
 
 ## Maintaining the glossary
 
@@ -200,3 +200,7 @@ The [glossary workflow](.github/workflows/docs.yml) checks changes to this repos
 ## Family, strategy, parameter and invariants
 
 [Essential Statement 154](ESSENTIAL-STATEMENTS.md#family-strategy-parameter-and-invariants) connects [parameterization](GLOSSARY.md#parameterization) with an [invariant](GLOSSARY.md#invariant). Which event decides the boundary when a policy takes a number, a predicate or a signal? Both `takeD('count', 3)` and `takeD('last', 3)` take the same number. Only one can finish on the third arrival while the source stays open. [Read the policy types in RD-06](https://github.com/hansschenker/rxjs-operator-redesign/blob/6d5845a9e0ec333bc825e4e88365681e7b9ad7dd/research/RD-06-FAMILY-STRATEGY-PARAMETER-AND-INVARIANTS.md#read-the-policy-type-as-a-question), then [replay the smallest counterexample](https://github.com/hansschenker/rxjs-operator-redesign/blob/6d5845a9e0ec333bc825e4e88365681e7b9ad7dd/research/RD-06-FAMILY-STRATEGY-PARAMETER-AND-INVARIANTS.md#a-counterexample-in-one-value).
+
+## Policy types
+
+[Essential Statement 155](ESSENTIAL-STATEMENTS.md#policy-types) invites you to [read the policy type as a question](https://github.com/hansschenker/rxjs-operator-redesign/blob/6d5845a9e0ec333bc825e4e88365681e7b9ad7dd/research/RD-06-FAMILY-STRATEGY-PARAMETER-AND-INVARIANTS.md#read-the-policy-type-as-a-question). In `TakePolicy<T>`, a number sets a limit, a predicate tests each arrival and a signal lets another source decide when to stop. Which [policy](GLOSSARY.md#policy) can end the sequence when a stop button is pressed between arrivals?

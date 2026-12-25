@@ -46,7 +46,7 @@
   "rxjs-operator-mealy-analysis": "402f00708c3ddb40ca451775fe38f9d80b4b90ed",
   "rxjs-operator-mealy-behavior": "3f0dc6323192f6af88b10d64efa03c3c9df9ba52",
   "rxjs-operator-mealy-tuples": "800c7ff44b9946d803ec44dbef093cb2bfa3c51e",
-  "rxjs-operator-redesign": "1839fef0d819a8ba424e82d3c0b4be3df8e3bbab",
+  "rxjs-operator-redesign": "6d5845a9e0ec333bc825e4e88365681e7b9ad7dd",
   "rxjs-operator-renaming": "d75b5d4febe6debc7001a75810080960243bc264",
   "rxjs-operator-semantics": "198200806382ec18090575db01f80d0006f76533",
   "rxjs-operator-state-patterns-and-output-actions": "fae8d238b43d29469f8e89b074b9e0c7194785cd",

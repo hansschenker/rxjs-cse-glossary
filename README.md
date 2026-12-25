@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [171 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [172 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **977 entries from 80 repositories** and **171 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **977 entries from 80 repositories** and **172 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -228,3 +228,7 @@ In Snake, which turn can affect the next tick? In dynamic server-side pagination
 ## Unification and composition
 
 [Essential Statement 171](ESSENTIAL-STATEMENTS.md#unification-and-composition) connects the [Unifying Async Model](GLOSSARY.md#unifying-async-model) with [event-source composition](GLOSSARY.md#event-source-composition). A button, a speech recognizer and a ticket reader can each supply a station name. Once all three deliver names as Observable sequences, how do we accept the first nonblank name? [Compare the same rule in Rx.NET and RxJS](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/a1c5c23a0f45da6c82f4bc4b2c67c7d64b7d4908/chapters/03-rx-net.md#three-sources-one-decision).
+
+## Computational movement and topology
+
+[Essential Statement 172](ESSENTIAL-STATEMENTS.md#computational-movement-and-topology) brings the [two-level teaching model](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/6991f16191988ca409c34f686b61d63f1409ab2d/chapters/04-first-principles.md#a-two-level-teaching-model) into the station finder. The list and the badge agree on five matches. Did they make [three requests or six](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/6991f16191988ca409c34f686b61d63f1409ab2d/chapters/04-first-principles.md#three-requests-or-six)? Follow the page links, then count the connections.

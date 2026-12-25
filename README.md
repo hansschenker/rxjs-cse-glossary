@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [164 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [170 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **977 entries from 80 repositories** and **164 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **977 entries from 80 repositories** and **170 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -220,3 +220,7 @@ In Snake, which turn can affect the next tick? In dynamic server-side pagination
 ## The Topology of Reactive Computation
 
 [Essential Statements 162–164](ESSENTIAL-STATEMENTS.md#the-topology-of-reactive-computation) trace [Line, Branch, Loop, Split and Join](https://github.com/hansschenker/rxjs-cf/blob/7a091d47c1b8b002cc6747f85a79572a3ad9cac6/docs/CF-24.md#five-structures) through one search. A page contributes items to the list and a link to the next request. [Follow the feedback Loop with `expand`](https://github.com/hansschenker/rxjs-cf/blob/7a091d47c1b8b002cc6747f85a79572a3ad9cac6/docs/CF-24.md#pagination-with-expand), then [close the list at 15 ms](https://github.com/hansschenker/rxjs-cf/blob/7a091d47c1b8b002cc6747f85a79572a3ad9cac6/docs/CF-24.md#who-owns-page-two). Can the count still reach five?
+
+## Lessons from Matthew Podwysocki on early Rx
+
+[Essential Statements 165–170](ESSENTIAL-STATEMENTS.md#lessons-from-matthew-podwysocki-on-early-rx) are our reading of [Podwysocki’s 2010 interview](https://www.dotnetrocks.com/details/558). In [Mouse Drag](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/a1c5c23a0f45da6c82f4bc4b2c67c7d64b7d4908/chapters/01-history-and-evolution.md#mouse-drag), which connection ends when you release the button? In [Dictionary Suggest](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/a1c5c23a0f45da6c82f4bc4b2c67c7d64b7d4908/chapters/01-history-and-evolution.md#dictionary-suggest), why can a reply for `mat` still reach the screen after you type `math`? [Chapter 1 of RxJS Deep Dive](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/a1c5c23a0f45da6c82f4bc4b2c67c7d64b7d4908/chapters/01-history-and-evolution.md#matthew-podwysocki-on-early-rxnet-and-rxjs) traces both examples on a virtual clock.

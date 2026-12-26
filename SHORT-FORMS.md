@@ -77,6 +77,7 @@ Some labels have more than one meaning. Follow the linked term for its definitio
 | COO.Race | [COO.Race — First responder](GLOSSARY.md#coo-race-first-responder) |
 | COO.Sequential | [COO.Sequential — Sequential inputs](GLOSSARY.md#coo-sequential-sequential-inputs) |
 | CSE | [RxJS Construction Engine (CSE)](GLOSSARY.md#rxjs-construction-engine-cse) |
+| CSP | [Communicating Sequential Processes (CSP)](GLOSSARY.md#communicating-sequential-processes) |
 | DIM | [Diagnostic Information Model (DIM)](GLOSSARY.md#diagnostic-information-model-dim) |
 | ERR | [Error &amp; Recovery (ERR)](GLOSSARY.md#error-recovery-err) |
 | ERR.Generate | [ERR.Generate — Generate failure](GLOSSARY.md#err-generate-generate-failure) |

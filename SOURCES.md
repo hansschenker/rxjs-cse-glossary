@@ -104,7 +104,7 @@ Follow a term into the glossary or open the project at the revision used to comp
 
 ## rxjs-cf
 
-101 entries · [Source snapshot](https://github.com/hansschenker/rxjs-cf/tree/c616194d8127f3d25ff84bd64b119800ad969a85) · [Current project](https://github.com/hansschenker/rxjs-cf)
+102 entries · [Source snapshot](https://github.com/hansschenker/rxjs-cf/tree/d87e9d5c2819d2dfccb904b5b8d25ebf882ab9a8) · [Current project](https://github.com/hansschenker/rxjs-cf)
 
 [Admission](GLOSSARY.md#admission) · [Algebra of Reactive Computation](GLOSSARY.md#algebra-of-reactive-computation) · [Apple Conveyor](GLOSSARY.md#apple-conveyor) · [Assume–guarantee contract](GLOSSARY.md#assume-guarantee-contract) · [Backpressure](GLOSSARY.md#backpressure) · [Behavior equation](GLOSSARY.md#behavior-equation) · [Causal identity](GLOSSARY.md#causal-identity) · [Causality and Consistency](GLOSSARY.md#causality-and-consistency)
 
@@ -128,9 +128,9 @@ Follow a term into the glossary or open the project at the revision used to comp
 
 [Safety](GLOSSARY.md#safety) · [Same-revision coherence](GLOSSARY.md#same-revision-coherence) · [selectUntil](GLOSSARY.md#selectuntil) · [Semantic Correctness and Verification](GLOSSARY.md#semantic-correctness-and-verification) · [Semantic Equivalence](GLOSSARY.md#semantic-equivalence) · [Sequence manipulation](GLOSSARY.md#sequence-manipulation) · [Shared generation](GLOSSARY.md#shared-generation) · [Source Coordination](GLOSSARY.md#source-coordination)
 
-[Source Creation](GLOSSARY.md#source-creation) · [Specified behavior](GLOSSARY.md#specified-behavior) · [State recurrence](GLOSSARY.md#state-recurrence) · [Subscription feedback](GLOSSARY.md#subscription-feedback) · [Subscription-local state](GLOSSARY.md#subscription-local-state) · [Synchrony](GLOSSARY.md#synchrony) · [Time–value pair](GLOSSARY.md#time-value-pair) · [Trace agreement](GLOSSARY.md#trace-agreement)
+[Source Creation](GLOSSARY.md#source-creation) · [Specified behavior](GLOSSARY.md#specified-behavior) · [State recurrence](GLOSSARY.md#state-recurrence) · [Subscription feedback](GLOSSARY.md#subscription-feedback) · [Subscription-local state](GLOSSARY.md#subscription-local-state) · [Synchrony](GLOSSARY.md#synchrony) · [Three phases of Reactive Computation](GLOSSARY.md#three-phases-of-reactive-computation) · [Time–value pair](GLOSSARY.md#time-value-pair)
 
-[Trace refinement](GLOSSARY.md#trace-refinement) · [Trace-set equivalence](GLOSSARY.md#trace-set-equivalence) · [Type preservation](GLOSSARY.md#type-preservation) · [Value expansion](GLOSSARY.md#value-expansion) · [Whispering Game](GLOSSARY.md#whispering-game)
+[Trace agreement](GLOSSARY.md#trace-agreement) · [Trace refinement](GLOSSARY.md#trace-refinement) · [Trace-set equivalence](GLOSSARY.md#trace-set-equivalence) · [Type preservation](GLOSSARY.md#type-preservation) · [Value expansion](GLOSSARY.md#value-expansion) · [Whispering Game](GLOSSARY.md#whispering-game)
 
 ## rxjs-clean-code
 

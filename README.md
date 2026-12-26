@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [175 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [181 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **977 entries from 80 repositories** and **175 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **977 entries from 80 repositories** and **181 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -157,7 +157,7 @@ In the [four runs at 25 ms](https://github.com/hansschenker/rxjs-cf/blob/4795b13
 
 The glossary includes our own vocabulary, proposed teaching names and established concepts that help explain the projects. A source link points to a document or passage at the revision reviewed. It establishes usage or context. Historical priority across repositories and conversations remains open. The [CF-01 to CF-21 synthesis](https://github.com/hansschenker/rxjs-cf/blob/4795b1346152e3deb49566bbb2aad4324fa59181/docs/CF-01-21-INSIGHTS.md) connects the chapters. [CF-07](https://github.com/hansschenker/rxjs-cf/blob/4795b1346152e3deb49566bbb2aad4324fa59181/docs/CF-07.md) covers subscription lifetimes.
 
-86 statements marked *Discussion* preserve the wording of our conversations. The other 89 come from the linked texts. The [proposed operator names](TOPICS.md#proposed-operator-names) help with discovery. For example, `gateLatestAfterSilence` is a discussion label for `debounceTime`. The [operator index](OPERATORS.md) identifies the actual exports.
+92 statements marked *Discussion* preserve the wording of our conversations. The other 89 come from the linked texts. The [proposed operator names](TOPICS.md#proposed-operator-names) help with discovery. For example, `gateLatestAfterSilence` is a discussion label for `debounceTime`. The [operator index](OPERATORS.md) identifies the actual exports.
 
 ## Maintaining the glossary
 
@@ -236,3 +236,9 @@ In Snake, which turn can affect the next tick? In dynamic server-side pagination
 ## What the RxJS examples teach
 
 [Essential Statements 173–175](ESSENTIAL-STATEMENTS.md#what-the-rxjs-examples-teach) follow one question through [25 RxJS examples](https://github.com/hansschenker/rxjs-examples/blob/7f03671b43c2fe8985481342d33f9c407060ee6d/README.md#sample-index). Which events reach the next operator? In [Autocomplete](https://github.com/hansschenker/rxjs-examples/blob/7f03671b43c2fe8985481342d33f9c407060ee6d/README.md#which-edit-cancels-a-search), clearing the input can cancel a lookup only if the empty query reaches the switching decision. In [the four-policy experiment](https://github.com/hansschenker/rxjs-examples/blob/7f03671b43c2fe8985481342d33f9c407060ee6d/README.md#three-levels-of-reactive-learning), the same two requests produce four different outcomes. Compare the branch lifetimes, then try the same reasoning with pointer gestures and stock alerts.
+
+## Time, Motion and State in Reactive Computation
+
+[Essential Statements 176–181](ESSENTIAL-STATEMENTS.md#time-motion-and-state-in-reactive-computation) follow three experiments in [CF-25](https://github.com/hansschenker/rxjs-cf/blob/32b7f453f8ced451132fada86c927b946433e770/docs/CF-25.md). A train symbol moving towards 100 gets a new destination of 20 while the display shows 40. Why might it jump to 100 even after the old move has been cancelled? Try **Redirect** in the Motion Lab, then use **Coast** to release the accelerator between frames and **Monitor** to compare five icon updates with two gauge readings.
+
+Statement 181 revisits [Statement 8](ESSENTIAL-STATEMENTS.md#what-moves-and-what-stays-the-same) and [Statement 175](ESSENTIAL-STATEMENTS.md#what-the-rxjs-examples-teach). Which parts of the workflow could you reuse if the train symbol became a progress bar?

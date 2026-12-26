@@ -38,6 +38,14 @@ A traveller types **Ber**, then **Bern**. Both searches run. Bern arrives first.
 Read [Essential Statement 209](./statements.md#statement-209), then [follow the two lookups on a clock](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/2f5fba02647a0bfef3187c9d57335c7792dd4be8/chapters/04-first-principles.md#where-did-all-go-in-mergemap). What changes if you replace `mergeMap` with `switchMap`?
 :::
 
+[Essential Statement 210](./statements.md#statement-210) offers a way to read a new name. Start with the [Behavioral Root](./index.md#practical-rxjs-operator-naming-scheme). Keep `take` fixed and compare the proposals `takeCount(2)` and `takeLastCount(2)`. If a source sends A, B and C and stays open, which observer has received anything?
+
+::: details Check your prediction
+In RxJS, `take(2)` delivers A and B, completes and closes its connection. The observer using `takeLast(2)` is still waiting. Normal completion would release B and C. Disconnecting first would discard them.
+:::
+
+[Explore all nine lessons on behavioral roots](https://github.com/hansschenker/rxjs-operator-renaming/blob/c8f5d44e2f2184c5be88e60abb2e41dde95ee74c/naming-lessons.md#behavioral-roots), then try the [Naming Test](https://github.com/hansschenker/rxjs-operator-renaming/blob/c8f5d44e2f2184c5be88e60abb2e41dde95ee74c/practical-naming.md#naming-test). The test keeps the familiar spelling `mergeMap`. Reading it aloud as `mergeMapAll` makes the flattening step audible.
+
 ## Find the right starting point
 
 - Search the [glossary](./index.md) for a name, an alias or part of a definition. Select a term’s title to get a direct link.

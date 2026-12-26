@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [209 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [210 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **990 entries from 81 repositories** and **209 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **991 entries from 82 repositories** and **210 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -157,7 +157,7 @@ In the [four runs at 25 ms](https://github.com/hansschenker/rxjs-cf/blob/4795b13
 
 The glossary includes our own vocabulary, proposed teaching names and established concepts that help explain the projects. A source link points to a document or passage at the revision reviewed. It establishes usage or context. Historical priority across repositories and conversations remains open. The [CF-01 to CF-21 synthesis](https://github.com/hansschenker/rxjs-cf/blob/4795b1346152e3deb49566bbb2aad4324fa59181/docs/CF-01-21-INSIGHTS.md) connects the chapters. [CF-07](https://github.com/hansschenker/rxjs-cf/blob/4795b1346152e3deb49566bbb2aad4324fa59181/docs/CF-07.md) covers subscription lifetimes.
 
-120 statements marked *Discussion* preserve the wording of our conversations. The other 89 come from the linked texts. The [proposed operator names](TOPICS.md#proposed-operator-names) help with discovery. For example, `gateLatestAfterSilence` is a discussion label for `debounceTime`. The [operator index](OPERATORS.md) identifies the actual exports.
+121 statements marked *Discussion* preserve the wording of our conversations. The other 89 come from the linked texts. The [proposed operator names](TOPICS.md#proposed-operator-names) help with discovery. For example, `gateLatestAfterSilence` is a discussion label for `debounceTime`. The [operator index](OPERATORS.md) identifies the actual exports.
 
 ## Maintaining the glossary
 
@@ -286,3 +286,13 @@ Compare the [five adapters in SRC-02](https://github.com/hansschenker/rxjs-rag/b
 [Essential Statement 209](ESSENTIAL-STATEMENTS.md#making-behavior-explicit-in-operator-names) asks what a reader can predict from a name. If you know `merge`, `map` and `All`, try reading [`mergeMapAll`](GLOSSARY.md#mergemapall) aloud. Map each query to a Branch, let the Branches overlap and bring their replies into one sequence.
 
 In the [station search](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/2f5fba02647a0bfef3187c9d57335c7792dd4be8/chapters/04-first-principles.md#where-did-all-go-in-mergemap), the traveller types **Bern** while the search for **Ber** is still running. Can Berlin appear after Bern? The word *merge* tells you why it can. In RxJS 7.8.2, write `mergeMap(lookup)`.
+
+## Practical RxJS Operator Naming Scheme
+
+[Essential Statement 210](ESSENTIAL-STATEMENTS.md#practical-rxjs-operator-naming-scheme) introduces the [Practical RxJS Operator Naming Scheme](GLOSSARY.md#practical-rxjs-operator-naming-scheme).
+
+**Operator Name = Behavioral Root + [Explicit Behavioral Modifier] + [Explicit Input Form]**
+
+Read the proposed name `takeLastCount(3)` one part at a time. What does `take` do? Which end does `Last` select? What does `Count` tell you about the 3? Try the RxJS call `takeLast(3)` with 1, 2, 3, 4, 5. You receive 3, 4 and 5 separately when the source completes.
+
+Start with [62 behavioral roots](https://github.com/hansschenker/rxjs-operator-renaming/blob/c8f5d44e2f2184c5be88e60abb2e41dde95ee74c/naming-lessons.md#behavioral-roots), then explore [14 modifiers](https://github.com/hansschenker/rxjs-operator-renaming/blob/c8f5d44e2f2184c5be88e60abb2e41dde95ee74c/naming-lessons.md#modifiers) and [16 input forms](https://github.com/hansschenker/rxjs-operator-renaming/blob/c8f5d44e2f2184c5be88e60abb2e41dde95ee74c/naming-lessons.md#input-forms). Try reading the [114 names in the Naming Test](https://github.com/hansschenker/rxjs-operator-renaming/blob/c8f5d44e2f2184c5be88e60abb2e41dde95ee74c/practical-naming.md#naming-test) before looking at the proposed spellings.

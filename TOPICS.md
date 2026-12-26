@@ -256,7 +256,7 @@ Choose the part of the work you are exploring. Each link opens the corresponding
 
 ## Proposed operator names
 
-39 entries
+40 entries
 
 [advanceOnTermination](GLOSSARY.md#advanceontermination) · [batchCount](GLOSSARY.md#batchcount) · [batchSignal](GLOSSARY.md#batchsignal) · [batchTime](GLOSSARY.md#batchtime) · [batchToggle](GLOSSARY.md#batchtoggle) · [batchWhen](GLOSSARY.md#batchwhen) · [broadcastCurrent](GLOSSARY.md#broadcastcurrent) · [broadcastFinal](GLOSSARY.md#broadcastfinal)
 
@@ -264,9 +264,9 @@ Choose the part of the work you are exploring. Each link opens the corresponding
 
 [decodeNotifications](GLOSSARY.md#decodenotifications) · [distributeLive](GLOSSARY.md#distributelive) · [distributeReplay](GLOSSARY.md#distributereplay) · [distributeScoped](GLOSSARY.md#distributescoped) · [distributeWithConnector](GLOSSARY.md#distributewithconnector) · [encodeNotifications](GLOSSARY.md#encodenotifications) · [gateFirstLeading](GLOSSARY.md#gatefirstleading) · [gateLatestAfterSilence](GLOSSARY.md#gatelatestaftersilence)
 
-[gateLatestPeriodic](GLOSSARY.md#gatelatestperiodic) · [gateLatestTrailing](GLOSSARY.md#gatelatesttrailing) · [ignoreWhileBusy](GLOSSARY.md#ignorewhilebusy) · [overlapFixedInner](GLOSSARY.md#overlapfixedinner) · [projectAndOverlap](GLOSSARY.md#projectandoverlap) · [projectConstant](GLOSSARY.md#projectconstant) · [projectPropertyPath](GLOSSARY.md#projectpropertypath) · [queueFixedInner](GLOSSARY.md#queuefixedinner)
+[gateLatestPeriodic](GLOSSARY.md#gatelatestperiodic) · [gateLatestTrailing](GLOSSARY.md#gatelatesttrailing) · [ignoreWhileBusy](GLOSSARY.md#ignorewhilebusy) · [mergeMapAll](GLOSSARY.md#mergemapall) · [overlapFixedInner](GLOSSARY.md#overlapfixedinner) · [projectAndOverlap](GLOSSARY.md#projectandoverlap) · [projectConstant](GLOSSARY.md#projectconstant) · [projectPropertyPath](GLOSSARY.md#projectpropertypath)
 
-[reconnectOnComplete](GLOSSARY.md#reconnectoncomplete) · [reconnectOnError](GLOSSARY.md#reconnectonerror) · [reconnectOnErrorWhen](GLOSSARY.md#reconnectonerrorwhen) · [repeatOnSignal](GLOSSARY.md#repeatonsignal) · [replaceOnError](GLOSSARY.md#replaceonerror) · [replaceOnTimeout](GLOSSARY.md#replaceontimeout) · [replaceWithFixedInner](GLOSSARY.md#replacewithfixedinner)
+[queueFixedInner](GLOSSARY.md#queuefixedinner) · [reconnectOnComplete](GLOSSARY.md#reconnectoncomplete) · [reconnectOnError](GLOSSARY.md#reconnectonerror) · [reconnectOnErrorWhen](GLOSSARY.md#reconnectonerrorwhen) · [repeatOnSignal](GLOSSARY.md#repeatonsignal) · [replaceOnError](GLOSSARY.md#replaceonerror) · [replaceOnTimeout](GLOSSARY.md#replaceontimeout) · [replaceWithFixedInner](GLOSSARY.md#replacewithfixedinner)
 
 ## Proposed semantic families
 

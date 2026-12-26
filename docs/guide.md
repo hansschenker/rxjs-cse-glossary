@@ -26,6 +26,18 @@ If the first search were still running at 700 ms, `switchMap` would unsubscribe 
 
 Change one requirement. Every keystroke should immediately invalidate the previous search. Which step now needs to see the raw input? Compare [TIM.Quiet](./index.md#tim-quiet-wait-for-quietness) with [CON.Latest](./index.md#con-latest-replace-with-latest) and revisit [the Live Search example](https://github.com/hansschenker/rxjs-cse/blob/main/examples/live-search.md).
 
+## Making behavior explicit in operator names
+
+You already know `merge`, `map` and `All`. What can you predict when you see them together in [`mergeMapAll`](./index.md#mergemapall), our proposed teaching name for `mergeMap`?
+
+A traveller types **Ber**, then **Bern**. Both searches run. Bern arrives first. Can Berlin still appear?
+
+::: details Check your prediction
+**Yes.** `Map` describes a search Branch for each query. `Merge` lets the two Branches overlap, so the second query leaves the first search active. `All` tells us that the observer receives the replies in a single sequence.
+
+Read [Essential Statement 209](./statements.md#statement-209), then [follow the two lookups on a clock](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/2f5fba02647a0bfef3187c9d57335c7792dd4be8/chapters/04-first-principles.md#where-did-all-go-in-mergemap). What changes if you replace `mergeMap` with `switchMap`?
+:::
+
 ## Find the right starting point
 
 - Search the [glossary](./index.md) for a name, an alias or part of a definition. Select a term’s title to get a direct link.

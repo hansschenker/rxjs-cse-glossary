@@ -2,7 +2,7 @@
 
 [Home](README.md) · [A–Z](GLOSSARY.md) · [Short forms](SHORT-FORMS.md) · [Topics](TOPICS.md) · [Operators](OPERATORS.md) · [Statements](ESSENTIAL-STATEMENTS.md) · [Repositories](SOURCES.md)
 
-Search 989 entries by name, shorthand or meaning. Each source documents the concept in this project or gives the context for a discussion label. Proposed names are tagged in the [operator index](OPERATORS.md).
+Search 990 entries by name, shorthand or meaning. Each source documents the concept in this project or gives the context for a discussion label. Proposed names are tagged in the [operator index](OPERATORS.md).
 
 [Symbols](#symbols) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w)
 
@@ -539,6 +539,7 @@ Search 989 entries by name, shorthand or meaning. Each source documents the conc
 | <a name="memory-fold"></a>**memory.fold** | Combines each admitted value with the preceding state to produce the next state. | [rxjs-topology-policy](https://github.com/hansschenker/rxjs-topology-policy/blob/ee19e524babefb0451f79b04ab3c65cea3c84c42/NORMALIZATION.md) |
 | <a name="memory-latest"></a>**memory.latest** | Remembers a current or previous item, optionally for each input or key. | [rxjs-topology-policy](https://github.com/hansschenker/rxjs-topology-policy/blob/ee19e524babefb0451f79b04ab3c65cea3c84c42/NORMALIZATION.md) |
 | <a name="merge-frp"></a>**MERGE (FRP)**<br>MERGE · UNION | Bring events together, with a rule for simultaneous occurrences. | [reactive-taxonomy](https://github.com/hansschenker/reactive-taxonomy/blob/71b9ed2a65050be5e4d1440eca788e104f11a0e5/README.md) |
+| <a name="mergemapall"></a>**mergeMapAll**<br>mergeMap | Proposed teaching name for mergeMap. Map describes a Branch for each admitted value. Merge allows Branches to overlap. All makes the flattening step explicit, so the observer receives their values in one sequence. | [rxjs-deep-dive-book-gpt](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/2f5fba02647a0bfef3187c9d57335c7792dd4be8/chapters/04-first-principles.md#where-did-all-go-in-mergemap) |
 | <a name="microstep"></a>**Microstep**<br>micro-step | One local transition within the chain of reactions an external event triggers. | [rxjs-formal-way](https://github.com/hansschenker/rxjs-formal-way/blob/9034dadb805bf0a6e45801e05f2d83cf7290eca3/docs/M03-COMPOSITIONAL-PIPELINES.md) |
 | <a name="minimal-generating-set-h2"></a>**Minimal generating set (H2)**<br>MIN-11 · minimal generating vocabulary | Operations that together express a required behavior, with every member indispensable. Whether a small set covers all RxJS operators remains open. | [rxjs-minimal](https://github.com/hansschenker/rxjs-minimal/blob/f18247bc705d6c10e439af94b02d5f7c9e4ced1b/docs/MIN-11.md) |
 | <a name="minimal-push-abstraction-rsn"></a>**Minimal push abstraction (RSN)**<br>(T → ()) → () | A producer accepts a consumer and can deliver values to it. The sketch leaves cancellation and terminal notifications implicit. | [rxjs-rsn](https://github.com/hansschenker/rxjs-rsn/blob/b54167af593ecc8bf3ca3ad37c95f5f43c3ba276/README.md#3-observable-notation) |

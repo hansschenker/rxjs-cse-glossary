@@ -458,7 +458,7 @@ Follow a term into the glossary or open the project at the revision used to comp
 
 ## rxjs-rag
 
-79 entries · [Source snapshot](https://github.com/hansschenker/rxjs-rag/tree/6942914926b797fcd3279b7aefe4100b95f6d58a) · [Current project](https://github.com/hansschenker/rxjs-rag)
+79 entries · [Source snapshot](https://github.com/hansschenker/rxjs-rag/tree/2562a1652f5df9c7ffd384f5958610d0c1955f1e) · [Current project](https://github.com/hansschenker/rxjs-rag)
 
 [advanceOnTermination](GLOSSARY.md#advanceontermination) · [Ambiguous retrieval result](GLOSSARY.md#ambiguous-retrieval-result) · [API binding](GLOSSARY.md#api-binding) · [API-only result](GLOSSARY.md#api-only-result) · [Batch](GLOSSARY.md#batch) · [batchCount](GLOSSARY.md#batchcount) · [batchSignal](GLOSSARY.md#batchsignal) · [batchTime](GLOSSARY.md#batchtime)
 

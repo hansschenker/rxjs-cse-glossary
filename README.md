@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [207 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [208 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **989 entries from 80 repositories** and **207 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **989 entries from 80 repositories** and **208 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -274,3 +274,9 @@ The second display supplies a [distinguishing context](GLOSSARY.md#distinguishin
 ## Operator Composition and Continuations
 
 [Essential Statements 203–207](ESSENTIAL-STATEMENTS.md#operator-composition-and-continuations) ask why `map` connects before `filter` even though `filter` sees each weight first. Follow the [three phases of Reactive Computation](GLOSSARY.md#three-phases-of-reactive-computation) in [CF-29](https://github.com/hansschenker/rxjs-cf/blob/d87e9d5c2819d2dfccb904b5b8d25ebf882ab9a8/docs/CF-29.md#where-is-the-continuation-in-pipe). The [Apple Conveyor experiment](https://github.com/hansschenker/rxjs-cf/blob/d87e9d5c2819d2dfccb904b5b8d25ebf882ab9a8/docs/CF-29.md#the-apple-conveyor-experiment) shows why rejecting 100 g lets the next apple through, while `take(1)` after labeling closes the line at 150 g.
+
+## Event, Callback and Resource Adapters
+
+[Essential Statement 208](ESSENTIAL-STATEMENTS.md#event-callback-and-resource-adapters) asks what stays active when both displays disconnect. With `fromEvent`, each display removes its own listener. With `bindCallback`, one measurement can finish after both displays leave. A returning display can still receive that result if it reconnects to the same Observable.
+
+Compare the [five adapters in SRC-02](https://github.com/hansschenker/rxjs-rag/blob/2562a1652f5df9c7ffd384f5958610d0c1955f1e/docs/SRC-02.md#what-does-a-second-connection-start) and trace the [connection plan](GLOSSARY.md#connection-plan) for each display.

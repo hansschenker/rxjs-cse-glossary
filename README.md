@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [181 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [182 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **977 entries from 80 repositories** and **181 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **977 entries from 80 repositories** and **182 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -242,3 +242,9 @@ In Snake, which turn can affect the next tick? In dynamic server-side pagination
 [Essential Statements 176–181](ESSENTIAL-STATEMENTS.md#time-motion-and-state-in-reactive-computation) follow three experiments in [CF-25](https://github.com/hansschenker/rxjs-cf/blob/32b7f453f8ced451132fada86c927b946433e770/docs/CF-25.md). A train symbol moving towards 100 gets a new destination of 20 while the display shows 40. Why might it jump to 100 even after the old move has been cancelled? Try **Redirect** in the Motion Lab, then use **Coast** to release the accelerator between frames and **Monitor** to compare five icon updates with two gauge readings.
 
 Statement 181 revisits [Statement 8](ESSENTIAL-STATEMENTS.md#what-moves-and-what-stays-the-same) and [Statement 175](ESSENTIAL-STATEMENTS.md#what-the-rxjs-examples-teach). Which parts of the workflow could you reuse if the train symbol became a progress bar?
+
+## Four questions about operator behavior
+
+[Essential Statement 182](ESSENTIAL-STATEMENTS.md#four-questions-about-operator-behavior) gives you four questions to ask when reading a [Reactive Knowledge Unit](GLOSSARY.md#reactive-knowledge-unit-rku). Try them on [`bufferCount(3)`](https://github.com/hansschenker/rxjs-rku/blob/4494e243bbf789bbc81b0a99f9bc440654816d3f/cards/bufferCount.md#behavioral-contract).
+
+A sensor sends 2 at 0 ms and 3 at 5 ms. At 8 ms the display is still blank. Where are those two readings? Each connection holds its own batch and normally releases it on the third reading. If the sensor completes now, the display receives `[2, 3]` and then `complete`. If the sensor fails, only the error arrives. If the display disconnects, it receives neither a batch nor a terminal notification.

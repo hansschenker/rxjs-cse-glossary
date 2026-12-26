@@ -180,3 +180,4 @@ Time, Motion and State in Reactive Computation	Cancellation decides which future
 Time, Motion and State in Reactive Computation	A command changes the conditions of a computation. Its history determines the current state.	state-recurrence	Discussion	rxjs-cf	docs/CF-25.md#essential-statements
 Time, Motion and State in Reactive Computation	The same reactive state can be observed by different consumers at different frequencies.	distribution	Discussion	rxjs-cf	docs/CF-25.md#essential-statements
 Time, Motion and State in Reactive Computation	The domain can change. The reactive machine stays the same.	domain-computation	Discussion	rxjs-cf	docs/CF-25.md#essential-statements
+Four questions about operator behavior	An operator's behavior is fully understood only when we know what it emits, what it remembers, what it controls, and what happens when execution ends.	reactive-knowledge-unit-rku	Discussion	rxjs-rku	README.md#card-contract

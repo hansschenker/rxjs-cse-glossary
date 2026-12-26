@@ -65,6 +65,7 @@ Some labels have more than one meaning. Follow the linked term for its definitio
 | CF-16 | [RxJS Observable as a Communication Protocol](GLOSSARY.md#observable-communication-protocol) |
 | CF-27 | [Communication channel](GLOSSARY.md#communication-channel) |
 | CF-28 | [Algebra of Reactive Computation](GLOSSARY.md#algebra-of-reactive-computation) |
+| CF-29 | [Continuation](GLOSSARY.md#continuation) |
 | CON | [Concurrency (CON)](GLOSSARY.md#concurrency-con) |
 | CON.Ignore | [CON.Ignore — Ignore while busy](GLOSSARY.md#con-ignore-ignore-while-busy) |
 | CON.Latest | [CON.Latest — Replace with latest](GLOSSARY.md#con-latest-replace-with-latest) |
@@ -78,6 +79,7 @@ Some labels have more than one meaning. Follow the linked term for its definitio
 | COO.Pair | [COO.Pair — Positional pairing](GLOSSARY.md#coo-pair-positional-pairing) |
 | COO.Race | [COO.Race — First responder](GLOSSARY.md#coo-race-first-responder) |
 | COO.Sequential | [COO.Sequential — Sequential inputs](GLOSSARY.md#coo-sequential-sequential-inputs) |
+| CPS | [Continuation-passing style](GLOSSARY.md#continuation-passing-style) |
 | CSE | [RxJS Construction Engine (CSE)](GLOSSARY.md#rxjs-construction-engine-cse) |
 | CSP | [Communicating Sequential Processes (CSP)](GLOSSARY.md#communicating-sequential-processes) |
 | DIM | [Diagnostic Information Model (DIM)](GLOSSARY.md#diagnostic-information-model-dim) |

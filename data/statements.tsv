@@ -196,3 +196,8 @@ The Algebra of Reactive Computation	Two reactive computations are equivalent onl
 The Algebra of Reactive Computation	Composition can reveal behavioral differences that remain invisible in isolation.	distinguishing-context	Discussion	rxjs-cf	docs/CF-28.md#essential-statements
 The Algebra of Reactive Computation	A transformation is safe when it preserves the required behavior in every permitted context.	congruence	Discussion	rxjs-cf	docs/CF-28.md#essential-statements
 The Algebra of Reactive Computation	Algebra gives us the ability to reason about reactive computations before executing them.	algebra-of-reactive-computation	Discussion	rxjs-cf	docs/CF-28.md#essential-statements
+Continuations and Reactive Computation	A continuation represents the future of a computation.	continuation	Discussion	rxjs-cf	docs/CF-29.md#essential-statements
+Continuations and Reactive Computation	A communication channel connects computations. A continuation connects computational steps.	communication-channel	Discussion	rxjs-cf	docs/CF-29.md#essential-statements
+Continuations and Reactive Computation	CSP coordinates the progress of computations. The Continuation Monad composes their remaining work.	continuation-monad	Discussion	rxjs-cf	docs/CF-29.md#essential-statements
+Continuations and Reactive Computation	A continuation describes what happens next. Synchronization determines when it may happen.	continuation-passing-style	Discussion	rxjs-cf	docs/CF-29.md#essential-statements
+Continuations and Reactive Computation	Reactive computation emerges when the arrival of a value activates a continuation within a composed computational structure.	reactive-computation	Discussion	rxjs-cf	docs/CF-29.md#essential-statements

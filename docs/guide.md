@@ -38,6 +38,18 @@ No. A filter could hide A’s reply while the search keeps running. Check that A
 
 Follow the [acceptance demonstration](https://github.com/hansschenker/rxjs-cse/blob/fd48d7be383382d8aa6f25c8986513c9740ff0a5/GOAL.md#acceptance-demonstration) from the original requirement to the expected results.
 
+## When may message 43 appear?
+
+[Essential Statement 212](./statements.md#statement-212) follows a simulated WhatsApp-style chat with 100 unique messages per run. Message 43 arrives at 50 ms. The first group message appears at 51 ms. Messages 41 and 42 are due at 52 and 53 ms.
+
+If the display shows 43 just once at 51 ms, has it passed the test?
+
+::: details Check your prediction
+**No.** At 51 ms, messages 41 and 42 are still missing. At 53 ms the display must show 42, then 43. The group chat can continue while the direct chat waits. Counting 100 distinct messages at the end would miss this mistake. Check each message’s position and display time as well.
+:::
+
+Compare your prediction with [Advanced Acceptance Test 01 — Reactive Messaging](https://github.com/hansschenker/rxjs-cse/blob/main/acceptance/AAT-01.md).
+
 ## Making behavior explicit in operator names
 
 You already know `merge`, `map` and `All`. What can you predict when you see them together in [`mergeMapAll`](./index.md#mergemapall), our proposed teaching name for `mergeMap`?

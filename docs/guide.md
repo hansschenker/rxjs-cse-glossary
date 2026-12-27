@@ -50,6 +50,28 @@ If the display shows 43 just once at 51 ms, has it passed the test?
 
 Compare your prediction with [Advanced Acceptance Test 01 — Reactive Messaging](https://github.com/hansschenker/rxjs-cse/blob/main/acceptance/AAT-01.md).
 
+## Who sees the next group message?
+
+[Essential Statement 213](./statements.md#statement-213) asks how [reactive architecture](./index.md#reactive-architecture) affects what each reader sees. Ayşe and Cem both see the first group message at 51 ms. At 52 ms, Ayşe’s history request fails. Who sees the second group message at 72 ms?
+
+::: details Compare two ways to handle the failure
+**Only Cem** sees it if the error reaches `merge`. Ayşe’s inbox disconnects from both history and the live feed. Cem has his own connection to the shared feed.
+
+**Both readers** see it if Ayşe’s inbox handles the failure inside the history Branch and retries just that request. Her live connection stays open. The group message arrives on time even while her direct chat waits.
+:::
+
+## What changes when the phone remembers message 42?
+
+For [Essential Statement 214](./statements.md#statement-214), return to the run where history succeeds. A local cache now supplies 42 at 49 ms. Live message 43 arrives at 50 ms. History supplies 41 at 52 ms and repeats 42 and 43 at 53 and 54 ms. When can Ayşe read all three?
+
+::: details Check your prediction
+**At 52 ms.** The arrival of 41 closes the gap. The inbox releases 41, 42 and 43 in order and ignores the two later copies. Ayşe sees 100 unique messages across 102 arrivals.
+
+The cache uses the same IDs and positions as the other sources. That lets us add an input without changing the ordering rule. Ayşe reads 43 one millisecond earlier, and the developers have a concrete example of extensibility.
+:::
+
+Compare the [three levels of reactive values](./index.md#structure-of-reactive-values) with the [CF-30 experiments](https://github.com/hansschenker/rxjs-cf/blob/39783dcddd016f76ffef7d701bdf76e37bb33079/docs/CF-30.md). Which run tests recovery? What evidence would you need to show that the system can adapt its capacity as traffic rises and falls?
+
 ## Making behavior explicit in operator names
 
 You already know `merge`, `map` and `All`. What can you predict when you see them together in [`mergeMapAll`](./index.md#mergemapall), our proposed teaching name for `mergeMap`?

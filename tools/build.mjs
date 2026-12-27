@@ -18,10 +18,13 @@ function tsv(name) {
 }
 const owner = 'https://github.com/hansschenker/';
 const refs = JSON.parse(read('data/sources.json'));
-function source(repo,path) {
+function source(repo,location) {
+  // A historical quotation can keep its exact source using Git's revision:path syntax.
+  const [revision, path] = location.includes(':') ? location.split(':') : [refs[repo], location];
+  assert.match(revision ?? '', /^[a-f0-9]{40}$/, location);
   assert.match(refs[repo] ?? '', /^[a-f0-9]{40}$/, repo);
   assert(path && !/[\s()]/.test(path), path);
-  return owner + repo + '/blob/' + refs[repo] + '/' + path.replace(/#L(\d+)$/, '?plain=1#L$1');
+  return owner + repo + '/blob/' + revision + '/' + path.replace(/#L(\d+)$/, '?plain=1#L$1');
 }
 const md = s => s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
   .replace(/[$|*_\[\]`~\\]/g, c => '&#' + c.charCodeAt(0) + ';');

@@ -16,7 +16,7 @@ Choose the part of the work you are exploring. Each link opens the corresponding
 
 ## Conceptual Foundations
 
-91 entries
+93 entries
 
 [Admission](GLOSSARY.md#admission) · [Algebra of Reactive Computation](GLOSSARY.md#algebra-of-reactive-computation) · [Apple Conveyor](GLOSSARY.md#apple-conveyor) · [Assume–guarantee contract](GLOSSARY.md#assume-guarantee-contract) · [Backpressure](GLOSSARY.md#backpressure) · [Behavior equation](GLOSSARY.md#behavior-equation) · [Causal identity](GLOSSARY.md#causal-identity) · [Causality and Consistency](GLOSSARY.md#causality-and-consistency)
 
@@ -32,15 +32,15 @@ Choose the part of the work you are exploring. Each link opens the corresponding
 
 [Lifetime ownership](GLOSSARY.md#lifetime-ownership) · [Lifetime policy](GLOSSARY.md#lifetime-policy) · [Multiplicity](GLOSSARY.md#multiplicity) · [Observation contract](GLOSSARY.md#observation-contract) · [Observed behavior](GLOSSARY.md#observed-behavior) · [Opaque payload](GLOSSARY.md#opaque-payload) · [Pipeable operator](GLOSSARY.md#pipeable-operator) · [Policy](GLOSSARY.md#policy)
 
-[Process algebra](GLOSSARY.md#process-algebra) · [Processing granularity](GLOSSARY.md#processing-granularity) · [Progress](GLOSSARY.md#progress) · [Publication rule](GLOSSARY.md#publication-rule) · [Reactive arity](GLOSSARY.md#reactive-arity) · [Reactive Composition Algebra](GLOSSARY.md#reactive-composition-algebra) · [Reactive Lifetime Model](GLOSSARY.md#reactive-lifetime-model) · [Reactive Operation Model (ROM)](GLOSSARY.md#reactive-operation-model-rom)
+[Process algebra](GLOSSARY.md#process-algebra) · [Processing granularity](GLOSSARY.md#processing-granularity) · [Progress](GLOSSARY.md#progress) · [Publication rule](GLOSSARY.md#publication-rule) · [Reactive architecture](GLOSSARY.md#reactive-architecture) · [Reactive arity](GLOSSARY.md#reactive-arity) · [Reactive Composition Algebra](GLOSSARY.md#reactive-composition-algebra) · [Reactive Lifetime Model](GLOSSARY.md#reactive-lifetime-model)
 
-[Reactive Parametricity Model (RPM)](GLOSSARY.md#reactive-parametricity-model-rpm) · [Reactive Responsibility Model (RRM)](GLOSSARY.md#reactive-responsibility-model-rrm) · [Reentrancy](GLOSSARY.md#reentrancy) · [Runtime connection graph](GLOSSARY.md#runtime-connection-graph) · [RxJS Observable as a Communication Protocol](GLOSSARY.md#observable-communication-protocol) · [Safety](GLOSSARY.md#safety) · [Same-revision coherence](GLOSSARY.md#same-revision-coherence) · [selectUntil](GLOSSARY.md#selectuntil)
+[Reactive Operation Model (ROM)](GLOSSARY.md#reactive-operation-model-rom) · [Reactive Parametricity Model (RPM)](GLOSSARY.md#reactive-parametricity-model-rpm) · [Reactive Responsibility Model (RRM)](GLOSSARY.md#reactive-responsibility-model-rrm) · [Reentrancy](GLOSSARY.md#reentrancy) · [Runtime connection graph](GLOSSARY.md#runtime-connection-graph) · [RxJS Observable as a Communication Protocol](GLOSSARY.md#observable-communication-protocol) · [Safety](GLOSSARY.md#safety) · [Same-revision coherence](GLOSSARY.md#same-revision-coherence)
 
-[Semantic Correctness and Verification](GLOSSARY.md#semantic-correctness-and-verification) · [Semantic Equivalence](GLOSSARY.md#semantic-equivalence) · [Sequence manipulation](GLOSSARY.md#sequence-manipulation) · [Shared generation](GLOSSARY.md#shared-generation) · [Source Coordination](GLOSSARY.md#source-coordination) · [Source Creation](GLOSSARY.md#source-creation) · [Specified behavior](GLOSSARY.md#specified-behavior) · [State recurrence](GLOSSARY.md#state-recurrence)
+[selectUntil](GLOSSARY.md#selectuntil) · [Semantic Correctness and Verification](GLOSSARY.md#semantic-correctness-and-verification) · [Semantic Equivalence](GLOSSARY.md#semantic-equivalence) · [Sequence manipulation](GLOSSARY.md#sequence-manipulation) · [Shared generation](GLOSSARY.md#shared-generation) · [Source Coordination](GLOSSARY.md#source-coordination) · [Source Creation](GLOSSARY.md#source-creation) · [Specified behavior](GLOSSARY.md#specified-behavior)
 
-[Subscription feedback](GLOSSARY.md#subscription-feedback) · [Subscription-local state](GLOSSARY.md#subscription-local-state) · [Synchrony](GLOSSARY.md#synchrony) · [Three phases of Reactive Computation](GLOSSARY.md#three-phases-of-reactive-computation) · [Time–value pair](GLOSSARY.md#time-value-pair) · [Trace agreement](GLOSSARY.md#trace-agreement) · [Trace refinement](GLOSSARY.md#trace-refinement) · [Trace-set equivalence](GLOSSARY.md#trace-set-equivalence)
+[State recurrence](GLOSSARY.md#state-recurrence) · [Structure of Reactive Values](GLOSSARY.md#structure-of-reactive-values) · [Subscription feedback](GLOSSARY.md#subscription-feedback) · [Subscription-local state](GLOSSARY.md#subscription-local-state) · [Synchrony](GLOSSARY.md#synchrony) · [Three phases of Reactive Computation](GLOSSARY.md#three-phases-of-reactive-computation) · [Time–value pair](GLOSSARY.md#time-value-pair) · [Trace agreement](GLOSSARY.md#trace-agreement)
 
-[Type preservation](GLOSSARY.md#type-preservation) · [Value expansion](GLOSSARY.md#value-expansion) · [Whispering Game](GLOSSARY.md#whispering-game)
+[Trace refinement](GLOSSARY.md#trace-refinement) · [Trace-set equivalence](GLOSSARY.md#trace-set-equivalence) · [Type preservation](GLOSSARY.md#type-preservation) · [Value expansion](GLOSSARY.md#value-expansion) · [Whispering Game](GLOSSARY.md#whispering-game)
 
 ## Construction Engine
 

@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [212 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [214 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **991 entries from 82 repositories** and **212 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **214 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -157,11 +157,11 @@ In the [four runs at 25 ms](https://github.com/hansschenker/rxjs-cf/blob/4795b13
 
 The glossary includes our own vocabulary, proposed teaching names and established concepts that help explain the projects. A source link points to a document or passage at the revision reviewed. It establishes usage or context. Historical priority across repositories and conversations remains open. The [CF-01 to CF-21 synthesis](https://github.com/hansschenker/rxjs-cf/blob/4795b1346152e3deb49566bbb2aad4324fa59181/docs/CF-01-21-INSIGHTS.md) connects the chapters. [CF-07](https://github.com/hansschenker/rxjs-cf/blob/4795b1346152e3deb49566bbb2aad4324fa59181/docs/CF-07.md) covers subscription lifetimes.
 
-121 statements marked *Discussion* preserve the wording of our conversations. The other 89 come from the linked texts. The [proposed operator names](TOPICS.md#proposed-operator-names) help with discovery. For example, `gateLatestAfterSilence` is a discussion label for `debounceTime`. The [operator index](OPERATORS.md) identifies the actual exports.
+125 statements marked *Discussion* preserve the wording of our conversations. The other 89 come from the linked texts. The [proposed operator names](TOPICS.md#proposed-operator-names) help with discovery. For example, `gateLatestAfterSilence` is a discussion label for `debounceTime`. The [operator index](OPERATORS.md) identifies the actual exports.
 
 ## Maintaining the glossary
 
-Edit [terms.tsv](data/terms.tsv), [statements.tsv](data/statements.tsv) or [operators.tsv](data/operators.tsv). Keep term IDs stable so existing links continue to work. Use semicolons between lookup names and record the reviewed Git revision in [sources.json](data/sources.json). Run `node tools/build.mjs` with Node.js 22 or later to rebuild the indexes and offline file. The build uses no external packages. Update the counts on this page when the collection changes.
+Edit [terms.tsv](data/terms.tsv), [statements.tsv](data/statements.tsv) or [operators.tsv](data/operators.tsv). Keep term IDs stable so existing links continue to work. Use semicolons between lookup names and record the reviewed Git revision in [sources.json](data/sources.json). If a source quotation changes in a later revision, keep the original wording and use `<40-character commit SHA>:path#Lnumber` in its path field. Statement 16 is an example. Run `node tools/build.mjs` with Node.js 22 or later to rebuild the indexes and offline file. The build uses no external packages. Update the counts on this page when the collection changes.
 
 ## Vite and VitePress
 
@@ -306,3 +306,9 @@ Start with [62 behavioral roots](https://github.com/hansschenker/rxjs-operator-r
 ## Reactive messaging
 
 [Essential Statement 212](ESSENTIAL-STATEMENTS.md#reactive-messaging) asks whether a chat can display all 100 messages exactly once and still get the conversation wrong. In [Advanced Acceptance Test 01 — Reactive Messaging](https://github.com/hansschenker/rxjs-cse/blob/main/acceptance/AAT-01.md), message 43 arrives before 41 and 42. Predict when 43 may appear, then check [the order and timing of the display](GLOSSARY.md#semantic-correctness-and-verification).
+
+## The Structure of Reactive Values
+
+[Essential Statements 213–214](ESSENTIAL-STATEMENTS.md#the-structure-of-reactive-values) revisit the 100-message chat in [CF-30](https://github.com/hansschenker/rxjs-cf/blob/39783dcddd016f76ffef7d701bdf76e37bb33079/docs/CF-30.md). Ayşe’s history request fails at 52 ms. Can she still read the next group message at 72 ms? Follow the live connection to see how [reactive architecture](GLOSSARY.md#reactive-architecture) affects the answer.
+
+Then give Ayşe’s phone a cached copy of message 42. How can the same ordering rule release 43 one millisecond earlier? Use [Value, Means and Form](GLOSSARY.md#structure-of-reactive-values) to explain what changed for Ayşe and what the developers could leave alone.

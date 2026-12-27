@@ -66,6 +66,7 @@ Some labels have more than one meaning. Follow the linked term for its definitio
 | CF-27 | [Communication channel](GLOSSARY.md#communication-channel) |
 | CF-28 | [Algebra of Reactive Computation](GLOSSARY.md#algebra-of-reactive-computation) |
 | CF-29 | [Continuation](GLOSSARY.md#continuation) |
+| CF-30 | [Structure of Reactive Values](GLOSSARY.md#structure-of-reactive-values) |
 | CON | [Concurrency (CON)](GLOSSARY.md#concurrency-con) |
 | CON.Ignore | [CON.Ignore — Ignore while busy](GLOSSARY.md#con-ignore-ignore-while-busy) |
 | CON.Latest | [CON.Latest — Replace with latest](GLOSSARY.md#con-latest-replace-with-latest) |

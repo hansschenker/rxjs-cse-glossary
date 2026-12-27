@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [210 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [211 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **991 entries from 82 repositories** and **210 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **991 entries from 82 repositories** and **211 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -296,3 +296,9 @@ In the [station search](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/
 Read the proposed name `takeLastCount(3)` one part at a time. What does `take` do? Which end does `Last` select? What does `Count` tell you about the 3? Try the RxJS call `takeLast(3)` with 1, 2, 3, 4, 5. You receive 3, 4 and 5 separately when the source completes.
 
 Start with [62 behavioral roots](https://github.com/hansschenker/rxjs-operator-renaming/blob/c8f5d44e2f2184c5be88e60abb2e41dde95ee74c/naming-lessons.md#behavioral-roots), then explore [14 modifiers](https://github.com/hansschenker/rxjs-operator-renaming/blob/c8f5d44e2f2184c5be88e60abb2e41dde95ee74c/naming-lessons.md#modifiers) and [16 input forms](https://github.com/hansschenker/rxjs-operator-renaming/blob/c8f5d44e2f2184c5be88e60abb2e41dde95ee74c/naming-lessons.md#input-forms). Try reading the [114 names in the Naming Test](https://github.com/hansschenker/rxjs-operator-renaming/blob/c8f5d44e2f2184c5be88e60abb2e41dde95ee74c/practical-naming.md#naming-test) before looking at the proposed spellings.
+
+## From business intention to verified behavior
+
+[Essential Statement 211](ESSENTIAL-STATEMENTS.md#from-business-intention-to-verified-behavior) follows a business rule through the [RxJS Construction Engine](GLOSSARY.md#rxjs-construction-engine-cse). A customer types a second search term. If both implementations show the new answer at 40 ms, what would convince you that the old search was disconnected?
+
+[Follow the two connections](https://github.com/hansschenker/rxjs-cse/blob/fd48d7be383382d8aa6f25c8986513c9740ff0a5/GOAL.md#one-clock-four-decisions) and compare the result with the [Definition of Achieved](https://github.com/hansschenker/rxjs-cse/blob/fd48d7be383382d8aa6f25c8986513c9740ff0a5/GOAL.md#definition-of-achieved).

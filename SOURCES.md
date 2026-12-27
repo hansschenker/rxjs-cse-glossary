@@ -152,7 +152,7 @@ Follow a term into the glossary or open the project at the revision used to comp
 
 ## rxjs-cse
 
-16 entries · [Source snapshot](https://github.com/hansschenker/rxjs-cse/tree/1917fcfdc3d73f1b8442b2a5cc4932a5b431b620) · [Current project](https://github.com/hansschenker/rxjs-cse)
+16 entries · [Source snapshot](https://github.com/hansschenker/rxjs-cse/tree/fd48d7be383382d8aa6f25c8986513c9740ff0a5) · [Current project](https://github.com/hansschenker/rxjs-cse)
 
 [Candidate realization](GLOSSARY.md#candidate-realization) · [Connection plan](GLOSSARY.md#connection-plan) · [Effect adapter](GLOSSARY.md#effect-adapter) · [Eligible query](GLOSSARY.md#eligible-query) · [Human–LLM Collaborative Knowledge Engineering](GLOSSARY.md#human-llm-collaborative-knowledge-engineering) · [Intention Sentence Template](GLOSSARY.md#intention-sentence-template) · [IntentionSentence](GLOSSARY.md#intentionsentence) · [Live Search](GLOSSARY.md#live-search)
 

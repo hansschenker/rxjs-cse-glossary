@@ -26,6 +26,18 @@ If the first search were still running at 700 ms, `switchMap` would unsubscribe 
 
 Change one requirement. Every keystroke should immediately invalidate the previous search. Which step now needs to see the raw input? Compare [TIM.Quiet](./index.md#tim-quiet-wait-for-quietness) with [CON.Latest](./index.md#con-latest-replace-with-latest) and revisit [the Live Search example](https://github.com/hansschenker/rxjs-cse/blob/main/examples/live-search.md).
 
+## Did the previous search stop?
+
+[Essential Statement 211](./statements.md#statement-211) connects a business rule to the evidence needed to check it. This time, **start each search immediately**. A starts at 10 ms. B replaces it at 20 ms. The display shows B at 40 ms. A would have answered at 70 ms.
+
+If the display stays silent at 70 ms, do we know that A was disconnected?
+
+::: details Check your prediction
+No. A filter could hide A’s reply while the search keeps running. Check that A’s connection ends at 20 ms as well as checking the display at 70 ms. To establish that the server stopped working, we would need separate evidence from the search adapter.
+:::
+
+Follow the [acceptance demonstration](https://github.com/hansschenker/rxjs-cse/blob/fd48d7be383382d8aa6f25c8986513c9740ff0a5/GOAL.md#acceptance-demonstration) from the original requirement to the expected results.
+
 ## Making behavior explicit in operator names
 
 You already know `merge`, `map` and `All`. What can you predict when you see them together in [`mergeMapAll`](./index.md#mergemapall), our proposed teaching name for `mergeMap`?

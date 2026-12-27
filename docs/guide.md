@@ -104,6 +104,22 @@ Five bikes leave each station. Will both displays still agree?
 [Follow the derivation in ALG-09](https://github.com/hansschenker/rxjs-algebra-of-programming/blob/6d7a943879fdb596ac586a963d27cd34184a8a95/chapters/ALG-09.md#deriving-the-minimum-segment-sum). The first `scan` keeps the smallest sum ending here. The second keeps the record across all endings. What changes if the second operator is a seeded `reduce` and we omit the opening `startWith(0)`?
 :::
 
+## Can one operator teach us four more?
+
+[Statement 217](./statements.md#statement-217) asks us to look for relationships. With `reduce`, imagine a reader who updates a private note after every reading and shows it at closing. The sensor sends 4, 2 and 7. How could you use that note to implement `count`, `min`, `max` or `toArray`?
+
+::: details Check your prediction
+The counter starts at 0 and reaches 3. The smallest and largest readings start with 4 and finish at 2 and 7. The collector starts with an empty array and finishes with [4, 2, 7].
+
+On an empty day only the counter and collector have answers. They deliver 0 and an empty array. Both selectors simply complete. [Statement 218](./statements.md#statement-218) links this exercise to [the implementation table](https://github.com/hansschenker/rxjs-algebra-of-programming/blob/fe5064da70fcf994f58aaa9022e2815978f887a1/chapters/ALG-10.md#1-the-algebra-already-implemented-in-rxjs).
+:::
+
+[Statement 219](./statements.md#statement-219) takes us back to Bird. The station opens with eight bikes and reports no changes. What does `scan(add, 8)` followed by `last()` deliver at closing?
+
+::: details Check your prediction
+An `EmptyError`. The seed was never displayed. Place `startWith(8)` between `scan` and `last` to include the opening state. Putting it before `scan` would add eight more bikes. [Test the seeded reduction law](https://github.com/hansschenker/rxjs-algebra-of-programming/blob/fe5064da70fcf994f58aaa9022e2815978f887a1/chapters/ALG-10.md#4-the-seeded-reduction-law).
+:::
+
 ## Find the right starting point
 
 - Search the [glossary](./index.md) for a name, an alias or part of a definition. Select a term’s title to get a direct link.

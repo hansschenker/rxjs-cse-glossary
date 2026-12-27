@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [216 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [219 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **216 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **219 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -324,3 +324,9 @@ Follow [the same two sensors through five coordination rules](https://github.com
 [Essential Statement 216](ESSENTIAL-STATEMENTS.md#richard-bird-and-the-theory-of-lists) connects Bird’s list calculus to the [Algebra of Reactive Computation](GLOSSARY.md#algebra-of-reactive-computation). A bike station opens with eight bikes and closes with ten. How could it have lost seven bikes between two reports?
 
 [Derive the minimum segment sum in ALG-09](https://github.com/hansschenker/rxjs-algebra-of-programming/blob/6d7a943879fdb596ac586a963d27cd34184a8a95/chapters/ALG-09.md#deriving-the-minimum-segment-sum). Follow the two rows of state to see why a return of two bikes changes the next calculation even while the displayed record stays the same.
+
+## The Algebra Already Implemented in RxJS
+
+[Essential Statements 217–219](ESSENTIAL-STATEMENTS.md#the-algebra-already-implemented-in-rxjs) suggest a teaching order. Read the [implementation table in ALG-10](https://github.com/hansschenker/rxjs-algebra-of-programming/blob/fe5064da70fcf994f58aaa9022e2815978f887a1/chapters/ALG-10.md#1-the-algebra-already-implemented-in-rxjs) from the middle column back to the first. Teach `reduce`, then let learners derive `count`, `min`, `max` and `toArray`.
+
+Give each reader 4, 2 and 7. What must each remember? Now close the source without sending a reading. [Check the four answers](https://github.com/hansschenker/rxjs-algebra-of-programming/blob/fe5064da70fcf994f58aaa9022e2815978f887a1/chapters/ALG-10.md#2-teach-reduce-first) and use the [seeded reduction law](https://github.com/hansschenker/rxjs-algebra-of-programming/blob/fe5064da70fcf994f58aaa9022e2815978f887a1/chapters/ALG-10.md#4-the-seeded-reduction-law) to explain why the opening value matters.

@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [215 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [216 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **215 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **216 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -318,3 +318,9 @@ Then give Ayşe’s phone a cached copy of message 42. How can the same ordering
 [Essential Statement 215](ESSENTIAL-STATEMENTS.md#static-coordination) asks which two readings belong together. Sensor A reports at frames 1 and 4. Sensor B reports at 2 and 6. When A sends its second reading, `combineLatest` pairs it immediately with B’s first. `zip` waits until frame 6 for B’s second reading. `forkJoin` waits until the last sensor finishes at frame 10 and uses their final readings.
 
 Follow [the same two sensors through five coordination rules](https://github.com/hansschenker/rxjs-rag/blob/adf3cc50a8c3719ce2932fe2782fbc39ec39eac6/docs/SRC-04.md#two-inputs-five-results) and predict when each result completes.
+
+## Richard Bird and the Theory of Lists
+
+[Essential Statement 216](ESSENTIAL-STATEMENTS.md#richard-bird-and-the-theory-of-lists) connects Bird’s list calculus to the [Algebra of Reactive Computation](GLOSSARY.md#algebra-of-reactive-computation). A bike station opens with eight bikes and closes with ten. How could it have lost seven bikes between two reports?
+
+[Derive the minimum segment sum in ALG-09](https://github.com/hansschenker/rxjs-algebra-of-programming/blob/6d7a943879fdb596ac586a963d27cd34184a8a95/chapters/ALG-09.md#deriving-the-minimum-segment-sum). Follow the two rows of state to see why a return of two bikes changes the next calculation even while the displayed record stays the same.

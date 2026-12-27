@@ -92,6 +92,18 @@ In RxJS, `take(2)` delivers A and B, completes and closes its connection. The ob
 
 [Explore all nine lessons on behavioral roots](https://github.com/hansschenker/rxjs-operator-renaming/blob/c8f5d44e2f2184c5be88e60abb2e41dde95ee74c/naming-lessons.md#behavioral-roots), then try the [Naming Test](https://github.com/hansschenker/rxjs-operator-renaming/blob/c8f5d44e2f2184c5be88e60abb2e41dde95ee74c/practical-naming.md#naming-test). The test keeps the familiar spelling `mergeMap`. Reading it aloud as `mergeMapAll` makes the flattening step audible.
 
+## Can the display forget a return?
+
+[Essential Statement 216](./statements.md#statement-216) connects Richard Bird’s theory of lists with the [Algebra of Reactive Computation](./index.md#algebra-of-reactive-computation). Two bike stations report their changes. Station A sends +3, −4. Station B sends +3, −4, +2. Both display −4 as their largest fall so far.
+
+Five bikes leave each station. Will both displays still agree?
+
+::: details Check your prediction
+**No.** At A, the new departure extends a fall of four to a fall of nine. At B, two bikes came back, so the same departure extends a fall of two to a fall of seven. The old record hid the difference.
+
+[Follow the derivation in ALG-09](https://github.com/hansschenker/rxjs-algebra-of-programming/blob/6d7a943879fdb596ac586a963d27cd34184a8a95/chapters/ALG-09.md#deriving-the-minimum-segment-sum). The first `scan` keeps the smallest sum ending here. The second keeps the record across all endings. What changes if the second operator is a seeded `reduce` and we omit the opening `startWith(0)`?
+:::
+
 ## Find the right starting point
 
 - Search the [glossary](./index.md) for a name, an alias or part of a definition. Select a term’s title to get a direct link.

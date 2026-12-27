@@ -134,6 +134,21 @@ The theme is **State**. Both readers accumulate changes by addition, starting at
 
 [Statement 222](./statements.md#statement-222) invites you to try the same method with another theme. Use [Lesson 9](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/aa960f3190050ce5fb2be3355883bdb60e582cbf/lessons/09-theme-based-teaching.md#the-teaching-hierarchy) to ask which search may answer when two requests compete. Find the question in [the 21 Main Themes](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/aa960f3190050ce5fb2be3355883bdb60e582cbf/lessons/09-theme-based-teaching.md#21-main-themes) before looking up the operator.
 
+## What happens when a hundred readers retry together?
+
+[Statement 223](./statements.md#statement-223) connects three levels of composition. Start with [Odersky’s counter](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/a011f00f5c84cfadb6115cb7f0ba13c9ed9a977b/lessons/CF-30-odersky.md#from-a-button-to-a-sequence-of-counts). Which function counts a press? What lets a second view join after the first press and still announce the third?
+
+Now apply [Statement 224](./statements.md#statement-224) to [the 100-reader experiment](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/a011f00f5c84cfadb6115cb7f0ba13c9ed9a977b/lessons/CF-30-odersky.md#the-100-reader-experiment). All history requests fail at 52 ms. Each reader retries once. Ten readers wait 25 ms, ten wait 26 ms and so on through 34 ms. Predict the busiest millisecond and the time of the last direct reply. D43 becomes readable four milliseconds after each retry starts.
+
+<details>
+<summary>Check the two predictions</summary>
+
+Ten retries start in each millisecond from 77 through 86. The last D43 appears at 90 ms. Every live group message G2 still appears at 72 ms. Starting all 100 retries at 77 ms instead would bring the last D43 forward to 81 ms in this simulation.
+
+</details>
+
+[Statement 225](./statements.md#statement-225) asks us to consider what keeps a system responsive. Our experiment changes the demand on the service and holds the reply time fixed. What would you measure on the server to show that it added capacity as traffic rose and released it as traffic fell?
+
 ## Find the right starting point
 
 - Search the [glossary](./index.md) for a name, an alias or part of a definition. Select a term’s title to get a direct link.

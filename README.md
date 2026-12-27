@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [222 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [225 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **222 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **225 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -338,3 +338,9 @@ Give each reader 4, 2 and 7. What must each remember? Now close the source witho
 **Theme → Strategy → Policy → Parameterization → Operator**
 
 The dispatcher wants the bike count after every change. The accountant asks for it only at closing. Both start with eight. Changes of +3, −2 and +1 arrive at 10, 20 and 30 ms. The station closes at 40 ms. Which step in [the teaching hierarchy](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/aa960f3190050ce5fb2be3355883bdb60e582cbf/lessons/09-theme-based-teaching.md#the-teaching-hierarchy) gives them different answers at 35 ms? Try case 1 in the [offline practice cards](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/raw/aa960f3190050ce5fb2be3355883bdb60e582cbf/labs/09/Theme-Cards.html).
+
+## Martin Odersky and the Reactive Manifesto
+
+[Essential Statements 223–225](ESSENTIAL-STATEMENTS.md#martin-odersky-and-the-reactive-manifesto) follow [three levels of the RxJS course](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/a011f00f5c84cfadb6115cb7f0ba13c9ed9a977b/lessons/CF-30-odersky.md#the-three-level-teaching-model). A function counts a press. Two views share the counts. A hundred readers apply the same recovery rule. Which of these decisions can change the workload of a whole service?
+
+Start with [one ticket reading and a sequence of readings](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/a011f00f5c84cfadb6115cb7f0ba13c9ed9a977b/course-outline.md#level-2--reactive-programming). Then [compare four retry schedules](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/a011f00f5c84cfadb6115cb7f0ba13c9ed9a977b/lessons/CF-30-odersky.md#the-100-reader-experiment). Every reader sees G2 at 72 ms. Why does the last D43 move from 81 to 90 ms when the peak falls from 100 to 10 retries per millisecond?

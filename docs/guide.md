@@ -149,6 +149,21 @@ Ten retries start in each millisecond from 77 through 86. The last D43 appears a
 
 [Statement 225](./statements.md#statement-225) asks us to consider what keeps a system responsive. Our experiment changes the demand on the service and holds the reply time fixed. What would you measure on the server to show that it added capacity as traffic rose and released it as traffic fell?
 
+## Can a lookup finish before its Branch connects?
+
+In the [Earthquakes experiment](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/21434707b3c1173cab3e621bf0cf56e3d9e4605a/lessons/earthquakes.md), report A arrives at 0 ms. Its country lookup takes 300 ms. B arrives at 100 ms and takes 50 ms. Use [Statement 226](./statements.md#statement-226) to predict when B starts and when it reaches the reader. Keep `concatAll` in both runs.
+
+<details>
+<summary>Compare two ways to create the same Branch</summary>
+
+When each report starts its lookup immediately, B finishes at 150 ms. Its completed answer waits until A finishes at 300 ms. A appears first, followed by B at the same instant. When the [source](./index.md#source-creation) waits for a [connection](./index.md#connection), B starts at 300 ms and reaches the reader at 350 ms.
+
+Close the reader at 120 ms instead. The service finishes both jobs in the first run and only A in the second. Neither run displays a reply. Which observation would reveal the difference if the service charged for each job it started?
+
+</details>
+
+Follow the [two Scala repositories](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/21434707b3c1173cab3e621bf0cf56e3d9e4605a/lessons/earthquakes.md#two-scala-repositories) and try the [third-report assignment](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/21434707b3c1173cab3e621bf0cf56e3d9e4605a/lessons/earthquakes.md#assignment-for-a-third-report) to check the same [flattening policy](./index.md#flattening-policy) with a longer queue.
+
 ## Find the right starting point
 
 - Search the [glossary](./index.md) for a name, an alias or part of a definition. Select a term’s title to get a direct link.

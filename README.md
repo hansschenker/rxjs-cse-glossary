@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [219 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [222 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **219 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **222 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -330,3 +330,11 @@ Follow [the same two sensors through five coordination rules](https://github.com
 [Essential Statements 217–219](ESSENTIAL-STATEMENTS.md#the-algebra-already-implemented-in-rxjs) suggest a teaching order. Read the [implementation table in ALG-10](https://github.com/hansschenker/rxjs-algebra-of-programming/blob/fe5064da70fcf994f58aaa9022e2815978f887a1/chapters/ALG-10.md#1-the-algebra-already-implemented-in-rxjs) from the middle column back to the first. Teach `reduce`, then let learners derive `count`, `min`, `max` and `toArray`.
 
 Give each reader 4, 2 and 7. What must each remember? Now close the source without sending a reading. [Check the four answers](https://github.com/hansschenker/rxjs-algebra-of-programming/blob/fe5064da70fcf994f58aaa9022e2815978f887a1/chapters/ALG-10.md#2-teach-reduce-first) and use the [seeded reduction law](https://github.com/hansschenker/rxjs-algebra-of-programming/blob/fe5064da70fcf994f58aaa9022e2815978f887a1/chapters/ALG-10.md#4-the-seeded-reduction-law) to explain why the opening value matters.
+
+## Theme-Based Teaching of RxJS
+
+[Essential Statements 220–222](ESSENTIAL-STATEMENTS.md#theme-based-teaching-of-rxjs) introduce a teaching order for [21 Main Themes](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/aa960f3190050ce5fb2be3355883bdb60e582cbf/lessons/09-theme-based-teaching.md#21-main-themes) in the RxJS Deep Dive course.
+
+**Theme → Strategy → Policy → Parameterization → Operator**
+
+The dispatcher wants the bike count after every change. The accountant asks for it only at closing. Both start with eight. Changes of +3, −2 and +1 arrive at 10, 20 and 30 ms. The station closes at 40 ms. Which step in [the teaching hierarchy](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/aa960f3190050ce5fb2be3355883bdb60e582cbf/lessons/09-theme-based-teaching.md#the-teaching-hierarchy) gives them different answers at 35 ms? Try case 1 in the [offline practice cards](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/raw/aa960f3190050ce5fb2be3355883bdb60e582cbf/labs/09/Theme-Cards.html).

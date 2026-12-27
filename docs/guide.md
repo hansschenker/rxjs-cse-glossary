@@ -120,6 +120,20 @@ On an empty day only the counter and collector have answers. They deliver 0 and 
 An `EmptyError`. The seed was never displayed. Place `startWith(8)` between `scan` and `last` to include the opening state. Putting it before `scan` would add eight more bikes. [Test the seeded reduction law](https://github.com/hansschenker/rxjs-algebra-of-programming/blob/fe5064da70fcf994f58aaa9022e2815978f887a1/chapters/ALG-10.md#4-the-seeded-reduction-law).
 :::
 
+## Can you choose an operator without seeing its name?
+
+[Statement 220](./statements.md#statement-220) suggests starting with a theme. A station opens with eight bikes. Changes of +3, −2 and +1 arrive at 10, 20 and 30 ms. The dispatcher wants every update. The accountant wants one report at 40 ms when the station closes.
+
+What has each reader seen at 35 ms? Before naming an operator, identify the [strategy](./index.md#strategy-before-implementation), [policy](./index.md#policy) and [parameters](./index.md#parameterization).
+
+::: details Check your prediction
+The theme is **State**. Both readers accumulate changes by addition, starting at eight. The dispatcher has received 11, 9 and 10. The accountant has received nothing yet. The delivery policy changes. The dispatcher uses `scan(add, 8)` and the accountant uses `reduce(add, 8)`.
+
+[Statement 221](./statements.md#statement-221) connects the idea to its implementation. Change the closing time, keep the reader connected and predict when the accountant receives 10.
+:::
+
+[Statement 222](./statements.md#statement-222) invites you to try the same method with another theme. Use [Lesson 9](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/aa960f3190050ce5fb2be3355883bdb60e582cbf/lessons/09-theme-based-teaching.md#the-teaching-hierarchy) to ask which search may answer when two requests compete. Find the question in [the 21 Main Themes](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/aa960f3190050ce5fb2be3355883bdb60e582cbf/lessons/09-theme-based-teaching.md#21-main-themes) before looking up the operator.
+
 ## Find the right starting point
 
 - Search the [glossary](./index.md) for a name, an alias or part of a definition. Select a term’s title to get a direct link.

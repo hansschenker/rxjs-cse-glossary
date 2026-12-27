@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [214 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [215 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **214 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **215 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -312,3 +312,9 @@ Start with [62 behavioral roots](https://github.com/hansschenker/rxjs-operator-r
 [Essential Statements 213–214](ESSENTIAL-STATEMENTS.md#the-structure-of-reactive-values) revisit the 100-message chat in [CF-30](https://github.com/hansschenker/rxjs-cf/blob/39783dcddd016f76ffef7d701bdf76e37bb33079/docs/CF-30.md). Ayşe’s history request fails at 52 ms. Can she still read the next group message at 72 ms? Follow the live connection to see how [reactive architecture](GLOSSARY.md#reactive-architecture) affects the answer.
 
 Then give Ayşe’s phone a cached copy of message 42. How can the same ordering rule release 43 one millisecond earlier? Use [Value, Means and Form](GLOSSARY.md#structure-of-reactive-values) to explain what changed for Ayşe and what the developers could leave alone.
+
+## Static Coordination
+
+[Essential Statement 215](ESSENTIAL-STATEMENTS.md#static-coordination) asks which two readings belong together. Sensor A reports at frames 1 and 4. Sensor B reports at 2 and 6. When A sends its second reading, `combineLatest` pairs it immediately with B’s first. `zip` waits until frame 6 for B’s second reading. `forkJoin` waits until the last sensor finishes at frame 10 and uses their final readings.
+
+Follow [the same two sensors through five coordination rules](https://github.com/hansschenker/rxjs-rag/blob/adf3cc50a8c3719ce2932fe2782fbc39ec39eac6/docs/SRC-04.md#two-inputs-five-results) and predict when each result completes.

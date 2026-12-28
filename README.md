@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [227 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [228 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **227 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **228 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -356,3 +356,9 @@ Try the [Earthquakes worksheet](https://github.com/hansschenker/rxjs-deep-dive-c
 [Essential Statement 227](ESSENTIAL-STATEMENTS.md#principles-of-reactive-programming-in-rxjs) puts [Intuition → Specification → Verification](GLOSSARY.md#intuition-specification-verification) into practice. In the [five-chapter curriculum](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/672e4e1c81c83501cd4bc81d7d54eb1d38540495/lessons/principles.md), two counters receive 2 and 3. Move the Finish signal across the reduction. Both displays close at 25 ms. Which one prints 5?
 
 In the [final assignment](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/672e4e1c81c83501cd4bc81d7d54eb1d38540495/assignments/100-readers.md), 100 inboxes must recover a reply by 85 ms with at most 20 retry starts per millisecond. Choose a schedule. Then move the deadline to 84 ms. Can every reader still get the reply in time?
+
+## Pict and RxJS
+
+[Essential Statement 228](ESSENTIAL-STATEMENTS.md#pict-and-rxjs) connects [RxJS as a DSL](GLOSSARY.md#rxjs-as-a-dsl) with the picture language [Pict](https://docs.racket-lang.org/rhombus-pict/index.html). Two fish side by side form another picture. Two Observable sequences merged together form another Observable sequence. Each result can become the next input.
+
+In the [RxJS Animation Lab](https://netxpert.ch/rxjs-animations/#replacement), press **Replay**. A sea urchin replaces a fish in two tanks. Why do the spines stick out of only one? [Follow the measurements](https://github.com/hansschenker/rxjs-animations/blob/503d50ffdd140a368437c0813fcb4e7b678180af/docs/pict-and-rxjs.md) as the picture changes.

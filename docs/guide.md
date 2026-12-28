@@ -179,6 +179,21 @@ At 85 ms, the last acceptable start is 81 ms. Start 20 readers at each of 77, 78
 
 [Follow the five chapters](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/672e4e1c81c83501cd4bc81d7d54eb1d38540495/lessons/principles.md) from the counter’s first decision through transformation, concurrency, communication and lifecycle. For each prediction, identify the [observation that would disprove it](./index.md#verification-obligation).
 
+## Will the sea urchin fit?
+
+[Statement 228](./statements.md#statement-228) connects two ways of composing descriptions. Pict lets us turn a fish and a tank into a single picture. RxJS lets us turn a sequence of playback commands into a sequence of moments at which to draw it.
+
+Open [Replacement in the RxJS Animation Lab](https://netxpert.ch/rxjs-animations/#replacement) and press **Reset**. A 144 × 72 fish has 20 units of water on each side. A 196 × 196 sea urchin will replace it. Predict the final dimensions of each tank, then press **Play**.
+
+<details>
+<summary>Check the two measurements</summary>
+
+The left tank keeps its original measurements, 184 × 112. The right tank remembers how its dimensions depend on its occupant. It adds 40 to the new width and height, giving 236 × 236. Drag the slider backwards. The same moment determines the size of the animal and the glass around it.
+
+</details>
+
+Read [how the picture is rebuilt](https://github.com/hansschenker/rxjs-animations/blob/503d50ffdd140a368437c0813fcb4e7b678180af/docs/pict-and-rxjs.md) or return to [composition](./index.md#composition).
+
 ## Find the right starting point
 
 - Search the [glossary](./index.md) for a name, an alias or part of a definition. Select a term’s title to get a direct link.

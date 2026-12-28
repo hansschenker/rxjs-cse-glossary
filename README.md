@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [226 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [227 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **226 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **227 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -350,3 +350,9 @@ Start with [one ticket reading and a sequence of readings](https://github.com/ha
 [Essential Statement 226](ESSENTIAL-STATEMENTS.md#branch-connection-and-the-start-of-work) separates [flattening policy](GLOSSARY.md#flattening-policy) from [source creation](GLOSSARY.md#source-creation). The second country lookup takes 50 ms. How can it finish at 150 ms when its Branch connects at 300 ms?
 
 Try the [Earthquakes worksheet](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/21434707b3c1173cab3e621bf0cf56e3d9e4605a/lessons/earthquakes.md#worksheet--four-observations) with `concatAll`. Change only when work starts. Close the reader at 120 ms and compare the jobs that finish with the replies the reader receives.
+
+## Principles of Reactive Programming in RxJS
+
+[Essential Statement 227](ESSENTIAL-STATEMENTS.md#principles-of-reactive-programming-in-rxjs) puts [Intuition → Specification → Verification](GLOSSARY.md#intuition-specification-verification) into practice. In the [five-chapter curriculum](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/672e4e1c81c83501cd4bc81d7d54eb1d38540495/lessons/principles.md), two counters receive 2 and 3. Move the Finish signal across the reduction. Both displays close at 25 ms. Which one prints 5?
+
+In the [final assignment](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/672e4e1c81c83501cd4bc81d7d54eb1d38540495/assignments/100-readers.md), 100 inboxes must recover a reply by 85 ms with at most 20 retry starts per millisecond. Choose a schedule. Then move the deadline to 84 ms. Can every reader still get the reply in time?

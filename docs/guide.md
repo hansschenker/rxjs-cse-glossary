@@ -164,6 +164,21 @@ Close the reader at 120 ms instead. The service finishes both jobs in the first 
 
 Follow the [two Scala repositories](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/21434707b3c1173cab3e621bf0cf56e3d9e4605a/lessons/earthquakes.md#two-scala-repositories) and try the [third-report assignment](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/21434707b3c1173cab3e621bf0cf56e3d9e4605a/lessons/earthquakes.md#assignment-for-a-third-report) to check the same [flattening policy](./index.md#flattening-policy) with a longer queue.
 
+## How much difference can one millisecond make?
+
+[Statement 227](./statements.md#statement-227) asks us to change one condition. In the [100-reader assignment](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/672e4e1c81c83501cd4bc81d7d54eb1d38540495/assignments/100-readers.md), the earliest retry starts at 77 ms. A reply becomes readable four milliseconds after its retry starts. At most 20 readers may retry in any one millisecond.
+
+All 100 readers must see the reply by 85 ms. What changes if the deadline moves to 84 ms?
+
+<details>
+<summary>Count the available start times</summary>
+
+At 85 ms, the last acceptable start is 81 ms. Start 20 readers at each of 77, 78, 79, 80 and 81 ms. With the earlier deadline, the last group would arrive late. Only 80 readers can meet it under these conditions. The live group message still arrives for everyone at 72 ms.
+
+</details>
+
+[Follow the five chapters](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/672e4e1c81c83501cd4bc81d7d54eb1d38540495/lessons/principles.md) from the counter’s first decision through transformation, concurrency, communication and lifecycle. For each prediction, identify the [observation that would disprove it](./index.md#verification-obligation).
+
 ## Find the right starting point
 
 - Search the [glossary](./index.md) for a name, an alias or part of a definition. Select a term’s title to get a direct link.

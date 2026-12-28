@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [234 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [237 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **234 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **237 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -376,3 +376,9 @@ At the [ticket desk](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/b
 [Essential Statements 232–234](ESSENTIAL-STATEMENTS.md#concurrency-policies-and-their-scope) ask which commands must wait for one another. In [Why did Bern come back?](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/067cf6ce3da74f5efd93646649eadaf642dc095a/chapters/saved-stations.md), a traveller saves Bern twice, removes it, then saves Basel. Each write takes 100 ms. How can a removal overtake an earlier save?
 
 [CF-31](https://github.com/hansschenker/rxjs-cf/blob/6d00d3510639b776df4fd953dabe6a1a630842b2/docs/CF-31.md) keeps the same four commands and changes who shares a queue. Try one queue per kind of operation, one for everything and one per station. Two runs leave just Basel on screen. **When did the Basel write start?**
+
+## 10 Rules for Functional Reactive Programming
+
+[Essential Statements 235–237](ESSENTIAL-STATEMENTS.md#10-rules-for-functional-reactive-programming) follow one FizzBuzz rule from a single number to a sequence. The [course lesson](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/8e6618c55d1a3eb95bb4bf1a954114856d81a9d7/lessons/06-functional-reactive-programming.md) asks what `map` can decide from the current number and what `scan` must remember.
+
+Anna saves her first result, **Fizz**. After Ben plays three rounds, Anna’s first array contains six answers. [Why did the second reader start at four?](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/28caf83560fbb9435ec9afa7d45f7639244abc75/chapters/fizz-buzz.md) Try the three experiments. Which change gives Ben a fresh start? Which one also preserves Anna’s first result?

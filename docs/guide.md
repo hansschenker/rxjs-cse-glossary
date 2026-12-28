@@ -230,6 +230,18 @@ At 100 ms the first save shows Bern as **Work** and the waiting save starts. The
 
 Apply [Statement 234](./statements.md#statement-234) by keeping the traveller’s actions and timing fixed. Try a single queue, then a queue per station. Both leave Basel as the only saved station. Predict when its write starts in each run, then [check the start times](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/067cf6ce3da74f5efd93646649eadaf642dc095a/chapters/saved-stations.md#verification).
 
+## Can a saved answer change after the game ends?
+
+[Statement 235](./statements.md#statement-235) asks us to separate a calculation from its timing. Give Anna the numbers 3, 5 and 15 in a single burst, then one per second. [Statement 237](./statements.md#statement-237) helps us name the two jobs. The FizzBuzz function decides what each number means. `map` applies it as the numbers arrive.
+
+Now let `scan` keep a history. Anna saves the first array she receives. After her game ends, Ben subscribes to the same description and plays the same three rounds. Each reader sees history lengths of 1, 2 and 3. **How many answers are in Anna’s first array now?**
+
+::: details Compare the three histories
+With one array for both games, Ben sees 4, 5 and 6. We can rule that version out. A fresh array per subscription lets each reader start at 1, but appending in place leaves three answers in Anna’s first array. Returning a new array on every update leaves just one, **Fizz**. The lengths at delivery alone cannot tell these last two versions apart.
+:::
+
+Use [Statement 236](./statements.md#statement-236) to check two promises separately. Does Ben start fresh? Does Anna keep her original result? Work through the [ten rules and three experiments](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/8e6618c55d1a3eb95bb4bf1a954114856d81a9d7/lessons/06-functional-reactive-programming.md) and [compare the recorded results](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/28caf83560fbb9435ec9afa7d45f7639244abc75/chapters/fizz-buzz.md#verification--ask-twice).
+
 ## Find the right starting point
 
 - Search the [glossary](./index.md) for a name, an alias or part of a definition. Select a term’s title to get a direct link.

@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [237 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [240 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **237 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **240 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -157,7 +157,7 @@ In the [four runs at 25 ms](https://github.com/hansschenker/rxjs-cf/blob/4795b13
 
 The glossary includes our own vocabulary, proposed teaching names and established concepts that help explain the projects. A source link points to a document or passage at the revision reviewed. It establishes usage or context. Historical priority across repositories and conversations remains open. The [CF-01 to CF-21 synthesis](https://github.com/hansschenker/rxjs-cf/blob/4795b1346152e3deb49566bbb2aad4324fa59181/docs/CF-01-21-INSIGHTS.md) connects the chapters. [CF-07](https://github.com/hansschenker/rxjs-cf/blob/4795b1346152e3deb49566bbb2aad4324fa59181/docs/CF-07.md) covers subscription lifetimes.
 
-125 statements marked *Discussion* preserve the wording of our conversations. The other 89 come from the linked texts. The [proposed operator names](TOPICS.md#proposed-operator-names) help with discovery. For example, `gateLatestAfterSilence` is a discussion label for `debounceTime`. The [operator index](OPERATORS.md) identifies the actual exports.
+151 statements marked *Discussion* preserve the wording of our conversations. The other 89 come from the linked texts. The [proposed operator names](TOPICS.md#proposed-operator-names) help with discovery. For example, `gateLatestAfterSilence` is a discussion label for `debounceTime`. The [operator index](OPERATORS.md) identifies the actual exports.
 
 ## Maintaining the glossary
 
@@ -382,3 +382,9 @@ At the [ticket desk](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/b
 [Essential Statements 235–237](ESSENTIAL-STATEMENTS.md#10-rules-for-functional-reactive-programming) follow one FizzBuzz rule from a single number to a sequence. The [course lesson](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/8e6618c55d1a3eb95bb4bf1a954114856d81a9d7/lessons/06-functional-reactive-programming.md) asks what `map` can decide from the current number and what `scan` must remember.
 
 Anna saves her first result, **Fizz**. After Ben plays three rounds, Anna’s first array contains six answers. [Why did the second reader start at four?](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/28caf83560fbb9435ec9afa7d45f7639244abc75/chapters/fizz-buzz.md) Try the three experiments. Which change gives Ben a fresh start? Which one also preserves Anna’s first result?
+
+## Higher-Order Functions and Combinators
+
+[Essential Statements 238–240](ESSENTIAL-STATEMENTS.md#higher-order-functions-and-combinators) ask two questions about a function. **Does it accept or return a function? What does it combine?** In the [course lesson](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/70b40c3658b2dbb5b384a4512514764e4ba9d865/lessons/higher-order-functions-and-combinators.md#parser-combinators-and-observable-combinators), parser combinators build parsers from simpler parsers. Observable combinators such as `merge` build Observables from other Observables. Standalone `pipe` combines operators into another operator.
+
+[Two queries, three pairs](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/acbe8b7a7bb88cf9eb828fd2b87b25c65e7b5370/chapters/02-linq.md#is-a-combinator-always-a-higher-order-function) follows a station display. Bern is the second and final query. Why can switching to French still change the display?

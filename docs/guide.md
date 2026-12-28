@@ -242,6 +242,16 @@ With one array for both games, Ben sees 4, 5 and 6. We can rule that version out
 
 Use [Statement 236](./statements.md#statement-236) to check two promises separately. Does Ben start fresh? Does Anna keep her original result? Work through the [ten rules and three experiments](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/8e6618c55d1a3eb95bb4bf1a954114856d81a9d7/lessons/06-functional-reactive-programming.md) and [compare the recorded results](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/28caf83560fbb9435ec9afa7d45f7639244abc75/chapters/fizz-buzz.md#verification--ask-twice).
 
+## Can two queries produce three display updates?
+
+The station team wants the first two queries starting with **Ber**. Try [Statement 238](./statements.md#statement-238) by passing `startingWith('Ber')` to `stationQueries`. For [Statement 239](./statements.md#statement-239), look for two kinds of composition. Standalone `pipe` combines the query rule and `take(2)` into one operator. Then `combineLatest` pairs each query with a language and updates the pair whenever either source changes.
+
+Connect one display with German selected. Ber arrives at 90 ms and Bern at 230 ms. The traveller switches to French at 240 ms. **Which connection did the second query close?**
+
+Only the query connection closed. The language connection stayed open, so the display pairs Bern with French. [Follow the three pairs](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/acbe8b7a7bb88cf9eb828fd2b87b25c65e7b5370/chapters/02-linq.md#is-a-combinator-always-a-higher-order-function), then move `take(2)` after `combineLatest`. What does the limit count now?
+
+[Statement 240](./statements.md#statement-240) connects this experiment to an embedded DSL. In the [course lesson](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/70b40c3658b2dbb5b384a4512514764e4ba9d865/lessons/higher-order-functions-and-combinators.md), find the words the station team supplied and the operations RxJS already provided.
+
 ## Find the right starting point
 
 - Search the [glossary](./index.md) for a name, an alias or part of a definition. Select a term’s title to get a direct link.

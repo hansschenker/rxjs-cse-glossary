@@ -194,6 +194,28 @@ The left tank keeps its original measurements, 184 × 112. The right tank rememb
 
 Read [how the picture is rebuilt](https://github.com/hansschenker/rxjs-animations/blob/503d50ffdd140a368437c0813fcb4e7b678180af/docs/pict-and-rxjs.md) or return to [composition](./index.md#composition).
 
+## Does one search justify a receipt?
+
+[Statement 229](./statements.md#statement-229) describes RxJS as a language for reactive computation. [Statement 230](./statements.md#statement-230) shows how we can extend its vocabulary. With `pipe(map(trim), filter(longEnough), take(2))` we define a reusable operator. With `edits$.pipe(firstTwoMatches, toArray())` we apply it to one keyboard and describe a report.
+
+[Statement 231](./statements.md#statement-231) starts with the intention. Imagine two readers at the same ticket desk. The clerk accepts a short receipt at closing time. The auditor needs a full one. We can describe each [business scenario](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/03bdbea982065604cf4f30d75a264cf437d8b4fb/lessons/rxjs-as-a-dsl.md#from-rxjs-to-the-language-of-a-business) using the words of the people who work there.
+
+```ts
+const desk$ = edits$.pipe(usefulStationSearches, receiptForUpTo(2))
+const audit$ = edits$.pipe(usefulStationSearches, receiptForExactly(2))
+```
+
+At 0 ms someone types B. At 40 ms they type Be. Only the second search qualifies. What happens if the keyboard feed completes at 70 ms? What changes if both readers cancel at 70 ms instead?
+
+<details>
+<summary>Compare closing time with leaving early</summary>
+
+On completion the clerk receives a receipt showing Be. The auditor receives none. Both readers see completion. On cancellation neither receives a receipt or a completion notification. The difference is who closed the connection and how.
+
+</details>
+
+[Read the business rules](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/03bdbea982065604cf4f30d75a264cf437d8b4fb/labs/dsl/ticket-desk.mts) · [Run the experiment](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/03bdbea982065604cf4f30d75a264cf437d8b4fb/labs/dsl/README.md) · [Compare the two levels of composition](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/03bdbea982065604cf4f30d75a264cf437d8b4fb/lessons/rxjs-as-a-dsl.md#specification--two-levels-of-composition)
+
 ## Find the right starting point
 
 - Search the [glossary](./index.md) for a name, an alias or part of a definition. Select a term’s title to get a direct link.

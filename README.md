@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [228 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [231 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **228 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **231 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -362,3 +362,11 @@ In the [final assignment](https://github.com/hansschenker/rxjs-deep-dive-course-
 [Essential Statement 228](ESSENTIAL-STATEMENTS.md#pict-and-rxjs) connects [RxJS as a DSL](GLOSSARY.md#rxjs-as-a-dsl) with the picture language [Pict](https://docs.racket-lang.org/rhombus-pict/index.html). Two fish side by side form another picture. Two Observable sequences merged together form another Observable sequence. Each result can become the next input.
 
 In the [RxJS Animation Lab](https://netxpert.ch/rxjs-animations/#replacement), press **Replay**. A sea urchin replaces a fish in two tanks. Why do the spines stick out of only one? [Follow the measurements](https://github.com/hansschenker/rxjs-animations/blob/503d50ffdd140a368437c0813fcb4e7b678180af/docs/pict-and-rxjs.md) as the picture changes.
+
+## RxJS as a DSL for Composing Reactive Computations
+
+[Essential Statements 229–231](ESSENTIAL-STATEMENTS.md#rxjs-as-a-dsl-for-composing-reactive-computations) connect [RxJS as a DSL](GLOSSARY.md#rxjs-as-a-dsl), [composition](GLOSSARY.md#composition) and [choosing behavior from an intention](GLOSSARY.md#intention-driven-navigation). Apply operators to a source and you get another Observable. Combine the operators themselves and you get a rule you can use on another source.
+
+**RxJS gives us a language for describing, composing and executing reactive computations. By naming reusable compositions in the vocabulary of a business, we can build a domain-specific language for expressing that business’s scenarios.**
+
+At the [ticket desk](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/03bdbea982065604cf4f30d75a264cf437d8b4fb/lessons/rxjs-as-a-dsl.md#from-rxjs-to-the-language-of-a-business), a clerk asks for a receipt with **up to two** useful searches. An auditor needs **exactly two**. Which rule releases a receipt when the desk closes after one search? [Run the TypeScript lab](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/03bdbea982065604cf4f30d75a264cf437d8b4fb/labs/dsl/README.md) to compare completion with cancellation at the same moment.

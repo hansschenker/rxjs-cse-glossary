@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [231 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [234 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **231 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **234 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -370,3 +370,9 @@ In the [RxJS Animation Lab](https://netxpert.ch/rxjs-animations/#replacement), p
 **RxJS gives us a language for describing, composing and executing reactive computations. By naming reusable compositions in the vocabulary of a business, we can build a domain-specific language for expressing that business’s scenarios.**
 
 At the [ticket desk](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/03bdbea982065604cf4f30d75a264cf437d8b4fb/lessons/rxjs-as-a-dsl.md#from-rxjs-to-the-language-of-a-business), a clerk asks for a receipt with **up to two** useful searches. An auditor needs **exactly two**. Which rule releases a receipt when the desk closes after one search? [Run the TypeScript lab](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/03bdbea982065604cf4f30d75a264cf437d8b4fb/labs/dsl/README.md) to compare completion with cancellation at the same moment.
+
+## Concurrency Policies and their Scope
+
+[Essential Statements 232–234](ESSENTIAL-STATEMENTS.md#concurrency-policies-and-their-scope) ask which commands must wait for one another. In [Why did Bern come back?](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/067cf6ce3da74f5efd93646649eadaf642dc095a/chapters/saved-stations.md), a traveller saves Bern twice, removes it, then saves Basel. Each write takes 100 ms. How can a removal overtake an earlier save?
+
+[CF-31](https://github.com/hansschenker/rxjs-cf/blob/6d00d3510639b776df4fd953dabe6a1a630842b2/docs/CF-31.md) keeps the same four commands and changes who shares a queue. Try one queue per kind of operation, one for everything and one per station. Two runs leave just Basel on screen. **When did the Basel write start?**

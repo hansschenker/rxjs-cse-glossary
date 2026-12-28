@@ -216,6 +216,20 @@ On completion the clerk receives a receipt showing Be. The auditor receives none
 
 [Read the business rules](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/03bdbea982065604cf4f30d75a264cf437d8b4fb/labs/dsl/ticket-desk.mts) · [Run the experiment](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/03bdbea982065604cf4f30d75a264cf437d8b4fb/labs/dsl/README.md) · [Compare the two levels of composition](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/03bdbea982065604cf4f30d75a264cf437d8b4fb/lessons/rxjs-as-a-dsl.md#specification--two-levels-of-composition)
 
+## Which commands must wait for one another?
+
+[Statement 232](./statements.md#statement-232) asks where an operator acts. [Statement 233](./statements.md#statement-233) asks which commands compete there. Try both questions with the saved stations in [CF-31](https://github.com/hansschenker/rxjs-cf/blob/6d00d3510639b776df4fd953dabe6a1a630842b2/docs/CF-31.md).
+
+Each write starts on connection, takes 100 ms, then replies and completes. A save adds or replaces a label. At 0 ms the traveller saves Bern as **Work**, at 10 ms as **Office**, and at 20 ms removes Bern. At 30 ms they save Basel as **Gym**.
+
+Give saves one queue and removals another. Which stations, if any, are on screen at 150 ms? What changes at 200 ms?
+
+::: details Follow the replies
+At 100 ms the first save shows Bern as **Work** and the waiting save starts. The removal had its own queue, so it started at 20 ms and removed Bern at 120 ms. At 150 ms the list is empty. At 200 ms the second save restores Bern as **Office**.
+:::
+
+Apply [Statement 234](./statements.md#statement-234) by keeping the traveller’s actions and timing fixed. Try a single queue, then a queue per station. Both leave Basel as the only saved station. Predict when its write starts in each run, then [check the start times](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/067cf6ce3da74f5efd93646649eadaf642dc095a/chapters/saved-stations.md#verification).
+
 ## Find the right starting point
 
 - Search the [glossary](./index.md) for a name, an alias or part of a definition. Select a term’s title to get a direct link.

@@ -272,6 +272,21 @@ At 0 ms, the board starts a lookup for Bern. At 10 ms it shows **two bikes** fro
 
 Now select Basel at 15 ms. Each lookup starts on connection and has one reader. The two selections give us a choice because the first lookup is still active. Use [Statement 246](./statements.md#statement-246) to predict whether Bern’s error can still reach the board. [Try the course exercise](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/f3910523cc2b3e975e20c61b053375602cf1a6d7/lessons/future-promise-observable.md#latency-failure-and-multiplicity) with `switchMap`, then `concatMap`. Switching closes Bern’s connection at 15 ms. Queuing keeps Bern active, so an unhandled error at 30 ms ends the workflow before Basel starts.
 
+## Did the board need a second lookup?
+
+Bern reports three bikes or times out at 10 ms. Each additional lookup takes 20 ms. In [the course exercise](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/0bd980b6113bfe6e5d5d8d82433ed0738ac8a8ce/lessons/future-promise-observable.md#the-symmetry-of-success-and-failure), four separate runs end with two bikes. Predict which runs open another connection.
+
+| What the function returns | Bern reports three bikes | Bern times out |
+| --- | --- | --- |
+| [A value](./statements.md#statement-247) | `map` subtracts one known reservation | `recover` supplies the cached count of two |
+| [Another Future](./statements.md#statement-248) | `flatMap` checks reservations before reporting availability | `recoverWith` starts a backup lookup |
+
+Read the Scala Future table by row. The first row gives two bikes at 10 ms, the second at 30 ms. **Could the clock tell you whether Bern timed out?** Either column can produce either time. The recovery functions here match a timeout. Other failures pass through.
+
+[Statement 249](./statements.md#statement-249) gives us the same two questions for RxJS. Which outcome calls our function? What does it return?
+
+[Follow the RxJS example in the book](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/7bdb70a011c4f26a18a80e6821fe02d9d69a15e5/chapters/frp-principles.md#the-symmetry-of-success-and-failure). A `catchError` handler can return `of(2)` or a backup Observable. Both replace the failed sequence. Only the backup needs another lookup in this example.
+
 ## Find the right starting point
 
 - Search the [glossary](./index.md) for a name, an alias or part of a definition. Select a term’s title to get a direct link.

@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [246 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [249 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **246 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **249 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -400,3 +400,9 @@ Anna saves her first result, **Fizz**. After Ben plays three rounds, Anna’s fi
 **The board already shows two bikes. Can the lookup still fail?** [Essential Statements 244–246](ESSENTIAL-STATEMENTS.md#latency-failure-and-multiplicity) compare a Scala Future, a JavaScript Promise and an RxJS Observable. A Future or Promise represents a single outcome that may arrive later. The application decides how to recover from a failure.
 
 [Follow Bern’s bike count in the book](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/f5a751e3079cb29b9d42b243103d017e6f5c103b/chapters/frp-principles.md#latency-failure-and-multiplicity). An Observable can report a cached count and later signal that the refresh failed. [Try the course exercise](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/f3910523cc2b3e975e20c61b053375602cf1a6d7/lessons/future-promise-observable.md#latency-failure-and-multiplicity) with Basel selected while Bern is still checking. Which lookup can update the board next?
+
+## The Symmetry of Success and Failure
+
+[Essential Statements 247–249](ESSENTIAL-STATEMENTS.md#the-symmetry-of-success-and-failure) pair `map` with `recover` and `flatMap` with `recoverWith` on Scala Futures. [Start with the book](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/7bdb70a011c4f26a18a80e6821fe02d9d69a15e5/chapters/frp-principles.md#the-symmetry-of-success-and-failure) and ask two questions. Which outcome calls the function? Does it return a value or another Future?
+
+[Try the course exercise](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/0bd980b6113bfe6e5d5d8d82433ed0738ac8a8ce/lessons/future-promise-observable.md#the-symmetry-of-success-and-failure). Bern’s board shows **two bikes** in four runs. Which runs needed a second lookup? Check the connections to find out.

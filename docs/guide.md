@@ -299,6 +299,18 @@ A station board and a phone receive Bern. Someone switches the board off. The ph
 
 [Try the other ending](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/a526f57d292eb8b22cfd7dbefce1ee7551b34b40/lessons/iterable-to-observable.md#rxjs-experiment). This time the phone receives completion. The final `closed` flags are identical in both runs. To explain the difference, compare the notifications each reader recorded.
 
+## Can you predict a fourth name?
+
+Cover the fourth cell in the [book exercise](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/51e49b15c76e7969723d067277786966d33f229c/chapters/composable-behaviors.md#can-you-predict-the-missing-name). Given `mergeAll`, `mergeMapAll` and `switchAll`, what would you call the policy that projects a query and follows only its latest Branch?
+
+| Ask the reader | Essential Statement | What to check |
+| --- | --- | --- |
+| What disappears if we drop `All`? | [253 · Make the behaviors explicit](./statements.md#statement-253) | The name stops saying that replies from Branches reach one sequence. |
+| Which part carries over from `mergeMapAll`? | [254 · Reuse familiar behaviors](./statements.md#statement-254) | Keep `MapAll`. Change the policy that decides whether Ber may still reply. |
+| What happens at 100 ms? | [255 · Compose the name](./statements.md#statement-255) | The teaching name is `switchMapAll`. RxJS `switchMap` disconnects Ber before projecting Bern. |
+
+[Run the course experiment](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/829c252d507db0a1a788d12ca402174b7a9d18fa/lessons/composable-behaviors.md#verification) or compare the [original and proposed names](https://github.com/hansschenker/rxjs-composable-behaviors/blob/fe91b513f2f8a19c99d6d076c9dcc4b4c8c96791/operator-names.md).
+
 ## Find the right starting point
 
 - Search the [glossary](./index.md) for a name, an alias or part of a definition. Select a term’s title to get a direct link.

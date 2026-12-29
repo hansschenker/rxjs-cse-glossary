@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [252 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [255 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **252 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **255 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -410,3 +410,7 @@ Anna saves her first result, **Fizz**. After Ben plays three rounds, Anna’s fi
 ## From Iterable to Observable
 
 [Essential Statements 250–252](ESSENTIAL-STATEMENTS.md#from-iterable-to-observable) name three roles in a connection. [Follow Erik Meijer’s derivation in six steps](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/a526f57d292eb8b22cfd7dbefce1ee7551b34b40/lessons/iterable-to-observable.md), then [run the station experiment](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/a526f57d292eb8b22cfd7dbefce1ee7551b34b40/lessons/iterable-to-observable.md#rxjs-experiment). The board and the phone both receive Bern. The board leaves before Basel. At the end both connections are closed. **Which reader heard the ending?**
+
+## Composable Behaviors
+
+[Essential Statements 253–255](ESSENTIAL-STATEMENTS.md#composable-behaviors) ask whether a familiar word helps us predict a new combination. Given `mergeAll`, `mergeMapAll` and `switchAll`, which teaching name is missing? [Build it in the book](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/51e49b15c76e7969723d067277786966d33f229c/chapters/composable-behaviors.md#can-you-predict-the-missing-name), then [test the prediction in the course](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/829c252d507db0a1a788d12ca402174b7a9d18fa/lessons/composable-behaviors.md#worksheet). The [value-based](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/51e49b15c76e7969723d067277786966d33f229c/chapters/composable-behaviors.md#value-based-operators) and [time-based](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/51e49b15c76e7969723d067277786966d33f229c/chapters/composable-behaviors.md#time-based-operators) tables pair each original name with its proposed spelling.

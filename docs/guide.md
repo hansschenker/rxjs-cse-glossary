@@ -252,6 +252,18 @@ Only the query connection closed. The language connection stayed open, so the di
 
 [Statement 240](./statements.md#statement-240) connects this experiment to an embedded DSL. In the [course lesson](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/70b40c3658b2dbb5b384a4512514764e4ba9d865/lessons/higher-order-functions-and-combinators.md), find the words the station team supplied and the operations RxJS already provided.
 
+## Which decision can the next input change?
+
+Return to [the first search in this guide](#when-does-an-old-search-become-obsolete). Use [Statement 241](./statements.md#statement-241) to explain the rule before naming an operator. This time every edit immediately invalidates the old search. The next lookup still needs 300 ms of quiet.
+
+[Statement 242](./statements.md#statement-242) asks us to derive the workflow. An edit arrives at 400 ms. Can the earlier reply reach the display at 500 ms? When may the next lookup start?
+
+::: details Check your prediction
+The edit closes the old connection at 400 ms. The reply due at 500 ms cannot reach this display. If no further edit arrives, the next lookup starts at 700 ms. The [book chapter](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/b614181061773584275b52498db3206dc9aaa1cf/chapters/our-third-step.md) shows why the wait belongs inside the Branch that each edit replaces.
+:::
+
+Try [Statement 243](./statements.md#statement-243) with [the Snake exercise](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/833b2731b4bab5af9491ffc1578abfa5b33fd33d/lessons/our-third-step.md). A snake moves right. The player presses **Up**, then **Left**, before the clock ticks. If the first legal turn reserves the next move, which way will it move on the next two ticks? Move the second key between those ticks and predict both moves again.
+
 ## Find the right starting point
 
 - Search the [glossary](./index.md) for a name, an alias or part of a definition. Select a term’s title to get a direct link.

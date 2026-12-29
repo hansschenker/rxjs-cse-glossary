@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [240 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [243 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **240 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **243 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -388,3 +388,9 @@ Anna saves her first result, **Fizz**. After Ben plays three rounds, Anna’s fi
 [Essential Statements 238–240](ESSENTIAL-STATEMENTS.md#higher-order-functions-and-combinators) ask two questions about a function. **Does it accept or return a function? What does it combine?** In the [course lesson](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/70b40c3658b2dbb5b384a4512514764e4ba9d865/lessons/higher-order-functions-and-combinators.md#parser-combinators-and-observable-combinators), parser combinators build parsers from simpler parsers. Observable combinators such as `merge` build Observables from other Observables. Standalone `pipe` combines operators into another operator.
 
 [Two queries, three pairs](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/acbe8b7a7bb88cf9eb828fd2b87b25c65e7b5370/chapters/02-linq.md#is-a-combinator-always-a-higher-order-function) follows a station display. Bern is the second and final query. Why can switching to French still change the display?
+
+## Our Third Step — Discovering the Principles of Reactive Computation
+
+[Essential Statements 241–243](ESSENTIAL-STATEMENTS.md#our-third-step) ask how we learn to reason with RxJS. A traveller changes **Ber** to **Bern** at 400 ms. The next search must wait until 700 ms. **When does the first search lose the right to update the screen?**
+
+[Follow the reasoning in the book](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/b614181061773584275b52498db3206dc9aaa1cf/chapters/our-third-step.md), then [try the course exercise](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/833b2731b4bab5af9491ffc1578abfa5b33fd33d/lessons/our-third-step.md). In Snake, a second key arrives before the next tick. Which decision can that key still change?

@@ -311,6 +311,15 @@ Cover the fourth cell in the [book exercise](https://github.com/hansschenker/rxj
 
 [Run the course experiment](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/829c252d507db0a1a788d12ca402174b7a9d18fa/lessons/composable-behaviors.md#verification) or compare the [original and proposed names](https://github.com/hansschenker/rxjs-composable-behaviors/blob/fe91b513f2f8a19c99d6d076c9dcc4b4c8c96791/operator-names.md).
 
+## Read the operator table in both directions
+
+| Direction | Essential Statement | Try it |
+| --- | --- | --- |
+| Learning | [256 · Read a name as a specification](./statements.md#statement-256) | [Start with `withLatestFrom`](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/5df22ff9f359d382fd212965b9e958ecb7654468/chapters/composable-behaviors.md#one-table-two-directions). Cover **Behavior**. Which input can trigger a new pair? |
+| Construction | [257 · Derive the operator](./statements.md#statement-257) | [Start with a display requirement](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/79cb72592afd9dd63800f6748ac7d3017d167235/lessons/composable-behaviors.md#read-the-table-in-both-directions). Change one part of the teaching name, then look up the RxJS call. |
+
+Both displays finish with Basel in French. Check the moment when only the language changes. That is when the two policies give different answers.
+
 ## Find the right starting point
 
 - Search the [glossary](./index.md) for a name, an alias or part of a definition. Select a term’s title to get a direct link.

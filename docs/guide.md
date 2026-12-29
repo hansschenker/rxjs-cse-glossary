@@ -264,6 +264,14 @@ The edit closes the old connection at 400 ms. The reply due at 500 ms cannot rea
 
 Try [Statement 243](./statements.md#statement-243) with [the Snake exercise](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/833b2731b4bab5af9491ffc1578abfa5b33fd33d/lessons/our-third-step.md). A snake moves right. The player presses **Up**, then **Left**, before the clock ticks. If the first legal turn reserves the next move, which way will it move on the next two ticks? Move the second key between those ticks and predict both moves again.
 
+## Can a lookup fail after showing two bikes?
+
+At 0 ms, the board starts a lookup for Bern. At 10 ms it shows **two bikes** from a cache. At 30 ms the refresh fails. Could a single Scala Future or JavaScript Promise first succeed with that count and then fail?
+
+[Statement 244](./statements.md#statement-244) concerns a single outcome. Once a Future succeeds or a Promise fulfills, a later failure needs a separate way to reach the reader. [Statement 245](./statements.md#statement-245) lets us describe [both events in one Observable subscription](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/f5a751e3079cb29b9d42b243103d017e6f5c103b/chapters/frp-principles.md#latency-failure-and-multiplicity). The error ends that sequence. The reader has already received the count.
+
+Now select Basel at 15 ms. Each lookup starts on connection and has one reader. The two selections give us a choice because the first lookup is still active. Use [Statement 246](./statements.md#statement-246) to predict whether Bern’s error can still reach the board. [Try the course exercise](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/f3910523cc2b3e975e20c61b053375602cf1a6d7/lessons/future-promise-observable.md#latency-failure-and-multiplicity) with `switchMap`, then `concatMap`. Switching closes Bern’s connection at 15 ms. Queuing keeps Bern active, so an unhandled error at 30 ms ends the workflow before Basel starts.
+
 ## Find the right starting point
 
 - Search the [glossary](./index.md) for a name, an alias or part of a definition. Select a term’s title to get a direct link.

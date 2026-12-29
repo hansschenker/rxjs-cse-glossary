@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [243 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [246 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **243 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **246 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -394,3 +394,9 @@ Anna saves her first result, **Fizz**. After Ben plays three rounds, Anna’s fi
 [Essential Statements 241–243](ESSENTIAL-STATEMENTS.md#our-third-step) ask how we learn to reason with RxJS. A traveller changes **Ber** to **Bern** at 400 ms. The next search must wait until 700 ms. **When does the first search lose the right to update the screen?**
 
 [Follow the reasoning in the book](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/b614181061773584275b52498db3206dc9aaa1cf/chapters/our-third-step.md), then [try the course exercise](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/833b2731b4bab5af9491ffc1578abfa5b33fd33d/lessons/our-third-step.md). In Snake, a second key arrives before the next tick. Which decision can that key still change?
+
+## Latency, Failure and Multiplicity
+
+**The board already shows two bikes. Can the lookup still fail?** [Essential Statements 244–246](ESSENTIAL-STATEMENTS.md#latency-failure-and-multiplicity) compare a Scala Future, a JavaScript Promise and an RxJS Observable. A Future or Promise represents a single outcome that may arrive later. The application decides how to recover from a failure.
+
+[Follow Bern’s bike count in the book](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/f5a751e3079cb29b9d42b243103d017e6f5c103b/chapters/frp-principles.md#latency-failure-and-multiplicity). An Observable can report a cached count and later signal that the refresh failed. [Try the course exercise](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/f3910523cc2b3e975e20c61b053375602cf1a6d7/lessons/future-promise-observable.md#latency-failure-and-multiplicity) with Basel selected while Bern is still checking. Which lookup can update the board next?

@@ -287,6 +287,18 @@ Read the Scala Future table by row. The first row gives two bikes at 10 ms, the 
 
 [Follow the RxJS example in the book](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/7bdb70a011c4f26a18a80e6821fe02d9d69a15e5/chapters/frp-principles.md#the-symmetry-of-success-and-failure). A `catchError` handler can return `of(2)` or a backup Observable. Both replace the failed sequence. Only the backup needs another lookup in this example.
 
+## Did both readers hear the ending?
+
+A station board and a phone receive Bern. Someone switches the board off. The phone receives Basel, then the feed fails. Both connections are now closed.
+
+| Question | Where to look | What the experiment shows |
+| --- | --- | --- |
+| How did the readers connect? | [250 · Observable](./statements.md#statement-250) | Two calls to `subscribe` connect two readers to one live feed. |
+| What did each reader receive? | [251 · Observer](./statements.md#statement-251) | Only the phone receives Basel and the error. |
+| How did the board leave? | [252 · Subscription](./statements.md#statement-252) | The board calls `unsubscribe()`. It receives no completion. |
+
+[Try the other ending](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/a526f57d292eb8b22cfd7dbefce1ee7551b34b40/lessons/iterable-to-observable.md#rxjs-experiment). This time the phone receives completion. The final `closed` flags are identical in both runs. To explain the difference, compare the notifications each reader recorded.
+
 ## Find the right starting point
 
 - Search the [glossary](./index.md) for a name, an alias or part of a definition. Select a term’s title to get a direct link.

@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [258 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [259 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **258 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **259 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -157,7 +157,7 @@ In the [four runs at 25 ms](https://github.com/hansschenker/rxjs-cf/blob/4795b13
 
 The glossary includes our own vocabulary, proposed teaching names and established concepts that help explain the projects. A source link points to a document or passage at the revision reviewed. It establishes usage or context. Historical priority across repositories and conversations remains open. The [CF-01 to CF-21 synthesis](https://github.com/hansschenker/rxjs-cf/blob/4795b1346152e3deb49566bbb2aad4324fa59181/docs/CF-01-21-INSIGHTS.md) connects the chapters. [CF-07](https://github.com/hansschenker/rxjs-cf/blob/4795b1346152e3deb49566bbb2aad4324fa59181/docs/CF-07.md) covers subscription lifetimes.
 
-169 statements marked *Discussion* preserve the wording of our conversations. The other 89 come from the linked texts. The [proposed operator names](TOPICS.md#proposed-operator-names) help with discovery. For example, `gateLatestAfterSilence` is a discussion label for `debounceTime`. The [operator index](OPERATORS.md) identifies the actual exports.
+170 statements marked *Discussion* preserve the wording of our conversations. The other 89 come from the linked texts. The [proposed operator names](TOPICS.md#proposed-operator-names) help with discovery. For example, `gateLatestAfterSilence` is a discussion label for `debounceTime`. The [operator index](OPERATORS.md) identifies the actual exports.
 
 ## Maintaining the glossary
 
@@ -420,3 +420,7 @@ Anna saves her first result, **Fizz**. After Ben plays three rounds, Anna’s fi
 ## Rediscovering insights
 
 [Essential Statement 258](ESSENTIAL-STATEMENTS.md#rediscovering-insights) grew out of a search for a table. We remembered **Family, Policy and Parameterization**. Which repository held it? [Search those three words in RxJS Artifacts](https://netxpert.ch/rxjs-artifacts/#q=family+policy+parameterization) to find the four Flatten policies side by side.
+
+## Tables and structured data
+
+[Essential Statement 259](ESSENTIAL-STATEMENTS.md#tables-and-structured-data) connects two ways to explore a policy. [Compare the four Flatten policies](https://netxpert.ch/rxjs-artifacts/#q=family+policy+parameterization) to see which one keeps only the latest Branch. In the [Machine-Readable Knowledge Inventory](https://github.com/hansschenker/rxjs-artifacts/blob/main/data/inventory.json), follow `startHere.operator` to look up the same policy by name.

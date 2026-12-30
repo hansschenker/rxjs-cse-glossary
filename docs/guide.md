@@ -326,6 +326,14 @@ Both displays finish with Basel in French. Check the moment when only the langua
 
 [Search RxJS Artifacts for Basel](https://netxpert.ch/rxjs-artifacts/#q=Basel). Open **Queue scope**. Which commands had to wait for Bern in each run? Bookmark the search to return to the comparison.
 
+## Tables and structured data
+
+[Statement 259](./statements.md#statement-259) connects a comparison you can see with a relationship a program can follow.
+
+The search for **Ber** is still running when **Bern** arrives. Only results for the latest query should reach the display. Which row in the [Flatten policy table](https://netxpert.ch/rxjs-artifacts/#q=family+policy+parameterization) describes that choice?
+
+In the [operator lookup](https://github.com/hansschenker/rxjs-artifacts/blob/main/data/operators.csv), the `switchMap` row connects the knowledge unit `operator.switchMap` to the strategy `CON.Latest`. [Follow that decision](https://github.com/hansschenker/rxjs-artifacts/blob/42d4306a532c7d55e35248da54285b492ec2840a/data/README.md#follow-a-decision) to see why closing the previous Branch may still leave work running at the source.
+
 ## Find the right starting point
 
 - Search the [glossary](./index.md) for a name, an alias or part of a definition. Select a term’s title to get a direct link.

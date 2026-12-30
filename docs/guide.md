@@ -320,6 +320,12 @@ Cover the fourth cell in the [book exercise](https://github.com/hansschenker/rxj
 
 Both displays finish with Basel in French. Check the moment when only the language changes. That is when the two policies give different answers.
 
+## Rediscovering insights
+
+[Statement 258](./statements.md#statement-258) suggests a way to test an index. You remember that a save in Basel started at 30 ms in one run and 300 ms in another. You have forgotten the operator and the repository.
+
+[Search RxJS Artifacts for Basel](https://netxpert.ch/rxjs-artifacts/#q=Basel). Open **Queue scope**. Which commands had to wait for Bern in each run? Bookmark the search to return to the comparison.
+
 ## Find the right starting point
 
 - Search the [glossary](./index.md) for a name, an alias or part of a definition. Select a term’s title to get a direct link.

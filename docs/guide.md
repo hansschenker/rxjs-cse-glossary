@@ -406,6 +406,16 @@ Two station displays need the latest count. Both close at 6 ms. How can you tell
 | [279 · Currying](./statements.md#statement-279) | [Fix the lifetime first](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/da052f0dd5175c8bc96f51ca122045ab37eddc96/lessons/configuration-composition.md#worksheet) with `shareReplayWith(true)`. Choose a capacity of one or ten later. | Reusing a policy leaves each separately applied operator with its own sharing state. |
 | [280 · Behavior equation](./statements.md#statement-280) | Limit both buffers to one and compare the upstream logs. | Both designs give B the same b and c. The original source disconnects at 6 ms with one configured operator and at 9 ms with the chain. |
 
+## Functional RxJS Programming
+
+[Follow the five levels of construction](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/2708289ef55d45625a68c3560601f71e5f03acce/chapters/functional-rxjs-programming.md#specification--five-levels-of-construction). A pure rule interprets one action. Configuration functions and curried factories let us name a policy. Then a pipeline combines the resulting operators into a workflow.
+
+| Essential Statement | Try it | What to check |
+| --- | --- | --- |
+| [281 · Abstraction](./statements.md#statement-281) | Apply `leave, enter, enter` to a count starting at zero. Then build the state stream. | The rule prevents negative counts. The state operator shows the initial zero. Suppressing adjacent repeats gives 0, 1, 2. |
+| [282 · Semantic naming](./statements.md#statement-282) | [Compare the two replay names](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/2708289ef55d45625a68c3560601f71e5f03acce/chapters/functional-rxjs-programming.md#follow-a-decision-through-the-levels). Cover the numbers, then cover the names. | The name fixes what happens when the last reader leaves an active feed. The number sets the replay capacity. |
+| [283 · RxJS as a DSL](./statements.md#statement-283) | [Change the Bern lookup from 500 to 200 ms](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/e2d987696e99e7144c98674c4d2ae138b41d8f0b/lessons/functional-rxjs-programming.md#worksheet). Basel is typed at 500 ms. | Basel reaches `searchLatest()` at 800 ms. A Bern result arriving at 600 ms is still accepted. |
+
 ## Find the right starting point
 
 - Search the [glossary](./index.md) for a name, an alias or part of a definition. Select a term’s title to get a direct link.

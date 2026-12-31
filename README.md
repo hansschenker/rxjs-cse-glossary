@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [265 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [268 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **265 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **268 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -432,3 +432,7 @@ Anna saves her first result, **Fizz**. After Ben plays three rounds, Anna’s fi
 ## Pattern Matching in TypeScript
 
 [Essential Statements 263–265](ESSENTIAL-STATEMENTS.md#pattern-matching-in-typescript) ask what a tick means when the counter is paused. [Read the four transitions in the book](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/55b7edaa9067687796caaf6a73421eac38ec3640/chapters/pattern-matching.md), then [run the RxJS experiment in the course](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/6b8508737f45e44327361498896e5743f3720e67/lessons/pattern-matching.md). Add `reset` to the action type. Which two decisions does TypeScript ask you to make?
+
+## From FP101x to RxJS
+
+[Essential Statements 266–268](ESSENTIAL-STATEMENTS.md#from-fp101x-to-rxjs) connect Erik Meijer’s Haskell exercises to the design of an RxJS pipeline. [Read the book companion](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/dd1736dae6a51f39dd55f86c90f2d2aea774e93a/chapters/fp101.md) and [try the course worksheet](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/82c14f5448b67ba8f759116e2ff5b6c41a8cf3e4/lessons/fp101.md#worksheet). A gate and an auditor both see ticket 2 at 3 ms. The scanner fails at 6 ms. Which reader has already received an answer?

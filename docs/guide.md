@@ -352,6 +352,18 @@ A counter starts paused at zero. It receives `tick`, `toggle`, `tick`. Predict t
 
 [Read the transition table in the book](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/55b7edaa9067687796caaf6a73421eac38ec3640/chapters/pattern-matching.md). Try changing the increment to two. The table still covers every case. Which prediction would now fail?
 
+## From FP101x to RxJS
+
+In [Erik Meijer’s membership exercise](https://github.com/hansschenker/functional-programming-101-erik-meijer/blob/c4711faf0b3101cb9b275e92416a486a3c5d4725/lessons/013/README.md#three-recursive-exercises), a single match establishes presence. Now imagine a gate that opens on a match and an auditor who must certify a completed scan. Both see ticket 2 at 3 ms.
+
+| Essential Statement | Try it | What to check |
+| --- | --- | --- |
+| [266 · Composition](./statements.md#statement-266) | [Compare the two pipelines](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/dd1736dae6a51f39dd55f86c90f2d2aea774e93a/chapters/fp101.md#read-the-operators-after-making-the-prediction). | Both use the same predicate. Only the search releases its answer immediately. |
+| [267 · Termination](./statements.md#statement-267) | [Fail the scanner at 6 ms](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/82c14f5448b67ba8f759116e2ff5b6c41a8cf3e4/lessons/fp101.md#worksheet). | The gate has already received `true` and closed. The auditor receives an error. Cancelling a pending subscription instead closes it silently. |
+| [268 · Verification](./statements.md#statement-268) | [Change the target to ticket 1](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/82c14f5448b67ba8f759116e2ff5b6c41a8cf3e4/lessons/fp101.md#verification--change-one-card). | It arrives at 7 ms on a successful run. Check the output and the subscription window under all three endings. |
+
+The statements express our interpretation of FP101x for the RxJS project. The ticket example and the virtual clock are our additions.
+
 ## Find the right starting point
 
 - Search the [glossary](./index.md) for a name, an alias or part of a definition. Select a term’s title to get a direct link.

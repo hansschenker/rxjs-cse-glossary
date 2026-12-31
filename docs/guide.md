@@ -364,6 +364,18 @@ In [Erik Meijer’s membership exercise](https://github.com/hansschenker/functio
 
 The statements express our interpretation of FP101x for the RxJS project. The ticket example and the virtual clock are our additions.
 
+## Fold as Abstracted Recursion and Function Composition
+
+Give two readers the same cards, `+1` followed by `×2`. One reader keeps a number. The other keeps a rule that can be used with any starting number.
+
+| Essential Statement | Try it | What to check |
+| --- | --- | --- |
+| [269 · Structural recursion](./statements.md#statement-269) | [Turn a sum into a product](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/cf20cdbe0d4fbe8b59b99bb29b40d00080ef1bbe/chapters/fold-composition.md#the-recursion-we-can-reuse). | Change the empty answer and the combining operation. The recursive call still follows the tail. |
+| [270 · Supplied operations](./statements.md#statement-270) | [Predict four readers’ answers](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/e25a97f70ef618c6679ea19550b70aafb4eb28ba/lessons/fold-composition.md#worksheet). | Starting at 3 gives 8 or 7. The update determines the result. Choosing `scan` or `reduce` determines when the reader sees it. |
+| [271 · Function composition](./statements.md#statement-271) | [Build a rule for a second player](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/e25a97f70ef618c6679ea19550b70aafb4eb28ba/lessons/fold-composition.md#verification--change-one-decision). | The same function works on 3 and 10. Placing each new rule after the previous work changes the pair of answers from `[7,21]` to `[8,22]`. |
+
+The examples extend our study of [Haskell list folds](https://github.com/hansschenker/functional-programming-101-erik-meijer/blob/82a6c27e2589b9617297ed55cfc676b26104b975/lessons/015/README.md) and [function composition](https://github.com/hansschenker/functional-programming-101-erik-meijer/blob/82a6c27e2589b9617297ed55cfc676b26104b975/lessons/016/README.md) to RxJS 7.8.2.
+
 ## Find the right starting point
 
 - Search the [glossary](./index.md) for a name, an alias or part of a definition. Select a term’s title to get a direct link.

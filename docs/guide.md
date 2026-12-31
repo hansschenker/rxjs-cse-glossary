@@ -431,3 +431,15 @@ Most links point to the revision reviewed for this glossary. They document usage
 **[ChatGPT (OpenAI)](https://chatgpt.com/) is the main contributor to the glossary and website.** Its contributions include the definitions, the selection of essential statements, the source indexes, the interactive search and the VitePress implementation.
 
 [Hans Schenker](https://github.com/hansschenker) leads the research and sets the teaching direction for the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). Explore the [project files](https://github.com/hansschenker/rxjs-cse-glossary) or return to the [RxJS Project Portfolio](https://netxpert.ch/).
+
+## TSDoc for Functional RxJS Operators
+
+[284 · Conceptual operator documentation](./statements.md#statement-284) connects [the principle in the book](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/4f1c3721255106eed62cb689f48f3194283aa7dc/chapters/tsdoc-for-functional-rxjs-operators.md#essential-statement) with a decision you can test at the call site.
+
+| What to inspect | What to predict |
+| --- | --- |
+| Name | Compare `replayWhileObserved(1)` with `replayKeepConnected(1)`. Which connection should survive a gap between readers? |
+| Type signature | Both take a number and return a function from `Observable<T>` to `Observable<T>`. The type alone leaves the lifetime decision open. |
+| [TSDoc](https://github.com/hansschenker/rxjs-fp-style/blob/e5b270f4899e442566ae5845e0dcf3600fad96a0/src/replay.ts) | The first policy disconnects when the last reader leaves an active source. The second keeps receiving values after the first subscription, even with no readers. |
+
+[Try the worksheet](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/3b966dd9aff73e20d586fa45b6f75e26322ac1f9/lessons/tsdoc-for-functional-rxjs-operators.md#worksheet). Keep the buffer size at one so the only change is the connection policy.

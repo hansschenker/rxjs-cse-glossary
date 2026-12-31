@@ -127,7 +127,7 @@ opPage+='## Evidence\n\n'+link('Human-readable RKU catalog',source('rxjs-rku','c
 write('OPERATORS.md',opPage);
 const sections=group(statements,r=>r.topic,false);
 let quotes=page('Essential statements',`${statements.length} statements for revisiting the ideas behind the glossary. Each statement links to a glossary term and further reading. Entries marked “Discussion” preserve the wording of our conversations. The others come from the linked project texts, with formatting normalized.`);
-quotes+=sections.map(([s])=>link(s,'#'+s.toLowerCase().replace(/,/g,'').replace(/ /g,'-'))).join(' · ')+'\n\n';
+quotes+=sections.map(([s])=>link(s,'#'+s.toLowerCase().replace(/[,—]/g,'').replace(/ /g,'-'))).join(' · ')+'\n\n';
 for (const [s,items] of sections) {
   quotes+='## '+s+'\n\n';
   for (const r of items) {

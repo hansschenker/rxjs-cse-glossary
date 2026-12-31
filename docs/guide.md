@@ -376,6 +376,16 @@ Give two readers the same cards, `+1` followed by `×2`. One reader keeps a numb
 
 The examples extend our study of [Haskell list folds](https://github.com/hansschenker/functional-programming-101-erik-meijer/blob/82a6c27e2589b9617297ed55cfc676b26104b975/lessons/015/README.md) and [function composition](https://github.com/hansschenker/functional-programming-101-erik-meijer/blob/82a6c27e2589b9617297ed55cfc676b26104b975/lessons/016/README.md) to RxJS 7.8.2.
 
+## Fold — Abstracted Recursion
+
+Start at 0 and add each value in order, from 1 through 5. Pause after 5, before completion. What can each reader see?
+
+| Essential Statement | Try it | What to check |
+| --- | --- | --- |
+| [272 · Recursion](./statements.md#statement-272) | [Write the list using `(:)` and `[]`](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/c15ed12d97b20426d9b66d658250a12cf6e802c3/chapters/fold-abstracted-recursion.md). | Replace every `(:)` with `(+)` and `[]` with `0`. The nested additions give 15. |
+| [273 · Running state](./statements.md#statement-273) | [Compare `scan` with `reduce`](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/a4493df9d08407ae9bb5226deb2cbec98f289993/lessons/fold-abstracted-recursion.md). | `scan` has emitted 1, 3, 6, 10 and 15. `reduce` has calculated 15 but waits for completion to emit it. Cancelling now leaves that reader without a total. |
+| [274 · State over time](./statements.md#statement-274) | Restart with `scan(add, 0), startWith(0)`. | The reader sees 0 before the first input. Each new value updates the previous total. The seed alone would keep that initial 0 internal. |
+
 ## Find the right starting point
 
 - Search the [glossary](./index.md) for a name, an alias or part of a definition. Select a term’s title to get a direct link.

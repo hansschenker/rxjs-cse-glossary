@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [271 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [274 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **271 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **274 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -440,3 +440,7 @@ Anna saves her first result, **Fizz**. After Ben plays three rounds, Anna’s fi
 ## Fold as Abstracted Recursion and Function Composition
 
 [Essential Statements 269–271](ESSENTIAL-STATEMENTS.md#fold-as-abstracted-recursion-and-function-composition) connect the recursive structure of a list to a stream of functions. [Derive the fold](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/cf20cdbe0d4fbe8b59b99bb29b40d00080ef1bbe/chapters/fold-composition.md) and [try the four readers](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/e25a97f70ef618c6679ea19550b70aafb4eb28ba/lessons/fold-composition.md#worksheet). Start with 3. The source sends `+1` and then `×2`. Why does one reader see 8 and another 7? Can you keep a reusable function and get 8?
+
+## Fold — Abstracted Recursion
+
+[Essential Statements 272–274](ESSENTIAL-STATEMENTS.md#fold--abstracted-recursion) follow a running total from a Haskell list to a stream of values. [Derive the update rule](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/c15ed12d97b20426d9b66d658250a12cf6e802c3/chapters/fold-abstracted-recursion.md) and [run the RxJS experiment](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/a4493df9d08407ae9bb5226deb2cbec98f289993/lessons/fold-abstracted-recursion.md). With a seed of 0, both readers have calculated 15 when the fifth value arrives. Which reader can show it before the source completes?

@@ -340,6 +340,18 @@ In the [operator lookup](https://github.com/hansschenker/rxjs-artifacts/blob/mai
 
 [Statement 261](./statements.md#statement-261) separates the three Branch descriptions from the policy that connects to them. [Statement 262](./statements.md#statement-262) adds time to the list example. [Try the course worksheet](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/6292dbb965a9581399de3d42f9cdb6a014aec2d4/lessons/dependent-generators.md#worksheet) and leave at 18 ms. Both readers saw one pair. Which workflow had already prepared a second row?
 
+## What happens to a tick while paused?
+
+A counter starts paused at zero. It receives `tick`, `toggle`, `tick`. Predict the display after each action, then [run the course experiment](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/6b8508737f45e44327361498896e5743f3720e67/lessons/pattern-matching.md).
+
+| Question | Essential Statement | Check your prediction |
+| --- | --- | --- |
+| Why do the two ticks have different effects? | [263 · Read the rule](./statements.md#statement-263) | The first tick leaves the counter at zero. The second arrives while the counter is running and raises the count to one. |
+| What if you add `reset` to the action type? | [264 · Check the table](./statements.md#statement-264) | With no catch-all, `.exhaustive()` flags two missing cases. Decide what `reset` does in each mode. |
+| Does pausing disconnect the clock? | [265 · Follow the actions](./statements.md#statement-265) | While a reader remains, the counter stays connected to the clock. The reducer returns the same model for a paused tick, so `distinctUntilChanged()` suppresses the repeat. |
+
+[Read the transition table in the book](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/55b7edaa9067687796caaf6a73421eac38ec3640/chapters/pattern-matching.md). Try changing the increment to two. The table still covers every case. Which prediction would now fail?
+
 ## Find the right starting point
 
 - Search the [glossary](./index.md) for a name, an alias or part of a definition. Select a term’s title to get a direct link.

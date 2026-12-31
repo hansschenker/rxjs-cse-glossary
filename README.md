@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [262 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [265 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **262 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **265 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -428,3 +428,7 @@ Anna saves her first result, **Fizz**. After Ben plays three rounds, Anna’s fi
 ## Dependent Generators and Higher-Order Observables
 
 [Essential Statements 260–262](ESSENTIAL-STATEMENTS.md#dependent-generators-and-higher-order-observables) start with three departure days. If you leave on day 2, which return days can you choose? [Derive the six valid pairs in the book](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/0777d790403b9a7512aac5e94d1f53ad8de08ff2/chapters/dependent-generators.md), then [pause the course experiment at 15 ms](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/6292dbb965a9581399de3d42f9cdb6a014aec2d4/lessons/dependent-generators.md#worksheet). Two policies deliver `(2,2)` at 25 ms. Which one can still deliver `(1,3)` at 30 ms?
+
+## Pattern Matching in TypeScript
+
+[Essential Statements 263–265](ESSENTIAL-STATEMENTS.md#pattern-matching-in-typescript) ask what a tick means when the counter is paused. [Read the four transitions in the book](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/55b7edaa9067687796caaf6a73421eac38ec3640/chapters/pattern-matching.md), then [run the RxJS experiment in the course](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/6b8508737f45e44327361498896e5743f3720e67/lessons/pattern-matching.md). Add `reset` to the action type. Which two decisions does TypeScript ask you to make?

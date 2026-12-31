@@ -1,6 +1,6 @@
 # RxJS CSE Glossary
 
-**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [277 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
+**[Explore the glossary on netxpert.ch](https://netxpert.ch/rxjs-cse-glossary/)** · [280 essential statements](https://netxpert.ch/rxjs-cse-glossary/statements.html) · [Operator index](https://netxpert.ch/rxjs-cse-glossary/operators.html) · [Reading guide](https://netxpert.ch/rxjs-cse-glossary/guide.html)
 
 **Main contributor to the glossary and website — [ChatGPT (OpenAI)](https://chatgpt.com/).**
 
@@ -18,7 +18,7 @@
 
 **The Knowledge Web connects our repositories. The Glossary connects our concepts.**
 
-This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **277 essential statements**. The examples use RxJS 7.8.2.
+This glossary follows the work that led to the [RxJS Construction Engine](https://github.com/hansschenker/rxjs-cse). It brings together **993 entries from 82 repositories** and **280 essential statements**. The examples use RxJS 7.8.2.
 
 | What do you remember? | Where to look |
 | --- | --- |
@@ -157,7 +157,7 @@ In the [four runs at 25 ms](https://github.com/hansschenker/rxjs-cf/blob/4795b13
 
 The glossary includes our own vocabulary, proposed teaching names and established concepts that help explain the projects. A source link points to a document or passage at the revision reviewed. It establishes usage or context. Historical priority across repositories and conversations remains open. The [CF-01 to CF-21 synthesis](https://github.com/hansschenker/rxjs-cf/blob/4795b1346152e3deb49566bbb2aad4324fa59181/docs/CF-01-21-INSIGHTS.md) connects the chapters. [CF-07](https://github.com/hansschenker/rxjs-cf/blob/4795b1346152e3deb49566bbb2aad4324fa59181/docs/CF-07.md) covers subscription lifetimes.
 
-188 statements marked *Discussion* preserve the wording of our conversations. The other 89 come from the linked texts. The [proposed operator names](TOPICS.md#proposed-operator-names) help with discovery. For example, `gateLatestAfterSilence` is a discussion label for `debounceTime`. The [operator index](OPERATORS.md) identifies the actual exports.
+191 statements marked *Discussion* preserve the wording of our conversations. The other 89 come from the linked texts. The [proposed operator names](TOPICS.md#proposed-operator-names) help with discovery. For example, `gateLatestAfterSilence` is a discussion label for `debounceTime`. The [operator index](OPERATORS.md) identifies the actual exports.
 
 ## Maintaining the glossary
 
@@ -448,3 +448,7 @@ Anna saves her first result, **Fizz**. After Ben plays three rounds, Anna’s fi
 ## Curried RxJS OperatorFunctions
 
 [Essential Statements 275–277](ESSENTIAL-STATEMENTS.md#curried-rxjs-operatorfunctions) connect a reusable setting to a question about execution. [Compare the two forms of `scan`](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/92696cb7c2a67e5b5764426ed58f8988cf269d12/chapters/curried-operator-functions.md). Both accounts can use the same update rule. Does that mean two readers also share a running count? [Join the second reader at 2 ms](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/6562d0d99b82dd0e71c6c0b0da94f36aed87524c/lessons/curried-operator-functions.md#worksheet) and move `take(2)` across `share()`.
+
+## Configuration Composition and Operator Composition
+
+[Essential Statements 278–280](ESSENTIAL-STATEMENTS.md#configuration-composition-and-operator-composition) ask why one shared display can remember more than another. [Compare one configured `shareReplay` with two chained operators](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/630d2111f5423aa10bbad26d2a70d51337416a4f/chapters/configuration-composition.md). Then [give both buffers room for one value](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/da052f0dd5175c8bc96f51ca122045ab37eddc96/lessons/configuration-composition.md#worksheet). If both displays close at 6 ms, why does one source still send d at 7 ms?

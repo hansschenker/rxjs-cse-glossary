@@ -396,6 +396,16 @@ You know how to add a deposit today. You will learn the opening balance tomorrow
 | [276 · Currying](./statements.md#statement-276) | Save `const totalsFrom = stagedScan(sum)`. Apply `totalsFrom(10)` and `scan(sum, 10)` separately to deposits 1, 2, 3. | Both yield 11, 13, 16. Keep the partial function and try another opening balance. |
 | [277 · Shared execution](./statements.md#statement-277) | [Let B arrive at 2 ms](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/6562d0d99b82dd0e71c6c0b0da94f36aed87524c/lessons/curried-operator-functions.md#worksheet). Move `take(2)` from after `share()` to before it. | B first receives b and c, then only b in the second run. The connection closes at 5 ms and 3 ms respectively. |
 
+## Configuration Composition and Operator Composition
+
+Two station displays need the latest count. Both close at 6 ms. How can you tell whether the source stopped working?
+
+| Essential Statement | Try it | What to check |
+| --- | --- | --- |
+| [278 · Configuration composition](./statements.md#statement-278) | [Compare one configured `shareReplay` with two chained calls](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/630d2111f5423aa10bbad26d2a70d51337416a4f/chapters/configuration-composition.md). | At 4 ms B receives b from the single buffer. The second buffer in the chain has kept both a and b. |
+| [279 · Currying](./statements.md#statement-279) | [Fix the lifetime first](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/da052f0dd5175c8bc96f51ca122045ab37eddc96/lessons/configuration-composition.md#worksheet) with `shareReplayWith(true)`. Choose a capacity of one or ten later. | Reusing a policy leaves each separately applied operator with its own sharing state. |
+| [280 · Behavior equation](./statements.md#statement-280) | Limit both buffers to one and compare the upstream logs. | Both designs give B the same b and c. The original source disconnects at 6 ms with one configured operator and at 9 ms with the chain. |
+
 ## Find the right starting point
 
 - Search the [glossary](./index.md) for a name, an alias or part of a definition. Select a term’s title to get a direct link.

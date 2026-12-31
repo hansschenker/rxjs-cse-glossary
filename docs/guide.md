@@ -334,6 +334,12 @@ The search for **Ber** is still running when **Bern** arrives. Only results for 
 
 In the [operator lookup](https://github.com/hansschenker/rxjs-artifacts/blob/main/data/operators.csv), the `switchMap` row connects the knowledge unit `operator.switchMap` to the strategy `CON.Latest`. [Follow that decision](https://github.com/hansschenker/rxjs-artifacts/blob/42d4306a532c7d55e35248da54285b492ec2840a/data/README.md#follow-a-decision) to see why closing the previous Branch may still leave work running at the source.
 
+## Dependent Generators and Higher-Order Observables
+
+[Statement 260](./statements.md#statement-260) asks where the earlier value changes the next computation. In [the three-day trip](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/0777d790403b9a7512aac5e94d1f53ad8de08ff2/chapters/dependent-generators.md), a departure on day 2 leaves only days 2 and 3 for the return.
+
+[Statement 261](./statements.md#statement-261) separates the three Branch descriptions from the policy that connects to them. [Statement 262](./statements.md#statement-262) adds time to the list example. [Try the course worksheet](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/6292dbb965a9581399de3d42f9cdb6a014aec2d4/lessons/dependent-generators.md#worksheet) and leave at 18 ms. Both readers saw one pair. Which workflow had already prepared a second row?
+
 ## Find the right starting point
 
 - Search the [glossary](./index.md) for a name, an alias or part of a definition. Select a term’s title to get a direct link.

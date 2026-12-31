@@ -386,6 +386,16 @@ Start at 0 and add each value in order, from 1 through 5. Pause after 5, before 
 | [273 · Running state](./statements.md#statement-273) | [Compare `scan` with `reduce`](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/a4493df9d08407ae9bb5226deb2cbec98f289993/lessons/fold-abstracted-recursion.md). | `scan` has emitted 1, 3, 6, 10 and 15. `reduce` has calculated 15 but waits for completion to emit it. Cancelling now leaves that reader without a total. |
 | [274 · State over time](./statements.md#statement-274) | Restart with `scan(add, 0), startWith(0)`. | The reader sees 0 before the first input. Each new value updates the previous total. The seed alone would keep that initial 0 internal. |
 
+## Curried RxJS OperatorFunctions
+
+You know how to add a deposit today. You will learn the opening balance tomorrow. How much of the pipeline can you prepare now?
+
+| Essential Statement | Try it | What to check |
+| --- | --- | --- |
+| [275 · Operator](./statements.md#statement-275) | [Name the next input](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/92696cb7c2a67e5b5764426ed58f8988cf269d12/chapters/curried-operator-functions.md) after `stagedScan(sum)` and after `stagedScan(sum)(10)`. | The first function expects a seed. The second expects a source and is ready for `pipe`. |
+| [276 · Currying](./statements.md#statement-276) | Save `const totalsFrom = stagedScan(sum)`. Apply `totalsFrom(10)` and `scan(sum, 10)` separately to deposits 1, 2, 3. | Both yield 11, 13, 16. Keep the partial function and try another opening balance. |
+| [277 · Shared execution](./statements.md#statement-277) | [Let B arrive at 2 ms](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/6562d0d99b82dd0e71c6c0b0da94f36aed87524c/lessons/curried-operator-functions.md#worksheet). Move `take(2)` from after `share()` to before it. | B first receives b and c, then only b in the second run. The connection closes at 5 ms and 3 ms respectively. |
+
 ## Find the right starting point
 
 - Search the [glossary](./index.md) for a name, an alias or part of a definition. Select a term’s title to get a direct link.

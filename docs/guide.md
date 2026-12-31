@@ -443,3 +443,17 @@ Most links point to the revision reviewed for this glossary. They document usage
 | [TSDoc](https://github.com/hansschenker/rxjs-fp-style/blob/e5b270f4899e442566ae5845e0dcf3600fad96a0/src/replay.ts) | The first policy disconnects when the last reader leaves an active source. The second keeps receiving values after the first subscription, even with no readers. |
 
 [Try the worksheet](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/3b966dd9aff73e20d586fa45b6f75e26322ac1f9/lessons/tsdoc-for-functional-rxjs-operators.md#worksheet). Keep the buffer size at one so the only change is the connection policy.
+
+## Currying as a Design Strategy
+
+[285 · Partial application](./statements.md#statement-285) · [Book](https://github.com/hansschenker/rxjs-deep-dive-book-gpt/blob/b70fd8a3ec58239b1bb8dd80c2c6f429cd4b6f82/chapters/currying-as-a-design-strategy.md#essential-statement) · [Course worksheet](https://github.com/hansschenker/rxjs-deep-dive-course-gpt/blob/6e8097dd8b5edd40fce7cf2c3460063e424f89fa/lessons/currying-as-a-design-strategy.md#worksheet) · [Report operators](https://github.com/hansschenker/rxjs-curried/blob/068a10529852866c89d76ce474a421249cd1ebcc/examples/functional/reports.ts)
+
+An export and a dashboard use the same report loader. The export needs one request at a time. The dashboard can run three together.
+
+| Who makes the decision? | What they write | What the next person can choose |
+| --- | --- | --- |
+| Operator author | `const mergeMapLoad = mergeMap(load)` using the strict API | How many loads can run together |
+| Application team | `const loadThreeAtOnce = mergeMapLoad(3)` | Which requests to process |
+| Dashboard developer | `requests$.pipe(loadThreeAtOnce)` | When to observe or stop the result |
+
+The limit applies per subscription. If three loads are active, a fourth waits for a load to complete. An early progress value leaves its load active. Try the same requests with `loadSequentially` to see how the queue changes.
